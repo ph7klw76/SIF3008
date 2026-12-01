@@ -20,18 +20,20 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Stage the Jekyll output in a writable directory
+        run: mkdir _pages && cp -R _site/. _pages/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements-pages-lab.txt
       - run: python -m pip install -r requirements-pages-lab.txt
-      - run: python scripts/build_drude_lab.py
-      - run: python scripts/check_drude_pages.py --build _site
+      - run: python scripts/build_drude_lab.py --output-dir _pages/docs/electronic-structure/drude-interactive/python
+      - run: python scripts/check_drude_pages.py --build _pages
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
-          path: _site
+          path: _pages
 
   deploy:
     if: github.ref == 'refs/heads/main'
