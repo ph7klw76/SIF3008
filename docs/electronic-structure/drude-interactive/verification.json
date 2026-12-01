@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "timeZone": "Asia/Kuala_Lumpur",
+  "baseRevision": "52875ee3dfd950e1668de12cb99a7b23b9bde635",
+  "previewURL": "http://127.0.0.1:8767/SIF3008/docs/electronic-structure/drude-interactive/",
+  "video": {
+    "id": "tJbWcrcRUUA",
+    "uploadURL": "https://youtu.be/tJbWcrcRUUA",
+    "actualUploadPlayback": "passed",
+    "actualEmbeddedPlayback": "passed",
+    "matchedPredictionVisualAtSeconds": 138.019,
+    "renderedFrames": 8338,
+    "fps": 30,
+    "renderedSeconds": 277.933333,
+    "uploadDurationSeconds": 277.961,
+    "renderedSHA256": "0e4a4bbebf9a7dc17da327cacd02f358d6f57b16df2375fca86fef701c5b7f1f",
+    "captionCues": 96,
+    "chapters": 9
+  },
+  "h5p": {
+    "activitySHA256": "e50bfb3e780819c68afa76525c78fc09e1ddb4316b04da63bb622e63d4641efa",
+    "packageAndBrowserContentMatch": "passed",
+    "desktopChapterSeek": "passed",
+    "desktopAutomaticPause": "passed",
+    "desktopWrongFeedbackReviewAndRetry": "passed",
+    "desktopCorrectScore": "1/1",
+    "phoneWidthCSSPixels": 390,
+    "phoneAutomaticPauseAndWrongFeedback": "passed",
+    "phoneSummaryProgress": "2/2",
+    "pauseSeconds": 134.366667,
+    "reviewSeconds": 142.366667,
+    "importIntoExternalH5PHost": "not run",
+    "accountLinkedReporting": "not configured"
+  },
+  "lab": {
+    "browserSlidersKeyboardResetAndPlots": "passed",
+    "phoneLayout": "passed",
+    "pythonKernelExecution": "passed at defaults and with doubled density and relaxation time",
+    "browserPythonKernel": "not configured",
+    "stepResponseMaximumAbsoluteErrorAgainstIndependentRK4": 1.92e-12,
+    "acResponseMaximumAbsoluteErrorAgainstIndependentRK4": 1.68e-11
+  },
+  "transferChecks": "passed in desktop browser",
+  "scope": "Browser results refer to the local preview using the actual YouTube upload."
+}

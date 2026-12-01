@@ -9,6 +9,7 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 ### Electron gas and transport
 
 - [Drude and free-electron models](electronic-structure/drude-and-free-electron-models.md)
+  - [Interactive Drude lecture](electronic-structure/drude-interactive/README.md)
 - [Drude model and the Wiedemann–Franz law](electronic-structure/drude-model-and-wiedemann-franz-law.md)
 - [Sommerfeld free-electron model](electronic-structure/sommerfeld-free-electron-model.md)
 - [Density of states and the Fermi–Dirac distribution](electronic-structure/density-of-states-and-fermi-dirac-distribution.md)

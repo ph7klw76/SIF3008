@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "video": {
+    "id": "tJbWcrcRUUA",
+    "url": "https://youtu.be/tJbWcrcRUUA",
+    "fps": 30,
+    "renderedFrames": 8338,
+    "renderedSeconds": 277.93333333333334,
+    "uploadedSeconds": 277.961,
+    "renderedSha256": "0e4a4bbebf9a7dc17da327cacd02f358d6f57b16df2375fca86fef701c5b7f1f"
+  },
+  "h5p": {
+    "player": "h5p/player.html",
+    "download": "h5p/drude-interactive-video.h5p"
+  },
+  "chapters": [
+    {
+      "id": "opening",
+      "title": "Two puzzles in one metal",
+      "frame": 0,
+      "seconds": 0.0
+    },
+    {
+      "id": "drift",
+      "title": "Drude transport",
+      "frame": 527,
+      "seconds": 17.566666666666666
+    },
+    {
+      "id": "step",
+      "title": "Switching on the field",
+      "frame": 1940,
+      "seconds": 64.66666666666667
+    },
+    {
+      "id": "ac",
+      "title": "Alternating fields",
+      "frame": 2617,
+      "seconds": 87.23333333333333
+    },
+    {
+      "id": "prediction",
+      "title": "Predict the Fermi radius",
+      "frame": 3421,
+      "seconds": 114.03333333333333
+    },
+    {
+      "id": "fermi",
+      "title": "Counting quantum states",
+      "frame": 4271,
+      "seconds": 142.36666666666667
+    },
+    {
+      "id": "fermi-scales",
+      "title": "Heat capacity near the Fermi surface",
+      "frame": 5354,
+      "seconds": 178.46666666666667
+    },
+    {
+      "id": "limits",
+      "title": "Heat transport and real metals",
+      "frame": 6520,
+      "seconds": 217.33333333333334
+    },
+    {
+      "id": "recap",
+      "title": "Takeaways and practice",
+      "frame": 7597,
+      "seconds": 253.23333333333332
+    }
+  ],
+  "prediction": {
+    "id": "density-fermi-radius",
+    "prompt": "If electron density doubles, by what factor does the Fermi radius grow in three dimensions?",
+    "choices": [
+      "2^(1/3)",
+      "2",
+      "2^(2/3)"
+    ],
+    "answerIndex": 0,
+    "holdStartFrame": 4031,
+    "holdEndFrame": 4271,
+    "reviewFrame": 4271,
+    "feedback": "The occupied-state count is proportional to the sphere volume, and the volume scales as k_F cubed."
+  },
+  "captions": [
+    {
+      "seconds": 0.23333333333333334,
+      "text": "Why does a wire carry current, and why do electrons contribute"
+    },
+    {
+      "seconds": 3.1333333333333333,
+      "text": "so little to its heat capacity?"
+    },
+    {
+      "seconds": 5.133333333333334,
+      "text": "We can answer both questions with two free-electron models."
+    },
+    {
+      "seconds": 8.666666666666666,
+      "text": "The Drude model connects scattering to Ohm's law."
+    },
+    {
+      "seconds": 11.8,
+      "text": "Sommerfeld's quantum model explains the missing heat capacity and puts"
+    },
+    {
+      "seconds": 15.066666666666666,
+      "text": "the Wiedemann–Franz law on a firmer footing."
+    },
+    {
+      "seconds": 17.733333333333334,
+      "text": "Drude pictured mobile electrons moving through a metal and losing"
+    },
+    {
+      "seconds": 21.533333333333335,
+      "text": "directed momentum through scattering."
+    },
+    {
+      "seconds": 23.866666666666667,
+      "text": "We describe the ensemble's mean velocity with a single momentum"
+    },
+    {
+      "seconds": 26.666666666666668,
+      "text": "relaxation time, τ."
+    },
+    {
+      "seconds": 28.566666666666666,
+      "text": "An electric field pushes a negatively charged electron in the opposite"
+    },
+    {
+      "seconds": 32.233333333333334,
+      "text": "direction."
+    },
+    {
+      "seconds": 33.43333333333333,
+      "text": "The damping term drives the mean velocity back toward zero on"
+    },
+    {
+      "seconds": 36.333333333333336,
+      "text": "the time scale τ."
+    },
+    {
+      "seconds": 38.0,
+      "text": "For a steady field, acceleration and damping balance."
+    },
+    {
+      "seconds": 41.3,
+      "text": "The drift velocity is minus e τ over m, times E."
+    },
+    {
+      "seconds": 44.8,
+      "text": "Current density is the drift velocity times the charge density, −ne."
+    },
+    {
+      "seconds": 48.93333333333333,
+      "text": "The two negative signs cancel, giving conductivity σ equals n e"
+    },
+    {
+      "seconds": 52.5,
+      "text": "squared τ over m."
+    },
+    {
+      "seconds": 54.333333333333336,
+      "text": "At fixed carrier density and mass, doubling the relaxation time doubles"
+    },
+    {
+      "seconds": 57.63333333333333,
+      "text": "conductivity and halves resistivity."
+    },
+    {
+      "seconds": 60.46666666666667,
+      "text": "The current grows because electrons retain directed momentum longer."
+    },
+    {
+      "seconds": 64.93333333333334,
+      "text": "Now use the same equation to predict a transient."
+    },
+    {
+      "seconds": 67.66666666666667,
+      "text": "Imagine a uniform field switched on suddenly, with zero mean velocity"
+    },
+    {
+      "seconds": 70.73333333333333,
+      "text": "at the start."
+    },
+    {
+      "seconds": 71.96666666666667,
+      "text": "The current rises as one minus an exponential."
+    },
+    {
+      "seconds": 74.86666666666666,
+      "text": "After one relaxation time it has reached about sixty-three percent of"
+    },
+    {
+      "seconds": 78.4,
+      "text": "its final value."
+    },
+    {
+      "seconds": 79.9,
+      "text": "For an illustrative metal with a relaxation time of twenty-five"
+    },
+    {
+      "seconds": 82.63333333333334,
+      "text": "femtoseconds, that buildup happens in just twenty-five quadrillionths of"
+    },
+    {
+      "seconds": 86.1,
+      "text": "a second."
+    },
+    {
+      "seconds": 87.46666666666667,
+      "text": "A second prediction comes from replacing the steady field with a"
+    },
+    {
+      "seconds": 90.13333333333334,
+      "text": "sinusoid."
+    },
+    {
+      "seconds": 91.3,
+      "text": "The key comparison is the angular frequency times the relaxation time,"
+    },
+    {
+      "seconds": 94.63333333333334,
+      "text": "ωτ."
+    },
+    {
+      "seconds": 96.43333333333334,
+      "text": "When ωτ is much smaller than one, the current nearly follows"
+    },
+    {
+      "seconds": 99.5,
+      "text": "the field."
+    },
+    {
+      "seconds": 100.63333333333334,
+      "text": "At larger values, electron inertia reduces the current amplitude and"
+    },
+    {
+      "seconds": 104.23333333333333,
+      "text": "produces a lag."
+    },
+    {
+      "seconds": 105.73333333333333,
+      "text": "At ωτ equal to one, the amplitude is about seventy-one percent"
+    },
+    {
+      "seconds": 109.26666666666667,
+      "text": "of the direct-current prediction for the same field amplitude, and the"
+    },
+    {
+      "seconds": 112.0,
+      "text": "lag is forty-five degrees."
+    },
+    {
+      "seconds": 114.2,
+      "text": "Transport told us how electrons lose momentum."
+    },
+    {
+      "seconds": 117.3,
+      "text": "Sommerfeld's next question was which quantum states the electrons occupy."
+    },
+    {
+      "seconds": 121.33333333333333,
+      "text": "At zero temperature, the occupied states form a sphere in wave-vector"
+    },
+    {
+      "seconds": 124.5,
+      "text": "space."
+    },
+    {
+      "seconds": 125.73333333333333,
+      "text": "Suppose the electron density doubles in three dimensions."
+    },
+    {
+      "seconds": 129.06666666666666,
+      "text": "By what factor does the radius of that sphere grow?"
+    },
+    {
+      "seconds": 131.8,
+      "text": "Think about how volume depends on radius."
+    },
+    {
+      "seconds": 142.53333333333333,
+      "text": "The answer is A, the cube root of two."
+    },
+    {
+      "seconds": 144.86666666666667,
+      "text": "A sphere's volume grows with the cube of its radius, so"
+    },
+    {
+      "seconds": 147.13333333333333,
+      "text": "doubling the number of occupied states needs a smaller change in"
+    },
+    {
+      "seconds": 150.0,
+      "text": "radius."
+    },
+    {
+      "seconds": 151.33333333333334,
+      "text": "Model a metal as a cubic box with periodic boundaries."
+    },
+    {
+      "seconds": 154.33333333333334,
+      "text": "The allowed wave vectors form a grid with spacing two pi"
+    },
+    {
+      "seconds": 156.7,
+      "text": "over the box length in each direction."
+    },
+    {
+      "seconds": 159.13333333333333,
+      "text": "Each grid point has two spin states."
+    },
+    {
+      "seconds": 162.0,
+      "text": "Multiply the sphere volume by the grid-point density and by two,"
+    },
+    {
+      "seconds": 164.86666666666667,
+      "text": "then divide by the real-space volume to find the electron density."
+    },
+    {
+      "seconds": 168.63333333333333,
+      "text": "The result is k F equals the cube root of three"
+    },
+    {
+      "seconds": 171.0,
+      "text": "pi squared n."
+    },
+    {
+      "seconds": 172.43333333333334,
+      "text": "The free-electron energy grows with k squared, so doubling n multiplies"
+    },
+    {
+      "seconds": 175.7,
+      "text": "the Fermi energy by two to the power two-thirds."
+    },
+    {
+      "seconds": 178.66666666666666,
+      "text": "For a copper-like electron density, the free-electron estimate is about"
+    },
+    {
+      "seconds": 182.2,
+      "text": "seven electron volts for the Fermi energy."
+    },
+    {
+      "seconds": 184.83333333333334,
+      "text": "That corresponds to a Fermi temperature of roughly eighty-two thousand"
+    },
+    {
+      "seconds": 188.3,
+      "text": "kelvin."
+    },
+    {
+      "seconds": 189.43333333333334,
+      "text": "At three hundred kelvin the thermal energy scale is about zero"
+    },
+    {
+      "seconds": 192.2,
+      "text": "point zero two six electron volts."
+    },
+    {
+      "seconds": 194.73333333333332,
+      "text": "The Fermi–Dirac occupation rounds appreciably only within a narrow energy"
+    },
+    {
+      "seconds": 198.06666666666666,
+      "text": "window near the chemical potential."
+    },
+    {
+      "seconds": 200.3,
+      "text": "Deep states are filled, so the Pauli exclusion principle blocks"
+    },
+    {
+      "seconds": 203.0,
+      "text": "low-energy rearrangements there."
+    },
+    {
+      "seconds": 204.96666666666667,
+      "text": "Near the Fermi energy, electrons can move into nearby empty states."
+    },
+    {
+      "seconds": 208.9,
+      "text": "As we warm the metal, that accessible window grows in proportion"
+    },
+    {
+      "seconds": 212.0,
+      "text": "to temperature."
+    },
+    {
+      "seconds": 213.33333333333334,
+      "text": "At low temperature, the electronic heat capacity grows linearly with"
+    },
+    {
+      "seconds": 216.16666666666666,
+      "text": "temperature."
+    },
+    {
+      "seconds": 217.93333333333334,
+      "text": "Charge and heat are both carried by electrons."
+    },
+    {
+      "seconds": 220.86666666666667,
+      "text": "With the same relaxation time for the two currents, the low-temperature"
+    },
+    {
+      "seconds": 223.86666666666667,
+      "text": "model predicts the Sommerfeld value of the Lorenz number."
+    },
+    {
+      "seconds": 226.9,
+      "text": "In this ideal case the electronic thermal conductivity divided by"
+    },
+    {
+      "seconds": 230.26666666666668,
+      "text": "electrical conductivity and temperature is about two point four four"
+    },
+    {
+      "seconds": 233.9,
+      "text": "times ten to the minus eight watts ohms per kelvin squared."
+    },
+    {
+      "seconds": 237.73333333333332,
+      "text": "The free-electron model keeps a simple parabolic band and a spherical"
+    },
+    {
+      "seconds": 241.03333333333333,
+      "text": "Fermi surface."
+    },
+    {
+      "seconds": 242.6,
+      "text": "A periodic lattice potential changes both and allows band gaps."
+    },
+    {
+      "seconds": 246.56666666666666,
+      "text": "A one-band electron Drude model also gives a negative Hall coefficient,"
+    },
+    {
+      "seconds": 250.66666666666666,
+      "text": "while some metals have positive ones."
+    },
+    {
+      "seconds": 253.4,
+      "text": "Drude gives us a relaxation time and predicts the electrical response."
+    },
+    {
+      "seconds": 257.73333333333335,
+      "text": "Sommerfeld gives us the Fermi surface and explains why the electronic"
+    },
+    {
+      "seconds": 261.6666666666667,
+      "text": "heat capacity is small."
+    },
+    {
+      "seconds": 263.46666666666664,
+      "text": "Try a final comparison."
+    },
+    {
+      "seconds": 265.46666666666664,
+      "text": "Keep the mass and relaxation time fixed, and double the density."
+    },
+    {
+      "seconds": 269.03333333333336,
+      "text": "Which grows faster, the direct-current conductivity or the Fermi energy?"
+    },
+    {
+      "seconds": 273.3666666666667,
+      "text": "Use the two scaling laws to justify your answer."
+    }
+  ],
+  "practice": [
+    {
+      "id": "density-transfer",
+      "prompt": "At fixed relaxation time and mass, which grows faster when electron density doubles?",
+      "choices": [
+        {
+          "text": "DC conductivity",
+          "feedback": "Correct. The conductivity grows by 2, while the Fermi energy grows by 2^(2/3), about 1.59."
+        },
+        {
+          "text": "Fermi energy",
+          "feedback": "Fermi energy depends on the square of the Fermi radius. Doubling density grows the radius by 2^(1/3), so the energy grows by less than a factor of 2."
+        },
+        {
+          "text": "They grow by the same factor",
+          "feedback": "These quantities have different density dependencies. Compare σ₀ ∝ n with E_F ∝ n^(2/3)."
+        }
+      ],
+      "answerIndex": 0,
+      "reviewChapter": "fermi"
+    },
+    {
+      "id": "frequency-transfer",
+      "prompt": "What happens to the 45° lag frequency when the relaxation time doubles?",
+      "choices": [
+        {
+          "text": "It doubles",
+          "feedback": "A longer relaxation time means the response lags at a lower frequency. Keep the product ωτ equal to one."
+        },
+        {
+          "text": "It halves",
+          "feedback": "Correct. A 45° lag occurs at ωτ = 1, so doubling τ halves the required frequency."
+        },
+        {
+          "text": "It is independent of relaxation time",
+          "feedback": "The phase lag is arctan(ωτ). Changing τ changes the frequency needed to keep the same phase lag."
+        }
+      ],
+      "answerIndex": 1,
+      "reviewChapter": "ac"
+    }
+  ],
+  "provenance": {
+    "notesBlob": "e3486e2be963e748eea0bdea57f8aa87a802b10e",
+    "voice": "en_GB-northern_english_male-medium",
+    "voiceModelCard": "https://huggingface.co/rhasspy/piper-voices/blob/e5349433ed883a32f893a434dc43a6c66b95ef7c/en/en_GB/northern_english_male/medium/MODEL_CARD"
+  }
+}
