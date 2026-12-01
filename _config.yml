@@ -1,8 +1,8 @@
 title: SIF3008
 description: >- 
   A blog about SIF3008 Condensed Matter Physics.
-baseurl: "" # Don't change this
-url: "https://ph7klw76.github.io/SIF3008"
+baseurl: "/SIF3008"
+url: "https://ph7klw76.github.io"
 
 theme: jekyll-theme-cayman
 

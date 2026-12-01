@@ -1,65 +1,29 @@
-# SIF3008
+# SIF3008 Condensed Matter Physics
 
-Detailed mathematical descriptions and applications of condensed matter physics to everyday phenomena, along with computational simulations of such phenomena.
+Course notes, mathematical derivations, and simulations covering electronic structure, dielectric response, magnetism, and superconductivity.
 
-![image](https://github.com/user-attachments/assets/bb34fc3f-f9d5-42d6-880c-281020267bc6)
+## Course chapters
 
+| Chapter | Topics |
+| --- | --- |
+| [1. Electronic structure and transport](docs/README.md#chapter-1-electronic-structure-and-transport) | Drude and Sommerfeld models, the Fermi surface, transport, and electronic bands |
+| [2. Dielectrics and ferroelectrics](docs/README.md#chapter-2-dielectrics-and-ferroelectrics) | Polarization, dielectric loss, piezoelectricity, and ferroelectric hysteresis |
+| [3. Magnetism and magnetic recording](docs/README.md#chapter-3-magnetism-and-magnetic-recording) | Exchange, molecular fields, thermal stability, and recording technologies |
+| [4. Superconductivity](docs/README.md#chapter-4-superconductivity) | London equations, BCS theory, Ginzburg–Landau theory, and quantum locking |
 
-## Chapter 1
+The [course index](docs/README.md) includes all notes, [questions and answers](docs/README.md#questions-and-answers), and [learning resources](docs/README.md#learning-resources).
 
-1. [Drude Model & the Free Electron Model](DrudeElectronModel.md)
-2. [Nearly Free Electron Model](Nearly_Free_Electron_Model.md)
-3. [Kronig Penney Model](Kronig-Penney_Model.md)
-4. [Density of States and Fermi-Dirac Distribution](DOSandFermi-Dirac.md)
-5. [Fermi_surface of free electron model](Fermi_Surface_Visualization.md)
-6. [Effective mass](effective_mass.md)
-7. [K-space versus density of state](K-space.md)
-8. [Band-folding](band-folding.md)
-9. [Tight-binding model-Advanced](Tight.md)
+## Run an example
 
+From the repository root, run the two-dimensional Laplace equation example to plot the potential on a square.
 
-## Chapter 2
+```bash
+python -m pip install numpy scipy matplotlib
+python examples/python/laplace_equation_2d.py
+```
 
-1. [Interactive Dielectric Polarization Viewer](polarization.md)
-2. [Piezoelectric Effect Simulator](Piezoelectric_Effect_Simulator.md)
-3. [Dielectric Response](dielectric_responde.md)
-4. [Molecular Polarizability, Dipole Moments, and the Greenhouse Effect](Molecular_Polarizability-Anthropogenic_Global_Warming.md)
-5. [Heating the water](microwave.md)
-6. [Reflection between Metal and Dielectric](metalvsdielectric.md)
-7. [Ferroelectricity](Landau.md)
-8. [hysteresis visualizer](hysteresis.md)
-9. [Application Sand Box](sand_box.md)
+The [examples guide](examples/README.md) lists the other Python scripts, the Kronig–Penney notebook, and simulations embedded in the notes.
 
+## License
 
-## Chapter 3
-
-1. [Exchange Interaction in Magnetism](exchange_interaction.md)
-2. [Molecular Field](molecular_field.md)
-3. [Curie Constant In Magnetism- Advanced](curie_constant_in_magnetism.md)
-4. [Free energy equation in Magnetic system -Advanced](free_energy_masgnetism.md)
-5. [Hard Disk-superparamagnetic](superparamagnetic.md)
-6. [Hard Disk-thermal stability](Thermal_Stability.md)
-7. [Hard Disk -Heat-Assisted Magnetic Recording](HAMR.md)
-8. [Hard Disk- Design of Longitudinal versus Perpendicular Head](Longitudinal_Perpendicular.md)
-9. [Hard Disk- HARM Head- Advanced](Design_of_HAMR_Head.md)
-10. [Modeling Magnetic Interactions with Monte Carlo Simulations-advanced](Magentic_modeling.md)
-11. [Computational Study of the Ising Model via Python Simulation-advanced](https://www.linkedin.com/pulse/computational-study-ising-model-via-python-simulation-kai-lin-woon-gcxjc)
-12. [MeanFiled Theory in Magnetism- Advanced](https://www.linkedin.com/pulse/mean-field-theory-magnetism-kai-lin-woon-o9omc/?trackingId=CMgWb3oEdCAlnjcY6o8zqw%3D%3D)
-   
-## Chapter 4
-
-1. [London Equation](London_Equation.md)
-2. [BSC Theory -Advanced](BSC.md)
-3. [Quantum Locking-Advanced](quantum_locking.md)
-4. [Ginzburg-Landau equation in SuperConductor-Advanced](Ginzburg-Landau.md)
-
-
-## Questions and Answers 
-
-1. [Why there is phase difference between displacement and electric field?](Why_imgainary_permittivity.md)
-2. [Can magnet lose its magnetism over time?](magnet_thermodyanmic.md)
-3. [Are the two electrons in a Cooper pair quantum entangled??](Cooper_pair.md)
-4. [Why the superconducting wavefunction becomes increasingly rigid near the critical temperature?](superconducting_coherence.md)
-5. [Why Unpaired Electrons Are Not Enough to become magnetic?](unpaired.md)
-6. [In the formation of a Cooper pair, why is it necessary for the two electrons to have opposite momenta and opposite spins? Also, during lattice-mediated attraction, how does an electron become attracted to the positive potential (or 'trail') left behind by another electron as it moves through the lattice, given that electrons normally repel each other due to Coulomb repulsion?"](answer.md)
-7. [Heat-Assisted Magnetic Recording (HAMR) versus Microwave-Assisted Magnetic Recording (MAMR), who win and why?](EAHD.md)
+This repository is available under the [MIT license](LICENSE). Earlier file paths are available in the [previous layout](https://github.com/ph7klw76/SIF3008/tree/eb24ce8f30d58a4c4fb6e3e89a4a21db4a7a3b5e).
