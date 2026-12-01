@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore electrical transport and the Fermi sphere with the SIF3008 Drude lecture, interactive questions, and a Python lab.">
+  <title>SIF3008 · Condensed Matter Physics</title>
+  <style>
+    :root { color-scheme: light; --ink: #172a2b; --muted: #465c5b; --accent: #126254; --paper: #fcfaf5; --line: #d1ddd4; --wash: #eaf4ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 system-ui, sans-serif; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .15em; }
+    :focus-visible { outline: 3px solid #a44416; outline-offset: 4px; }
+    .skip { position: absolute; z-index: 1; padding: .6rem 1rem; background: white; transform: translateY(-120%); }
+    .skip:focus { transform: translateY(0); }
+    .wrap { width: min(72rem, calc(100% - 3rem)); margin: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.25rem; padding: .5rem 0; }
+    .brand { color: var(--ink); font-weight: 800; text-decoration: none; }
+    .header-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+    .hero { background: var(--wash); border-bottom: 1px solid var(--line); }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); align-items: center; gap: clamp(2rem, 6vw, 5rem); padding: clamp(2.5rem, 7vw, 6rem) 0; }
+    .kicker { margin: 0 0 .8rem; color: var(--accent); font-weight: 750; }
+    h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -.035em; }
+    h1 { font: 700 clamp(2.8rem, 6vw, 5.5rem)/.98 Georgia, serif; letter-spacing: -.06em; }
+    h2 { font: 700 clamp(2rem, 4.5vw, 3rem)/1.08 Georgia, serif; }
+    h3 { font-size: 1.35rem; }
+    .prediction { max-width: 26ch; margin: 1.4rem 0 1.5rem; font-size: clamp(1.16rem, 2.3vw, 1.5rem); line-height: 1.4; }
+    .button { display: inline-flex; align-items: center; padding: .65rem 1.15rem; min-height: 2.75rem; border-radius: .45rem; color: white; background: var(--accent); font-weight: 750; text-decoration: none; }
+    .button:hover { background: #0b4c41; }
+    figure { margin: 0; min-width: 0; }
+    .cover { display: block; border-radius: .8rem; }
+    .cover img { display: block; width: 100%; height: auto; border-radius: inherit; box-shadow: 0 15px 36px #172a2b26; }
+    figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; }
+    .section { padding: clamp(2.4rem, 6vw, 4.5rem) 0; }
+    .section + .section { border-top: 1px solid var(--line); }
+    .activity-grid, .chapter-grid { padding: 0; margin: 1.65rem 0 0; list-style: none; display: grid; gap: 1rem; }
+    .activity-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .activity-grid li { padding: 1.4rem; border: 1px solid var(--line); border-radius: .75rem; background: white; }
+    .activity-grid p { color: var(--muted); margin: .65rem 0 .75rem; }
+    .activity-grid a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+    .activity-grid .download { display: block; width: fit-content; font-size: .9rem; line-height: 2.75rem; }
+    .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .chapter-grid a { display: block; min-height: 2.75rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: .45rem; font-weight: 650; }
+    footer { border-top: 1px solid var(--line); padding: 1.4rem 0; color: var(--muted); font-size: .9rem; }
+    footer p { margin: 0; }
+    @media (max-width: 48rem) { .hero .wrap { grid-template-columns: 1fr; } .activity-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 34rem) { .wrap { width: calc(100% - 2rem); } .chapter-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="./">SIF3008 · Condensed Matter Physics</a>
+      <a class="header-link" href="#course">Course chapters</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="lecture-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">Electronic structure and transport</p>
+          <h1 id="lecture-title">Drude &amp; free-electron models</h1>
+          <p class="prediction">If the electron density doubles, does the Fermi radius double?</p>
+          <a class="button" href="docs/electronic-structure/drude-interactive/#watch">Watch &amp; Question</a>
+        </div>
+        <figure>
+          <a class="cover" href="docs/electronic-structure/drude-interactive/#watch" aria-label="Watch the Drude and free-electron lecture">
+            <img src="docs/electronic-structure/drude-interactive/assets/cover.webp" width="1280" height="720" alt="Lecture slide with a Fermi sphere and occupied quantum states">
+          </a>
+          <figcaption>Lecture video · 4 min 38 sec</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="activities-title">
+      <h2 id="activities-title">Explore the lecture</h2>
+      <ul class="activity-grid">
+        <li>
+          <h3>Watch &amp; Question</h3>
+          <p>Make a prediction during the video and check your understanding with two review questions.</p>
+          <a href="docs/electronic-structure/drude-interactive/#watch">Start the interactive video</a>
+        </li>
+        <li>
+          <h3>Model explorer</h3>
+          <p>Vary carrier density and relaxation time to see how the model changes conductivity and Fermi radius.</p>
+          <a href="docs/electronic-structure/drude-interactive/#explore">Open the model explorer</a>
+        </li>
+        <li>
+          <h3>Python lab</h3>
+          <p>Use a Jupyter notebook to reproduce the Drude transport and Fermi-sphere calculations.</p>
+          <a href="docs/electronic-structure/drude-interactive/python/lab/index.html?path=drude-lab.ipynb">Launch the Python lab</a>
+          <a class="download" href="docs/electronic-structure/drude-interactive/lab/drude-lab.ipynb" download>Download the notebook</a>
+        </li>
+      </ul>
+    </section>
+    <section class="section wrap" id="course" aria-labelledby="course-title">
+      <h2 id="course-title">Course chapters</h2>
+      <ul class="chapter-grid">
+        <li><a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md#chapter-1-electronic-structure-and-transport">1. Electronic structure and transport</a></li>
+        <li><a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md#chapter-2-dielectrics-and-ferroelectrics">2. Dielectrics and ferroelectrics</a></li>
+        <li><a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md#chapter-3-magnetism-and-magnetic-recording">3. Magnetism and magnetic recording</a></li>
+        <li><a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md#chapter-4-superconductivity">4. Superconductivity</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md">Full course index</a> · <a href="https://github.com/ph7klw76/SIF3008">GitHub repository</a></p>
+    </div>
+  </footer>
+</body>
+</html>
