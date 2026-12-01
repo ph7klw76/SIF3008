@@ -1,0 +1,352 @@
+WEBVTT
+
+00:00:00.233 --> 00:00:03.133
+Why does a wire carry current, and why do
+electrons contribute
+
+00:00:03.133 --> 00:00:04.500
+so little to its heat capacity?
+
+00:00:05.133 --> 00:00:07.933
+We can answer both questions with two
+free-electron models.
+
+00:00:08.667 --> 00:00:11.100
+The Drude model connects scattering to
+Ohm's law.
+
+00:00:11.800 --> 00:00:15.067
+Sommerfeld's quantum model explains the
+missing heat capacity and puts
+
+00:00:15.067 --> 00:00:17.000
+the Wiedemann–Franz law on a firmer
+footing.
+
+00:00:17.733 --> 00:00:21.533
+Drude pictured mobile electrons moving
+through a metal and losing
+
+00:00:21.533 --> 00:00:23.300
+directed momentum through scattering.
+
+00:00:23.867 --> 00:00:26.667
+We describe the ensemble's mean velocity
+with a single momentum
+
+00:00:26.667 --> 00:00:27.900
+relaxation time, τ.
+
+00:00:28.567 --> 00:00:32.233
+An electric field pushes a negatively
+charged electron in the opposite
+
+00:00:32.233 --> 00:00:32.867
+direction.
+
+00:00:33.433 --> 00:00:36.333
+The damping term drives the mean velocity
+back toward zero on
+
+00:00:36.333 --> 00:00:37.433
+the time scale τ.
+
+00:00:38.000 --> 00:00:40.667
+For a steady field, acceleration and
+damping balance.
+
+00:00:41.300 --> 00:00:44.200
+The drift velocity is minus e τ over m,
+times E.
+
+00:00:44.800 --> 00:00:48.333
+Current density is the drift velocity
+times the charge density, −ne.
+
+00:00:48.933 --> 00:00:52.500
+The two negative signs cancel, giving
+conductivity σ equals n e
+
+00:00:52.500 --> 00:00:53.667
+squared τ over m.
+
+00:00:54.333 --> 00:00:57.633
+At fixed carrier density and mass,
+doubling the relaxation time doubles
+
+00:00:57.633 --> 00:00:59.833
+conductivity and halves resistivity.
+
+00:01:00.467 --> 00:01:04.067
+The current grows because electrons retain
+directed momentum longer.
+
+00:01:04.933 --> 00:01:06.967
+Now use the same equation to predict a
+transient.
+
+00:01:07.667 --> 00:01:10.733
+Imagine a uniform field switched on
+suddenly, with zero mean velocity
+
+00:01:10.733 --> 00:01:11.333
+at the start.
+
+00:01:11.967 --> 00:01:14.233
+The current rises as one minus an
+exponential.
+
+00:01:14.867 --> 00:01:18.400
+After one relaxation time it has reached
+about sixty-three percent of
+
+00:01:18.400 --> 00:01:19.367
+its final value.
+
+00:01:19.900 --> 00:01:22.633
+For an illustrative metal with a
+relaxation time of twenty-five
+
+00:01:22.633 --> 00:01:26.100
+femtoseconds, that buildup happens in just
+twenty-five quadrillionths of
+
+00:01:26.100 --> 00:01:26.600
+a second.
+
+00:01:27.467 --> 00:01:30.133
+A second prediction comes from replacing
+the steady field with a
+
+00:01:30.133 --> 00:01:30.767
+sinusoid.
+
+00:01:31.300 --> 00:01:34.633
+The key comparison is the angular
+frequency times the relaxation time,
+
+00:01:34.633 --> 00:01:35.767
+ωτ.
+
+00:01:36.433 --> 00:01:39.500
+When ωτ is much smaller than one, the
+current nearly follows
+
+00:01:39.500 --> 00:01:39.967
+the field.
+
+00:01:40.633 --> 00:01:44.233
+At larger values, electron inertia reduces
+the current amplitude and
+
+00:01:44.233 --> 00:01:45.000
+produces a lag.
+
+00:01:45.733 --> 00:01:49.267
+At ωτ equal to one, the amplitude is about
+seventy-one percent
+
+00:01:49.267 --> 00:01:52.000
+of the direct-current prediction for the
+same field amplitude, and the
+
+00:01:52.000 --> 00:01:53.367
+lag is forty-five degrees.
+
+00:01:54.200 --> 00:01:56.600
+Transport told us how electrons lose
+momentum.
+
+00:01:57.300 --> 00:02:00.633
+Sommerfeld's next question was which
+quantum states the electrons occupy.
+
+00:02:01.333 --> 00:02:04.500
+At zero temperature, the occupied states
+form a sphere in wave-vector
+
+00:02:04.500 --> 00:02:04.967
+space.
+
+00:02:05.733 --> 00:02:08.433
+Suppose the electron density doubles in
+three dimensions.
+
+00:02:09.067 --> 00:02:11.200
+By what factor does the radius of that
+sphere grow?
+
+00:02:11.800 --> 00:02:13.967
+Think about how volume depends on radius.
+
+00:02:22.533 --> 00:02:24.200
+The answer is A, the cube root of two.
+
+00:02:24.867 --> 00:02:27.133
+A sphere's volume grows with the cube of
+its radius, so
+
+00:02:27.133 --> 00:02:30.000
+doubling the number of occupied states
+needs a smaller change in
+
+00:02:30.000 --> 00:02:30.567
+radius.
+
+00:02:31.333 --> 00:02:33.733
+Model a metal as a cubic box with periodic
+boundaries.
+
+00:02:34.333 --> 00:02:36.700
+The allowed wave vectors form a grid with
+spacing two pi
+
+00:02:36.700 --> 00:02:38.500
+over the box length in each direction.
+
+00:02:39.133 --> 00:02:41.333
+Each grid point has two spin states.
+
+00:02:42.000 --> 00:02:44.867
+Multiply the sphere volume by the
+grid-point density and by two,
+
+00:02:44.867 --> 00:02:48.000
+then divide by the real-space volume to
+find the electron density.
+
+00:02:48.633 --> 00:02:51.000
+The result is k F equals the cube root of
+three
+
+00:02:51.000 --> 00:02:51.867
+pi squared n.
+
+00:02:52.433 --> 00:02:55.700
+The free-electron energy grows with k
+squared, so doubling n multiplies
+
+00:02:55.700 --> 00:02:57.933
+the Fermi energy by two to the power
+two-thirds.
+
+00:02:58.667 --> 00:03:02.200
+For a copper-like electron density, the
+free-electron estimate is about
+
+00:03:02.200 --> 00:03:04.200
+seven electron volts for the Fermi energy.
+
+00:03:04.833 --> 00:03:08.300
+That corresponds to a Fermi temperature of
+roughly eighty-two thousand
+
+00:03:08.300 --> 00:03:08.800
+kelvin.
+
+00:03:09.433 --> 00:03:12.200
+At three hundred kelvin the thermal energy
+scale is about zero
+
+00:03:12.200 --> 00:03:14.100
+point zero two six electron volts.
+
+00:03:14.733 --> 00:03:18.067
+The Fermi–Dirac occupation rounds
+appreciably only within a narrow energy
+
+00:03:18.067 --> 00:03:19.667
+window near the chemical potential.
+
+00:03:20.300 --> 00:03:23.000
+Deep states are filled, so the Pauli
+exclusion principle blocks
+
+00:03:23.000 --> 00:03:24.400
+low-energy rearrangements there.
+
+00:03:24.967 --> 00:03:28.200
+Near the Fermi energy, electrons can move
+into nearby empty states.
+
+00:03:28.900 --> 00:03:31.967
+As we warm the metal, that accessible
+window grows in proportion
+
+00:03:32.000 --> 00:03:32.667
+to temperature.
+
+00:03:33.333 --> 00:03:36.167
+At low temperature, the electronic heat
+capacity grows linearly with
+
+00:03:36.167 --> 00:03:36.767
+temperature.
+
+00:03:37.933 --> 00:03:40.267
+Charge and heat are both carried by
+electrons.
+
+00:03:40.867 --> 00:03:43.867
+With the same relaxation time for the two
+currents, the low-temperature
+
+00:03:43.867 --> 00:03:46.233
+model predicts the Sommerfeld value of the
+Lorenz number.
+
+00:03:46.900 --> 00:03:50.267
+In this ideal case the electronic thermal
+conductivity divided by
+
+00:03:50.267 --> 00:03:53.900
+electrical conductivity and temperature is
+about two point four four
+
+00:03:53.900 --> 00:03:57.167
+times ten to the minus eight watts ohms
+per kelvin squared.
+
+00:03:57.733 --> 00:04:01.033
+The free-electron model keeps a simple
+parabolic band and a spherical
+
+00:04:01.033 --> 00:04:01.900
+Fermi surface.
+
+00:04:02.600 --> 00:04:05.900
+A periodic lattice potential changes both
+and allows band gaps.
+
+00:04:06.567 --> 00:04:10.533
+A one-band electron Drude model also gives
+a negative Hall coefficient,
+
+00:04:10.667 --> 00:04:12.533
+while some metals have positive ones.
+
+00:04:13.400 --> 00:04:16.933
+Drude gives us a relaxation time and
+predicts the electrical response.
+
+00:04:17.733 --> 00:04:21.667
+Sommerfeld gives us the Fermi surface and
+explains why the electronic
+
+00:04:21.667 --> 00:04:22.867
+heat capacity is small.
+
+00:04:23.467 --> 00:04:24.833
+Try a final comparison.
+
+00:04:25.467 --> 00:04:28.433
+Keep the mass and relaxation time fixed,
+and double the density.
+
+00:04:29.033 --> 00:04:32.733
+Which grows faster, the direct-current
+conductivity or the Fermi energy?
+
+00:04:33.367 --> 00:04:35.733
+Use the two scaling laws to justify your
+answer.

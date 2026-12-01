@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SIF3008 interactive lecture notes on Drude transport and the Sommerfeld free-electron gas.">
+  <title>Drude &amp; free-electron models · SIF3008</title>
+  <link rel="stylesheet" href="assets/lecture.css">
+  <link rel="stylesheet" href="lab/drude-explorer.css">
+  <script type="module" src="assets/lecture.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#lecture">Skip to lecture</a>
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="course" href="https://github.com/ph7klw76/SIF3008/blob/main/docs/README.md">SIF3008 <span>Condensed Matter Physics</span></a>
+      <nav aria-label="Lecture sections">
+        <a href="#watch">Watch</a>
+        <a href="#notes">Notes</a>
+        <a href="#explore">Explore</a>
+        <a href="#practice">Practice</a>
+      </nav>
+    </div>
+  </header>
+  <main id="lecture" class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Electronic structure and transport</p>
+        <h1>Drude &amp; free-electron models</h1>
+        <p class="intro">Follow the current after a field switches on, then count the quantum states that determine the Fermi surface.</p>
+      </div>
+      <a class="text-link" href="https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/drude-and-free-electron-models.md">Read the full course notes <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section id="watch" aria-labelledby="watch-title" class="watch section">
+      <div class="head-row">
+        <h2 id="watch-title">Watch &amp; question</h2>
+        <span id="duration" class="duration">4:38</span>
+      </div>
+      <div class="watch-grid">
+        <div>
+          <div class="player" id="player">
+            <div id="player-poster" class="player-poster">
+              <img src="assets/cover.webp" width="1280" height="720" alt="Lecture slide with a Fermi sphere and occupied quantum states">
+              <button type="button" id="load-video" class="button button-primary" disabled>
+                <span aria-hidden="true">▶</span> Load interactive video
+              </button>
+            </div>
+            <iframe id="lecture-video" title="Interactive Drude lecture video" allow="fullscreen; encrypted-media" allowfullscreen hidden></iframe>
+          </div>
+          <p id="player-status" class="player-status" role="status" hidden></p>
+          <div class="utility-links">
+            <a id="youtube-link" href="https://youtu.be/tJbWcrcRUUA">Open on YouTube</a>
+            <a href="assets/drude-captions.vtt" download>English captions (VTT)</a>
+            <a id="h5p-download" hidden>Download H5P activity</a>
+          </div>
+        </div>
+        <nav class="chapter-nav" aria-label="Video chapters">
+          <h3>Chapters</h3>
+          <ol id="chapters"></ol>
+          <noscript><p>Open the YouTube link to watch the lecture.</p></noscript>
+        </nav>
+      </div>
+      <details class="transcript">
+        <summary>Read the timed transcript</summary>
+        <div id="transcript-content">
+          <p>The <a href="assets/drude-captions.vtt">English caption file</a> contains the transcript with timestamps.</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="notes" aria-labelledby="notes-title" class="section">
+      <div class="head-row"><h2 id="notes-title">Lecture notes</h2></div>
+      <div class="note-grid">
+        <article class="note" id="transport">
+          <div class="note-head"><h3>Drude transport</h3><a data-chapter="drift">Watch <span aria-hidden="true">↗</span></a></div>
+          <p>An electron accelerates opposite to the electric field. Scattering relaxes the ensemble’s directed momentum with time constant <var>τ</var>. Conventional current points along the applied field.</p>
+          <div class="eq-group">
+            <p class="equation"><var>m</var> d<var>v</var>/d<var>t</var> = −<var>eE</var> − <var>mv</var>/<var>τ</var></p>
+            <p class="equation"><var>J</var> = <var>σ</var><sub>0</sub><var>E</var>, &nbsp; <var>σ</var><sub>0</sub> = <var>ne</var><sup>2</sup><var>τ</var>/<var>m</var></p>
+          </div>
+          <p>Here <var>n</var> is the carrier density in m<sup>−3</sup>, <var>e</var> is the positive elementary charge and <var>m</var> is the electron mass. At fixed <var>n</var> and <var>m</var>, doubling <var>τ</var> doubles the DC conductivity.</p>
+        </article>
+        <article class="note" id="response">
+          <div class="note-head"><h3>Step and AC response</h3><a data-chapter="step">Watch <span aria-hidden="true">↗</span></a></div>
+          <p>Starting with zero current, switching on a constant field gives an exponential rise. The current reaches <strong>63.2%</strong> of its steady value after one relaxation time.</p>
+          <div class="eq-group">
+            <p class="equation"><var>J</var>(<var>t</var>)/<var>J</var><sub>∞</sub> = 1 − e<sup>−<var>t</var>/<var>τ</var></sup></p>
+            <p class="equation"><var>σ</var>(<var>ω</var>)/<var>σ</var><sub>0</sub> = 1/(1 − i<var>ωτ</var>)</p>
+          </div>
+          <p>For the field convention e<sup>−i<var>ωt</var></sup>, the current lags by arctan(<var>ωτ</var>). At <var>ωτ</var> = 1 the amplitude is about 71% of its DC value and the lag is 45°.</p>
+        </article>
+        <article class="note" id="fermi-sphere">
+          <div class="note-head"><h3>The Fermi sphere</h3><a data-chapter="fermi">Watch <span aria-hidden="true">↗</span></a></div>
+          <p>In a large periodic box at 0 K, free electrons fill the lowest-energy wave-vector states. Each occupied point represents two spin states. Counting points inside the sphere makes <var>n</var> proportional to <var>k</var><sub>F</sub><sup>3</sup>.</p>
+          <div class="eq-group">
+            <p class="equation"><var>k</var><sub>F</sub> = (3π<sup>2</sup><var>n</var>)<sup>1/3</sup></p>
+            <p class="equation"><var>E</var><sub>F</sub> = ℏ<sup>2</sup><var>k</var><sub>F</sub><sup>2</sup>/(2<var>m</var>)</p>
+          </div>
+          <p>For the illustrative density 8.5 × 10<sup>28</sup> m<sup>−3</sup>, <var>E</var><sub>F</sub> ≈ 7.0 eV. The model assumes a three-dimensional, noninteracting gas with parabolic dispersion.</p>
+        </article>
+        <article class="note" id="thermal">
+          <div class="note-head"><h3>Heat capacity and model limits</h3><a data-chapter="fermi-scales">Watch <span aria-hidden="true">↗</span></a></div>
+          <p>At 300 K, <var>k</var><sub>B</sub><var>T</var> ≈ 0.026 eV. Occupation changes mainly within a narrow energy range around the chemical potential. At low temperature the electronic heat capacity is proportional to <var>T</var>.</p>
+          <div class="eq-group">
+            <p class="equation"><var>C</var><sub>V,e</sub> ≈ <var>γT</var></p>
+            <p class="equation"><var>L</var><sub>0</sub> = <var>κ</var><sub>e</sub>/(<var>σT</var>) ≈ 2.44 × 10<sup>−8</sup> W Ω K<sup>−2</sup></p>
+          </div>
+          <p><var>κ</var><sub>e</sub> is the electronic thermal conductivity. A periodic lattice potential can open band gaps and change the Fermi surface. A positive Hall coefficient is another clue that the one-band electron model is incomplete.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="explore" aria-labelledby="explore-title" class="section">
+      <div class="head-row">
+        <h2 id="explore-title">Explore the model</h2>
+        <a class="text-link" href="lab/drude-lab.ipynb" download>Download Python notebook</a>
+      </div>
+      <p class="section-lead">Double the density, then compare the changes in conductivity and Fermi energy. Adjust the frequency until the current lags the field by 45°.</p>
+      <div id="drude-explorer"></div>
+      <noscript><p>The sliders require JavaScript. You can run the notebook in Jupyter to explore the same equations.</p></noscript>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-title" class="section">
+      <div class="head-row"><h2 id="practice-title">Check your reasoning</h2></div>
+      <div id="practice-questions" class="practice-grid"></div>
+      <noscript><p>At fixed <var>m</var> and <var>τ</var>, compare the scaling of <var>σ</var><sub>0</sub> and <var>E</var><sub>F</sub> when <var>n</var> doubles.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">
+      <p>Adapted from Kai Lin Woon’s SIF3008 lecture. The model calculations are illustrative.</p>
+      <p><a href="https://github.com/ph7klw76/SIF3008">SIF3008 on GitHub</a> · <a href="https://www.openslr.org/83/">Narrator recording source</a></p>
+    </div>
+  </footer>
+</body>
+</html>

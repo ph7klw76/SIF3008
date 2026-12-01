@@ -4,6 +4,8 @@ permalink: "/DrudeElectronModel.html"
 # The Drude Model & the Free Electron Model:
 ## History, Motivation, Equations, and Limitations
 
+[Open the interactive lecture notes](https://github.com/ph7klw76/SIF3008/tree/main/docs/electronic-structure/drude-interactive) for the video, prediction, and Drude model explorer.
+
 ### 1. Historical Backdrop and Motivation
 
 #### 1.1. Pre-1900 Understanding of Metal Conductivity

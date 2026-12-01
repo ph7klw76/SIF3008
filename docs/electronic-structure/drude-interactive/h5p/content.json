@@ -1,0 +1,215 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {
+          "path": "https://www.youtube.com/watch?v=tJbWcrcRUUA",
+          "mime": "video/YouTube"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "Drude and free-electron models",
+        "hideStartTitle": false,
+        "shortStartDescription": "Watch the lecture, then predict how the Fermi radius changes."
+      },
+      "textTracks": {
+        "videoTrack": []
+      }
+    },
+    "assets": {
+      "interactions": [
+        {
+          "duration": {
+            "from": 134.366667,
+            "to": 142.366667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Predict the Fermi radius</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 64,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>If electron density doubles, by what factor does the Fermi radius grow in three dimensions?</p>",
+              "answers": [
+                {
+                  "text": "<p>2<sup>1/3</sup></p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. Doubling the number density doubles the occupied volume in k-space. The sphere radius grows by the cube root of two.</p>"
+                  }
+                },
+                {
+                  "text": "<p>2</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>A factor of two belongs to the occupied volume. The radius and the volume grow at different rates because the volume is proportional to the radius cubed.</p>"
+                  }
+                },
+                {
+                  "text": "<p>2<sup>2/3</sup></p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>This is the scale factor for the Fermi energy. The energy goes as the square of the Fermi radius.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "f5a9e22e-7288-5256-b940-a4f0778eebcf",
+            "metadata": {
+              "title": "Predict the Fermi radius",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 142.366667,
+              "allowOptOut": true,
+              "message": "Continue to the state-counting derivation.",
+              "seekLabel": "Show the derivation"
+            },
+            "wrong": {
+              "seekTo": 142.366667,
+              "allowOptOut": true,
+              "message": "Review the sphere argument, then revisit the prediction.",
+              "seekLabel": "Review the Fermi sphere"
+            },
+            "requireCompletion": false
+          }
+        }
+      ],
+      "bookmarks": [
+        {
+          "time": 0.0,
+          "label": "Two puzzles in one metal"
+        },
+        {
+          "time": 17.566667,
+          "label": "Drude transport"
+        },
+        {
+          "time": 64.666667,
+          "label": "Switching on the field"
+        },
+        {
+          "time": 87.233333,
+          "label": "Alternating fields"
+        },
+        {
+          "time": 114.033333,
+          "label": "Predict the Fermi radius"
+        },
+        {
+          "time": 142.366667,
+          "label": "Counting quantum states"
+        },
+        {
+          "time": 178.466667,
+          "label": "Heat capacity near the Fermi surface"
+        },
+        {
+          "time": 217.333333,
+          "label": "Heat transport and real metals"
+        },
+        {
+          "time": 253.233333,
+          "label": "Takeaways and practice"
+        }
+      ],
+      "endscreens": []
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "<p>Select the correct statement in each group.</p>",
+          "summaries": [
+            {
+              "summary": [
+                "<p>At fixed carrier density and effective mass, doubling the relaxation time doubles the DC conductivity.</p>",
+                "<p>Doubling the relaxation time halves the DC conductivity at fixed density and mass.</p>",
+                "<p>The DC conductivity is independent of the relaxation time.</p>"
+              ],
+              "tip": "Use the Drude relation σ₀ = ne²τ/m."
+            },
+            {
+              "summary": [
+                "<p>For a three-dimensional free-electron gas, the Fermi radius is proportional to the cube root of density.</p>",
+                "<p>For a three-dimensional free-electron gas, the Fermi radius is proportional to density.</p>",
+                "<p>For a three-dimensional free-electron gas, the Fermi radius is proportional to the square of density.</p>"
+              ],
+              "tip": "Count the occupied states inside a sphere in k-space."
+            }
+          ],
+          "overallFeedback": [],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Try another statement.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "4f0861d0-b582-59d1-ba1c-288dd3ed13a9",
+        "metadata": {
+          "title": "Drude and Fermi-surface summary",
+          "license": "U"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "hasNoAutoPause": false,
+    "showSolutionButton": "off",
+    "retryButton": "on",
+    "showRewind10": true,
+    "showBookmarksmenuOnLoad": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  }
+}
