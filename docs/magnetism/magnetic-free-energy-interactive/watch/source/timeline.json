@@ -1,0 +1,857 @@
+{
+  "title": "Magnetic free energy and Landau–Lifshitz dynamics",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "schemaVersion": 1,
+  "timingMode": "measured-narration",
+  "totalFrames": 6906,
+  "scenes": [
+    {
+      "id": "opening",
+      "chapter": "The tilted magnet",
+      "heading": "Why does a magnet spiral?",
+      "startFrame": 0,
+      "endFrame": 417,
+      "utterances": [
+        {
+          "id": "hook-1",
+          "caption": "Tilt a tiny magnet away from a steady field and let go. Which way does its magnetization move first?",
+          "startFrame": 9,
+          "endFrame": 207
+        },
+        {
+          "id": "hook-2",
+          "caption": "We’ll use free energy to find the effective field, then see how precession and damping turn that field into motion.",
+          "startFrame": 215,
+          "endFrame": 409
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "chapter": "What sets the free energy",
+      "heading": "Five contributions to free energy",
+      "clip": "EnergyTerms",
+      "startFrame": 417,
+      "endFrame": 1479,
+      "utterances": [
+        {
+          "id": "energy-1",
+          "caption": "Exchange penalizes spatial changes in magnetization. The demagnetizing field makes the configuration depend on the sample’s shape. Crystal anisotropy favors particular directions.",
+          "startFrame": 422,
+          "endFrame": 767
+        },
+        {
+          "id": "energy-2",
+          "caption": "Magnetoelastic coupling links magnetization to strain. The Zeeman term favors alignment with the applied field. Together these contributions can favor domains in an extended sample.",
+          "startFrame": 775,
+          "endFrame": 1102
+        },
+        {
+          "id": "energy-3",
+          "caption": "Here we use a macrospin, a single vector of fixed length for a uniformly magnetized sample. Its exchange gradient vanishes. Our field-only example keeps just the Zeeman energy.",
+          "startFrame": 1110,
+          "endFrame": 1471
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "chapter": "From energy to effective field",
+      "heading": "An energy slope gives an effective field",
+      "clip": "EffectiveField",
+      "startFrame": 1479,
+      "endFrame": 2404,
+      "utterances": [
+        {
+          "id": "field-1",
+          "caption": "The effective H field is minus the energy variation with respect to magnetization, divided by mu naught. This convention measures H in amperes per metre.",
+          "startFrame": 1484,
+          "endFrame": 1779
+        },
+        {
+          "id": "field-2",
+          "caption": "For the Zeeman term alone, the effective field equals the applied field. The vector can tilt on its sphere, so only the component of the field tangent to the sphere can change its direction.",
+          "startFrame": 1787,
+          "endFrame": 2107
+        },
+        {
+          "id": "field-3",
+          "caption": "At a stationary direction the cross product vanishes. The field may still be nonzero. To tell a minimum from a maximum, inspect nearby directions.",
+          "startFrame": 2115,
+          "endFrame": 2396
+        }
+      ]
+    },
+    {
+      "id": "predict-precession",
+      "heading": "Predict the undamped motion",
+      "question": "fixed-angle",
+      "startFrame": 2404,
+      "endFrame": 2898,
+      "utterances": [
+        {
+          "id": "predict-1",
+          "caption": "Start sixty degrees from the field and turn damping off. What happens to the angle between magnetization and field? Take a moment to choose.",
+          "startFrame": 2409,
+          "endFrame": 2680
+        }
+      ]
+    },
+    {
+      "id": "precession",
+      "chapter": "Precession with damping off",
+      "heading": "Precession follows a contour of constant energy",
+      "clip": "PrecessionCone",
+      "startFrame": 2898,
+      "endFrame": 3588,
+      "utterances": [
+        {
+          "id": "precession-1",
+          "caption": "The angle stays fixed. The first Landau–Lifshitz term is minus gamma times the cross product of magnetization and field. It moves the tip sideways, perpendicular to both vectors.",
+          "startFrame": 2903,
+          "endFrame": 3231
+        },
+        {
+          "id": "precession-2",
+          "caption": "The magnetization traces a cone. Its length and its projection onto the field both stay constant. The Zeeman energy therefore stays constant, even though the direction is changing.",
+          "startFrame": 3239,
+          "endFrame": 3580
+        }
+      ]
+    },
+    {
+      "id": "damping",
+      "chapter": "Damping and energy loss",
+      "heading": "Damping pulls the orbit downhill",
+      "clip": "DampingSpiral",
+      "startFrame": 3588,
+      "endFrame": 4234,
+      "utterances": [
+        {
+          "id": "damping-1",
+          "caption": "Turn damping on and keep the initial tilt fixed. The double cross product adds motion along the tangent component of the effective field. The orbit now spirals toward the applied field.",
+          "startFrame": 3593,
+          "endFrame": 3909
+        },
+        {
+          "id": "damping-2",
+          "caption": "Both torques are perpendicular to magnetization, so its length remains fixed. The energy changes because the damped orbit increases the component of magnetization along the field.",
+          "startFrame": 3917,
+          "endFrame": 4226
+        }
+      ]
+    },
+    {
+      "id": "trace",
+      "heading": "Why the energy cannot rise in this model",
+      "clip": "EnergyTrace",
+      "startFrame": 4234,
+      "endFrame": 4965,
+      "utterances": [
+        {
+          "id": "trace-1",
+          "caption": "Take the field dot product of the equation. The precession term drops out. With a static energy, the energy derivative is minus a positive coefficient times the squared length of the cross product.",
+          "startFrame": 4239,
+          "endFrame": 4621
+        },
+        {
+          "id": "trace-2",
+          "caption": "The flat curve is undamped. The falling curve uses damping of zero point one eight. Here the energy falls toward its aligned minimum, and the fall slows as the torque tends to zero.",
+          "startFrame": 4629,
+          "endFrame": 4957
+        }
+      ]
+    },
+    {
+      "id": "predict-minima",
+      "chapter": "Anisotropy and metastability",
+      "heading": "Predict the fate of the reverse direction",
+      "question": "metastability",
+      "startFrame": 4965,
+      "endFrame": 5485,
+      "utterances": [
+        {
+          "id": "predict-2",
+          "caption": "Now add an easy axis along the applied field. The reverse direction has zero torque. Is that enough to tell whether a tiny tilt grows or shrinks?",
+          "startFrame": 4970,
+          "endFrame": 5267
+        }
+      ]
+    },
+    {
+      "id": "minima",
+      "heading": "A stationary direction can lose stability",
+      "clip": "CompetingMinima",
+      "startFrame": 5485,
+      "endFrame": 6224,
+      "utterances": [
+        {
+          "id": "minima-1",
+          "caption": "Compare nearby energies. With a weak field, the reverse direction is a local minimum. A small tilt raises the energy, so damping brings it back even though the other direction has lower energy.",
+          "startFrame": 5490,
+          "endFrame": 5840
+        },
+        {
+          "id": "minima-2",
+          "caption": "Increase the field past the anisotropy threshold and the reverse minimum disappears. Exactly at the reverse direction the torque is still zero, but a small tilt now takes the system downhill.",
+          "startFrame": 5848,
+          "endFrame": 6216
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "chapter": "Apply the model",
+      "heading": "Can you recover the switching threshold?",
+      "startFrame": 6224,
+      "endFrame": 6906,
+      "utterances": [
+        {
+          "id": "closing-1",
+          "caption": "Expand the energy near the reverse direction. Which coefficient changes sign when the field crosses the threshold? Then use the companion Python model to compare both sides.",
+          "startFrame": 6229,
+          "endFrame": 6531
+        },
+        {
+          "id": "closing-2",
+          "caption": "This threshold belongs to a uniform, zero-temperature model. A real sample can switch through spatial variations, and thermal fluctuations can change when it switches.",
+          "startFrame": 6539,
+          "endFrame": 6838
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "opening",
+      "title": "The tilted magnet",
+      "startFrame": 0
+    },
+    {
+      "id": "energy",
+      "title": "What sets the free energy",
+      "startFrame": 417
+    },
+    {
+      "id": "field",
+      "title": "From energy to effective field",
+      "startFrame": 1479
+    },
+    {
+      "id": "precession",
+      "title": "Precession with damping off",
+      "startFrame": 2898
+    },
+    {
+      "id": "damping",
+      "title": "Damping and energy loss",
+      "startFrame": 3588
+    },
+    {
+      "id": "predict-minima",
+      "title": "Anisotropy and metastability",
+      "startFrame": 4965
+    },
+    {
+      "id": "closing",
+      "title": "Apply the model",
+      "startFrame": 6224
+    }
+  ],
+  "questions": [
+    {
+      "id": "fixed-angle",
+      "holdSeconds": 7,
+      "reviewScene": "field",
+      "prompt": "With damping off, what happens to the angle to the field?",
+      "choices": [
+        "It decreases toward zero.",
+        "It stays at 60°.",
+        "It grows toward 180°."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Damping would shrink the angle. The undamped torque preserves the projection on the field.",
+        "Yes. The precession velocity is perpendicular to the field, so the projection is fixed.",
+        "The torque moves the tip around the field. Its component along the field is zero."
+      ],
+      "questionStartFrame": 2404,
+      "holdStartFrame": 2688,
+      "holdEndFrame": 2898,
+      "revealFrame": 2898,
+      "reviewFrame": 1479,
+      "answerScene": "precession"
+    },
+    {
+      "id": "metastability",
+      "holdSeconds": 7,
+      "reviewScene": "trace",
+      "prompt": "The reverse direction has zero torque. What establishes its stability?",
+      "choices": [
+        "Its torque is exactly zero.",
+        "Its energy is higher than the aligned state’s.",
+        "The energy rises under a small tilt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "A local maximum can also have zero torque. Compare nearby directions.",
+        "Another direction can be lower in energy while the reverse direction is a local minimum.",
+        "Yes. A strict local rise in energy makes the reverse direction a minimum under small tilts."
+      ],
+      "questionStartFrame": 4965,
+      "holdStartFrame": 5275,
+      "holdEndFrame": 5485,
+      "revealFrame": 5485,
+      "reviewFrame": 4234,
+      "answerScene": "minima"
+    }
+  ],
+  "captions": [
+    {
+      "id": "hook-1",
+      "text": "Tilt a tiny magnet away from a steady\nfield and let go.",
+      "startSeconds": 0.33001700680272106,
+      "endSeconds": 3.885017006802721,
+      "startFrame": 10,
+      "endFrame": 117
+    },
+    {
+      "id": "hook-1",
+      "text": "Which way does its magnetization move\nfirst?",
+      "startSeconds": 4.350017006802721,
+      "endSeconds": 6.825017006802722,
+      "startFrame": 131,
+      "endFrame": 205
+    },
+    {
+      "id": "hook-2",
+      "text": "We’ll use free energy to find the\neffective field, then see how precession",
+      "startSeconds": 7.196683673469388,
+      "endSeconds": 11.25668367346939,
+      "startFrame": 216,
+      "endFrame": 338
+    },
+    {
+      "id": "hook-2",
+      "text": "and damping turn that field into motion.",
+      "startSeconds": 11.25668367346939,
+      "endSeconds": 13.625850340136054,
+      "startFrame": 338,
+      "endFrame": 409
+    },
+    {
+      "id": "energy-1",
+      "text": "Exchange penalizes spatial changes in\nmagnetization.",
+      "startSeconds": 14.169178004535148,
+      "endSeconds": 17.384178004535148,
+      "startFrame": 425,
+      "endFrame": 522
+    },
+    {
+      "id": "energy-1",
+      "text": "The demagnetizing field makes the\nconfiguration depend on the sample’s",
+      "startSeconds": 17.769178004535146,
+      "endSeconds": 21.529178004535147,
+      "startFrame": 533,
+      "endFrame": 646
+    },
+    {
+      "id": "energy-1",
+      "text": "shape.",
+      "startSeconds": 21.529178004535147,
+      "endSeconds": 21.979178004535147,
+      "startFrame": 646,
+      "endFrame": 659
+    },
+    {
+      "id": "energy-1",
+      "text": "Crystal anisotropy favors particular\ndirections.",
+      "startSeconds": 22.289178004535145,
+      "endSeconds": 25.50417800453515,
+      "startFrame": 669,
+      "endFrame": 765
+    },
+    {
+      "id": "energy-2",
+      "text": "Magnetoelastic coupling links\nmagnetization to strain.",
+      "startSeconds": 25.895844671201814,
+      "endSeconds": 29.290844671201814,
+      "startFrame": 777,
+      "endFrame": 879
+    },
+    {
+      "id": "energy-2",
+      "text": "The Zeeman term favors alignment with the\napplied field.",
+      "startSeconds": 29.775844671201813,
+      "endSeconds": 32.770844671201814,
+      "startFrame": 893,
+      "endFrame": 983
+    },
+    {
+      "id": "energy-2",
+      "text": "Together these contributions can favor\ndomains in an extended sample.",
+      "startSeconds": 33.11584467120181,
+      "endSeconds": 36.73167800453515,
+      "startFrame": 993,
+      "endFrame": 1102
+    },
+    {
+      "id": "energy-3",
+      "text": "Here we use a macrospin, a single vector\nof fixed length for a uniformly",
+      "startSeconds": 37.05251133786848,
+      "endSeconds": 41.91251133786848,
+      "startFrame": 1112,
+      "endFrame": 1257
+    },
+    {
+      "id": "energy-3",
+      "text": "magnetized sample.",
+      "startSeconds": 41.91251133786848,
+      "endSeconds": 43.10751133786848,
+      "startFrame": 1257,
+      "endFrame": 1293
+    },
+    {
+      "id": "energy-3",
+      "text": "Its exchange gradient vanishes.",
+      "startSeconds": 43.35251133786848,
+      "endSeconds": 45.24751133786848,
+      "startFrame": 1301,
+      "endFrame": 1357
+    },
+    {
+      "id": "energy-3",
+      "text": "Our field-only example keeps just the\nZeeman energy.",
+      "startSeconds": 45.69251133786848,
+      "endSeconds": 49.00167800453515,
+      "startFrame": 1371,
+      "endFrame": 1470
+    },
+    {
+      "id": "field-1",
+      "text": "The effective H field is minus the energy\nvariation with respect to",
+      "startSeconds": 49.499178004535146,
+      "endSeconds": 53.39917800453515,
+      "startFrame": 1485,
+      "endFrame": 1602
+    },
+    {
+      "id": "field-1",
+      "text": "magnetization, divided by mu naught.",
+      "startSeconds": 53.39917800453515,
+      "endSeconds": 55.93417800453515,
+      "startFrame": 1602,
+      "endFrame": 1678
+    },
+    {
+      "id": "field-1",
+      "text": "This convention measures H in amperes per\nmetre.",
+      "startSeconds": 56.37917800453515,
+      "endSeconds": 59.274178004535145,
+      "startFrame": 1691,
+      "endFrame": 1778
+    },
+    {
+      "id": "field-2",
+      "text": "For the Zeeman term alone, the effective\nfield equals the applied field.",
+      "startSeconds": 59.59668367346939,
+      "endSeconds": 63.891683673469394,
+      "startFrame": 1788,
+      "endFrame": 1917
+    },
+    {
+      "id": "field-2",
+      "text": "The vector can tilt on its sphere, so only\nthe component of the field tangent",
+      "startSeconds": 64.21668367346939,
+      "endSeconds": 68.4566836734694,
+      "startFrame": 1927,
+      "endFrame": 2054
+    },
+    {
+      "id": "field-2",
+      "text": "to the sphere can change its direction.",
+      "startSeconds": 68.4566836734694,
+      "endSeconds": 70.23251700680272,
+      "startFrame": 2054,
+      "endFrame": 2107
+    },
+    {
+      "id": "field-3",
+      "text": "At a stationary direction the cross\nproduct vanishes.",
+      "startSeconds": 70.56251133786849,
+      "endSeconds": 73.39751133786848,
+      "startFrame": 2117,
+      "endFrame": 2202
+    },
+    {
+      "id": "field-3",
+      "text": "The field may still be nonzero.",
+      "startSeconds": 73.92251133786849,
+      "endSeconds": 75.69751133786848,
+      "startFrame": 2218,
+      "endFrame": 2271
+    },
+    {
+      "id": "field-3",
+      "text": "To tell a minimum from a maximum, inspect\nnearby directions.",
+      "startSeconds": 76.08251133786848,
+      "endSeconds": 79.71751133786847,
+      "startFrame": 2282,
+      "endFrame": 2392
+    },
+    {
+      "id": "predict-1",
+      "text": "Start sixty degrees from the field and\nturn damping off.",
+      "startSeconds": 80.37251133786847,
+      "endSeconds": 83.66751133786848,
+      "startFrame": 2411,
+      "endFrame": 2510
+    },
+    {
+      "id": "predict-1",
+      "text": "What happens to the angle between\nmagnetization and field?",
+      "startSeconds": 84.21251133786848,
+      "endSeconds": 87.46751133786847,
+      "startFrame": 2526,
+      "endFrame": 2624
+    },
+    {
+      "id": "predict-1",
+      "text": "Take a moment to choose.",
+      "startSeconds": 88.09251133786847,
+      "endSeconds": 89.32834467120182,
+      "startFrame": 2643,
+      "endFrame": 2680
+    },
+    {
+      "id": "precession-1",
+      "text": "The angle stays fixed.",
+      "startSeconds": 96.80917800453514,
+      "endSeconds": 98.06417800453515,
+      "startFrame": 2904,
+      "endFrame": 2942
+    },
+    {
+      "id": "precession-1",
+      "text": "The first Landau–Lifshitz term is minus\ngamma times the cross product of",
+      "startSeconds": 98.36917800453514,
+      "endSeconds": 102.60917800453515,
+      "startFrame": 2951,
+      "endFrame": 3078
+    },
+    {
+      "id": "precession-1",
+      "text": "magnetization and field.",
+      "startSeconds": 102.60917800453515,
+      "endSeconds": 104.12417800453515,
+      "startFrame": 3078,
+      "endFrame": 3124
+    },
+    {
+      "id": "precession-1",
+      "text": "It moves the tip sideways, perpendicular\nto both vectors.",
+      "startSeconds": 104.40917800453515,
+      "endSeconds": 107.67834467120181,
+      "startFrame": 3132,
+      "endFrame": 3230
+    },
+    {
+      "id": "precession-2",
+      "text": "The magnetization traces a cone.",
+      "startSeconds": 107.99668367346939,
+      "endSeconds": 110.05168367346938,
+      "startFrame": 3240,
+      "endFrame": 3302
+    },
+    {
+      "id": "precession-2",
+      "text": "Its length and its projection onto the\nfield both stay constant.",
+      "startSeconds": 110.4766836734694,
+      "endSeconds": 114.17168367346939,
+      "startFrame": 3314,
+      "endFrame": 3425
+    },
+    {
+      "id": "precession-2",
+      "text": "The Zeeman energy therefore stays\nconstant, even though the direction is",
+      "startSeconds": 114.4166836734694,
+      "endSeconds": 118.73668367346939,
+      "startFrame": 3433,
+      "endFrame": 3562
+    },
+    {
+      "id": "precession-2",
+      "text": "changing.",
+      "startSeconds": 118.73668367346939,
+      "endSeconds": 119.31168367346939,
+      "startFrame": 3562,
+      "endFrame": 3579
+    },
+    {
+      "id": "damping-1",
+      "text": "Turn damping on and keep the initial tilt\nfixed.",
+      "startSeconds": 119.79917800453515,
+      "endSeconds": 122.53417800453515,
+      "startFrame": 3594,
+      "endFrame": 3676
+    },
+    {
+      "id": "damping-1",
+      "text": "The double cross product adds motion along\nthe tangent component of the",
+      "startSeconds": 122.95917800453515,
+      "endSeconds": 126.39917800453514,
+      "startFrame": 3689,
+      "endFrame": 3792
+    },
+    {
+      "id": "damping-1",
+      "text": "effective field.",
+      "startSeconds": 126.39917800453514,
+      "endSeconds": 127.27417800453514,
+      "startFrame": 3792,
+      "endFrame": 3818
+    },
+    {
+      "id": "damping-1",
+      "text": "The orbit now spirals toward the applied\nfield.",
+      "startSeconds": 127.63917800453514,
+      "endSeconds": 130.21417800453514,
+      "startFrame": 3829,
+      "endFrame": 3906
+    },
+    {
+      "id": "damping-2",
+      "text": "Both torques are perpendicular to\nmagnetization, so its length remains",
+      "startSeconds": 130.65917800453514,
+      "endSeconds": 134.59917800453513,
+      "startFrame": 3920,
+      "endFrame": 4038
+    },
+    {
+      "id": "damping-2",
+      "text": "fixed.",
+      "startSeconds": 134.59917800453513,
+      "endSeconds": 135.07417800453516,
+      "startFrame": 4038,
+      "endFrame": 4052
+    },
+    {
+      "id": "damping-2",
+      "text": "The energy changes because the damped\norbit increases the component of",
+      "startSeconds": 135.37917800453513,
+      "endSeconds": 139.19917800453516,
+      "startFrame": 4061,
+      "endFrame": 4176
+    },
+    {
+      "id": "damping-2",
+      "text": "magnetization along the field.",
+      "startSeconds": 139.19917800453516,
+      "endSeconds": 140.81417800453514,
+      "startFrame": 4176,
+      "endFrame": 4224
+    },
+    {
+      "id": "trace-1",
+      "text": "Take the field dot product of the\nequation.",
+      "startSeconds": 141.33251133786848,
+      "endSeconds": 143.6875113378685,
+      "startFrame": 4240,
+      "endFrame": 4311
+    },
+    {
+      "id": "trace-1",
+      "text": "The precession term drops out.",
+      "startSeconds": 144.17251133786849,
+      "endSeconds": 145.9075113378685,
+      "startFrame": 4325,
+      "endFrame": 4377
+    },
+    {
+      "id": "trace-1",
+      "text": "With a static energy, the energy\nderivative is minus a positive coefficient",
+      "startSeconds": 146.2925113378685,
+      "endSeconds": 151.1275113378685,
+      "startFrame": 4389,
+      "endFrame": 4534
+    },
+    {
+      "id": "trace-1",
+      "text": "times the squared length of the cross\nproduct.",
+      "startSeconds": 151.3125113378685,
+      "endSeconds": 153.92751133786848,
+      "startFrame": 4539,
+      "endFrame": 4618
+    },
+    {
+      "id": "trace-2",
+      "text": "The flat curve is undamped.",
+      "startSeconds": 154.33001700680273,
+      "endSeconds": 155.84501700680272,
+      "startFrame": 4630,
+      "endFrame": 4675
+    },
+    {
+      "id": "trace-2",
+      "text": "The falling curve uses damping of zero\npoint one eight.",
+      "startSeconds": 156.23001700680274,
+      "endSeconds": 159.28501700680275,
+      "startFrame": 4687,
+      "endFrame": 4779
+    },
+    {
+      "id": "trace-2",
+      "text": "Here the energy falls toward its aligned\nminimum, and the fall slows as the",
+      "startSeconds": 159.75001700680272,
+      "endSeconds": 163.89001700680274,
+      "startFrame": 4793,
+      "endFrame": 4917
+    },
+    {
+      "id": "trace-2",
+      "text": "torque tends to zero.",
+      "startSeconds": 163.89001700680274,
+      "endSeconds": 165.22501700680274,
+      "startFrame": 4917,
+      "endFrame": 4957
+    },
+    {
+      "id": "predict-2",
+      "text": "Now add an easy axis along the applied\nfield.",
+      "startSeconds": 165.74917800453514,
+      "endSeconds": 168.64417800453515,
+      "startFrame": 4972,
+      "endFrame": 5059
+    },
+    {
+      "id": "predict-2",
+      "text": "The reverse direction has zero torque.",
+      "startSeconds": 169.12917800453513,
+      "endSeconds": 171.40417800453514,
+      "startFrame": 5074,
+      "endFrame": 5142
+    },
+    {
+      "id": "predict-2",
+      "text": "Is that enough to tell whether a tiny tilt\ngrows or shrinks?",
+      "startSeconds": 171.84917800453513,
+      "endSeconds": 175.46417800453514,
+      "startFrame": 5155,
+      "endFrame": 5264
+    },
+    {
+      "id": "minima-1",
+      "text": "Compare nearby energies.",
+      "startSeconds": 183.03251133786847,
+      "endSeconds": 184.58751133786848,
+      "startFrame": 5491,
+      "endFrame": 5538
+    },
+    {
+      "id": "minima-1",
+      "text": "With a weak field, the reverse direction\nis a local minimum.",
+      "startSeconds": 184.97251133786847,
+      "endSeconds": 188.2875113378685,
+      "startFrame": 5549,
+      "endFrame": 5649
+    },
+    {
+      "id": "minima-1",
+      "text": "A small tilt raises the energy, so damping\nbrings it back even though the",
+      "startSeconds": 188.5125113378685,
+      "endSeconds": 192.7325113378685,
+      "startFrame": 5655,
+      "endFrame": 5782
+    },
+    {
+      "id": "minima-1",
+      "text": "other direction has lower energy.",
+      "startSeconds": 192.7325113378685,
+      "endSeconds": 194.62751133786847,
+      "startFrame": 5782,
+      "endFrame": 5839
+    },
+    {
+      "id": "minima-2",
+      "text": "Increase the field past the anisotropy\nthreshold and the reverse minimum",
+      "startSeconds": 195.00584467120183,
+      "endSeconds": 199.42584467120182,
+      "startFrame": 5850,
+      "endFrame": 5983
+    },
+    {
+      "id": "minima-2",
+      "text": "disappears.",
+      "startSeconds": 199.42584467120182,
+      "endSeconds": 200.22084467120183,
+      "startFrame": 5983,
+      "endFrame": 6007
+    },
+    {
+      "id": "minima-2",
+      "text": "Exactly at the reverse direction the\ntorque is still zero, but a small tilt",
+      "startSeconds": 200.6858446712018,
+      "endSeconds": 205.26084467120182,
+      "startFrame": 6021,
+      "endFrame": 6158
+    },
+    {
+      "id": "minima-2",
+      "text": "now takes the system downhill.",
+      "startSeconds": 205.42584467120182,
+      "endSeconds": 207.16084467120183,
+      "startFrame": 6163,
+      "endFrame": 6215
+    },
+    {
+      "id": "closing-1",
+      "text": "Expand the energy near the reverse\ndirection.",
+      "startSeconds": 207.7258446712018,
+      "endSeconds": 210.08084467120182,
+      "startFrame": 6232,
+      "endFrame": 6302
+    },
+    {
+      "id": "closing-1",
+      "text": "Which coefficient changes sign when the\nfield crosses the threshold?",
+      "startSeconds": 210.4458446712018,
+      "endSeconds": 214.0008446712018,
+      "startFrame": 6313,
+      "endFrame": 6420
+    },
+    {
+      "id": "closing-1",
+      "text": "Then use the companion Python model to\ncompare both sides.",
+      "startSeconds": 214.32584467120182,
+      "endSeconds": 217.64084467120182,
+      "startFrame": 6430,
+      "endFrame": 6529
+    },
+    {
+      "id": "closing-2",
+      "text": "This threshold belongs to a uniform,\nzero-temperature model.",
+      "startSeconds": 218.04917800453515,
+      "endSeconds": 221.74417800453514,
+      "startFrame": 6541,
+      "endFrame": 6652
+    },
+    {
+      "id": "closing-2",
+      "text": "A real sample can switch through spatial\nvariations, and thermal fluctuations",
+      "startSeconds": 222.08917800453514,
+      "endSeconds": 226.36917800453514,
+      "startFrame": 6663,
+      "endFrame": 6791
+    },
+    {
+      "id": "closing-2",
+      "text": "can change when it switches.",
+      "startSeconds": 226.36917800453514,
+      "endSeconds": 227.90417800453514,
+      "startFrame": 6791,
+      "endFrame": 6837
+    }
+  ]
+}

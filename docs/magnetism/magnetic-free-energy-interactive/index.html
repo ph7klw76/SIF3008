@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive SIF3008 lesson on magnetic free energy, precession, damping and metastability.">
+  <title>Magnetic free energy and Landau–Lifshitz dynamics | SIF3008</title>
+  <link rel="stylesheet" href="assets/lesson.css">
+  <script src="assets/watch.js" defer></script>
+  <script src="assets/model.js" defer></script>
+  <script src="assets/explorer.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../../index.html">SIF3008 <small>Condensed Matter Physics</small></a>
+      <nav aria-label="Lesson sections"><a id="watch-nav" href="#watch">Watch</a><a href="#explore">Explore</a><a href="#lab">Python lab</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-text">
+        <a class="context" href="../../#chapter-3-magnetism-and-magnetic-recording">Chapter 3 · Magnetism</a>
+        <h1 id="title">Magnetic<br> free energy</h1>
+        <p class="subtitle">Landau–Lifshitz dynamics</p>
+        <p class="prediction">Tip a small magnet 60° away from a steady field. Which way does it move first?</p>
+        <div class="actions"><a class="button primary" href="#watch" id="watch-hero">Watch &amp; Question <span aria-hidden="true">↓</span></a><a class="text-link" href="physics-notes.html">Read the derivation <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="hero-diagram">
+        <div class="field-diagram" role="img" aria-label="A unit magnetization vector m at an initial angle of 60 degrees to the applied field">
+          <div class="outer-ring"></div><div class="inner-ring"></div><div class="axis axis-h"></div><div class="axis axis-v"></div>
+          <div class="field-vector"></div><div class="magnet-vector"></div><div class="origin"></div>
+          <span class="field-name">Applied field</span><span class="magnet-name">m</span><span class="angle">60°</span>
+        </div>
+        <figcaption>Initial direction in the lecture’s macrospin model</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="watch" aria-labelledby="watch-title">
+      <div class="section-heading">
+        <div><p class="context">Watch &amp; Question</p><h2 id="watch-title">From slope to motion</h2></div>
+        <p>The 3:50 lecture pauses twice for a prediction. Use the chapter controls to revisit a derivation or comparison.</p>
+      </div>
+      <div class="watch-layout">
+        <div class="watch-video">
+          <iframe id="watch-player" title="Magnetic free energy video with timed questions" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <p id="watch-status" role="status">Loading the interactive player.</p>
+          <noscript>Enable JavaScript for timed questions, or open the video and captions below.</noscript>
+        </div>
+        <aside class="chapter-panel" aria-label="Lecture navigation">
+          <h3>Chapters</h3><div class="chapter-list" id="watch-chapters"></div>
+          <div class="watch-links">
+            <a id="watch-direct" href="media/magnetic-free-energy-and-landau-lifshitz.mp4">Open the video</a>
+            <a href="watch/captions.vtt" download>English captions</a>
+            <a href="watch/magnetic-free-energy-video.h5p" download>Download H5P video activity</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="explore" aria-labelledby="explore-title">
+      <div class="section-heading">
+        <div><p class="context">Model explorer</p><h2 id="explore-title">Change one parameter</h2></div>
+        <p>Use a synthetic single-domain magnet in a static field with its magnitude held fixed. Predict the outcome, then change a control.</p>
+      </div>
+      <div class="explorer">
+        <div class="mode-group" role="group" aria-label="Choose a model">
+          <button type="button" id="motion-mode" aria-pressed="true" aria-controls="motion-panel">Motion in a field</button>
+          <button type="button" id="landscape-mode" aria-pressed="false" aria-controls="landscape-panel">Energy landscape</button>
+        </div>
+        <noscript><p class="notice">Enable JavaScript to use the explorer. The derivation and the downloadable notebook are also available on this page.</p></noscript>
+        <div class="explore-panel" id="motion-panel">
+          <div class="controls">
+            <h3>Precession and damping</h3>
+            <p>The applied field is 0.10 T along +z. Compare your trajectory with the undamped case from the same initial angle.</p>
+            <label for="damping">LL damping ratio <output id="damping-value" for="damping">0.18</output></label>
+            <input id="damping" type="range" min="0" max="0.40" step="0.01" value="0.18">
+            <label for="tilt">Initial angle <output id="tilt-value" for="tilt">60°</output></label>
+            <input id="tilt" type="range" min="10" max="170" step="1" value="60">
+            <p class="result" id="motion-result" role="status" aria-atomic="true"></p>
+          </div>
+          <div class="plots two-plots">
+            <figure><canvas id="orbit-chart" role="img" aria-label="Projection of the magnetization path"></canvas><figcaption>Magnetization path. The circle marks its starting direction.</figcaption></figure>
+            <figure><canvas id="energy-chart" role="img" aria-label="Zeeman energy versus dimensionless time"></canvas><figcaption>Zeeman energy. Dashed line shows zero damping.</figcaption></figure>
+          </div>
+        </div>
+        <div class="explore-panel" id="landscape-panel" hidden>
+          <div class="controls">
+            <h3>Stability at 180°</h3>
+            <p>The easy axis and field are parallel. Vary the field across the 0.10 T anisotropy threshold and inspect the curve near 180°.</p>
+            <label for="ratio">Applied field / threshold <output id="ratio-value" for="ratio">0.50</output></label>
+            <input id="ratio" type="range" min="0" max="1.50" step="0.01" value="0.50">
+            <p class="result" id="landscape-result" role="status" aria-atomic="true"></p>
+          </div>
+          <div class="plots"><figure><canvas id="landscape-chart" role="img" aria-label="Energy versus angle for a uniaxial magnet in an axial field"></canvas><figcaption>The open circle marks the top of the barrier when it exists. The solid point marks the reverse direction.</figcaption></figure></div>
+        </div>
+      </div>
+      <div class="principles">
+        <div><h3>Why the length stays fixed</h3><p>Both terms in the Landau–Lifshitz equation are perpendicular to the magnetization. Damping changes its direction and lowers static free energy.</p></div>
+        <div><h3>Why torque alone is insufficient</h3><p>Parallel and antiparallel directions are stationary in an axial field. Nearby energies tell you whether a small tilt will grow or shrink.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="practice" aria-labelledby="practice-title">
+      <div class="section-heading">
+        <div><p class="context">Practice</p><h2 id="practice-title">Check your reasoning</h2></div>
+        <p>Consider a changing applied field and identify which assumption of the damping argument no longer holds.</p>
+      </div>
+      <div class="practice-card">
+        <h3>A sudden field reversal</h3>
+        <p>Predict what happens to the Zeeman energy when the applied field reverses direction before the magnetization has time to rotate.</p>
+        <div class="actions"><a class="button secondary" href="watch/practice.html">Open practice <span aria-hidden="true">↗</span></a><a class="text-link" href="watch/magnetic-free-energy-practice.h5p" download>Download H5P practice</a></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab" aria-labelledby="lab-title">
+      <div><p class="context">Python lab</p><h2 id="lab-title">Compute both sides of the threshold</h2><p>Compare the numerical precession with an exact solution, test the damping law, then perturb the reverse direction just below and just above the threshold.</p></div>
+      <div><a class="button primary" href="python/lab/index.html?path=magnetic-free-energy-lab.ipynb">Launch Python lab <span aria-hidden="true">↗</span></a><a class="text-link" href="lab/magnetic-free-energy-lab.ipynb" download>Download notebook <span aria-hidden="true">↓</span></a></div>
+      <p class="lab-note">The browser may need to fetch the kernel on first use. Choose Python (Pyodide) if prompted, and download your notebook to keep your work.</p>
+    </section>
+  </main>
+  <footer class="site-footer shell"><p>SIF3008 · Magnetism and magnetic recording</p><nav aria-label="Lesson sources"><a href="physics-notes.html">Derivation and sources</a><a href="../../../free_energy_masgnetism.html">Course notes</a></nav></footer>
+</body>
+</html>

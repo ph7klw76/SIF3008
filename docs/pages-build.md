@@ -4,7 +4,7 @@ title: SIF3008 Pages build
 
 # SIF3008 Pages build
 
-The site uses Jekyll for the course notes. Pages hosts the tight-binding lecture MP4. The band-folding and Drude lessons use YouTube editions `LQZxZXpzkoc` and `tJbWcrcRUUA`, respectively. Each lecture uses one timeline for its chapters, captions and timed H5P activity. The notebooks run in JupyterLite with a Pyodide kernel.
+The site uses Jekyll for the course notes. Pages hosts the tight-binding, exchange-interaction and magnetic-free-energy lecture MP4s. The band-folding and Drude lessons use YouTube editions `LQZxZXpzkoc` and `tJbWcrcRUUA`, respectively. Each lecture uses one timeline for its chapters, captions and timed H5P activity. The notebooks run in JupyterLite with a Pyodide kernel.
 
 ## Preview locally
 
@@ -17,17 +17,21 @@ python scripts/build_drude_lab.py --output-dir .preview/SIF3008/docs/electronic-
 python scripts/build_band_folding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/band-folding-interactive/python
 python scripts/build_tight_binding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/tight-binding-interactive/python
 python scripts/build_exchange_interaction_lab.py --output-dir .preview/SIF3008/docs/magnetism/exchange-interaction-interactive/python
+python scripts/build_magnetic_free_energy_lab.py --output-dir .preview/SIF3008/docs/magnetism/magnetic-free-energy-interactive/python
 python scripts/check_tight_binding_model.py
 python scripts/check_drude_pages.py --build .preview/SIF3008
 python scripts/check_band_folding_pages.py --build .preview/SIF3008
 python scripts/check_tight_binding_pages.py --build .preview/SIF3008
 python scripts/check_exchange_interaction_pages.py --build .preview/SIF3008
+python scripts/check_magnetic_free_energy_pages.py --build .preview/SIF3008
 python -m http.server 8765 --bind 127.0.0.1 --directory .preview
 ```
 
 Open `http://127.0.0.1:8765/SIF3008/`. For the first Python run, allow JupyterLite to initialize and select **Python (Pyodide)** if prompted. The first session needs network access. Use the lab's download command to keep your work.
 
 For the exchange-interaction lesson, open `http://127.0.0.1:8765/SIF3008/docs/magnetism/exchange-interaction-interactive/`. You can also open the source HTML directly for the graphs and practice questions. Use the served preview for the browser Python lab.
+
+The magnetic-free-energy lesson starts at `http://127.0.0.1:8765/SIF3008/docs/magnetism/magnetic-free-energy-interactive/`. Test chapter navigation and questions with a loopback server that supports byte ranges for the MP4. [Watch & Question rebuild and verification](magnetism/magnetic-free-energy-interactive/watch/README.md)
 
 ## Publish and verify
 

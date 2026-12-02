@@ -1,0 +1,126 @@
+{
+  "title": "Magnetic free energy and Landau–Lifshitz dynamics",
+  "video": {
+    "path": "https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/media/magnetic-free-energy-and-landau-lifshitz.mp4",
+    "mime": "video/mp4",
+    "browserPath": "../media/magnetic-free-energy-and-landau-lifshitz.mp4",
+    "sha256": "0c04429e7f57ddfc21584412498966f5e854952a3e247b207ba6ab225cbc0a37"
+  },
+  "fps": 30,
+  "totalFrames": 6906,
+  "chapters": [
+    {
+      "id": "opening",
+      "title": "The tilted magnet",
+      "startFrame": 0,
+      "seconds": 0.0
+    },
+    {
+      "id": "energy",
+      "title": "What sets the free energy",
+      "startFrame": 417,
+      "seconds": 13.9
+    },
+    {
+      "id": "field",
+      "title": "From energy to effective field",
+      "startFrame": 1479,
+      "seconds": 49.3
+    },
+    {
+      "id": "precession",
+      "title": "Precession with damping off",
+      "startFrame": 2898,
+      "seconds": 96.6
+    },
+    {
+      "id": "damping",
+      "title": "Damping and energy loss",
+      "startFrame": 3588,
+      "seconds": 119.6
+    },
+    {
+      "id": "predict-minima",
+      "title": "Anisotropy and metastability",
+      "startFrame": 4965,
+      "seconds": 165.5
+    },
+    {
+      "id": "closing",
+      "title": "Apply the model",
+      "startFrame": 6224,
+      "seconds": 207.466667
+    }
+  ],
+  "questions": [
+    {
+      "id": "fixed-angle",
+      "holdSeconds": 7,
+      "reviewScene": "field",
+      "prompt": "With damping off, what happens to the angle to the field?",
+      "choices": [
+        "It decreases toward zero.",
+        "It stays at 60°.",
+        "It grows toward 180°."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Damping would shrink the angle. The undamped torque preserves the projection on the field.",
+        "Yes. The precession velocity is perpendicular to the field, so the projection is fixed.",
+        "The torque moves the tip around the field. Its component along the field is zero."
+      ],
+      "questionStartFrame": 2404,
+      "holdStartFrame": 2688,
+      "holdEndFrame": 2898,
+      "revealFrame": 2898,
+      "reviewFrame": 1479,
+      "answerScene": "precession",
+      "title": "Predict the tilt",
+      "options": [
+        "It decreases toward zero.",
+        "It stays at 60°.",
+        "It grows toward 180°."
+      ],
+      "answerIndex": 1,
+      "seconds": 89.6,
+      "holdEndSeconds": 96.6,
+      "reviewSeconds": 49.3,
+      "revealSeconds": 96.6
+    },
+    {
+      "id": "metastability",
+      "holdSeconds": 7,
+      "reviewScene": "trace",
+      "prompt": "The reverse direction has zero torque. What establishes its stability?",
+      "choices": [
+        "Its torque is exactly zero.",
+        "Its energy is higher than the aligned state’s.",
+        "The energy rises under a small tilt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "A local maximum can also have zero torque. Compare nearby directions.",
+        "Another direction can be lower in energy while the reverse direction is a local minimum.",
+        "Yes. A strict local rise in energy makes the reverse direction a minimum under small tilts."
+      ],
+      "questionStartFrame": 4965,
+      "holdStartFrame": 5275,
+      "holdEndFrame": 5485,
+      "revealFrame": 5485,
+      "reviewFrame": 4234,
+      "answerScene": "minima",
+      "title": "Test stability",
+      "options": [
+        "Its torque is exactly zero.",
+        "Its energy is higher than the aligned state’s.",
+        "The energy rises under a small tilt."
+      ],
+      "answerIndex": 2,
+      "seconds": 175.833333,
+      "holdEndSeconds": 182.833333,
+      "reviewSeconds": 141.133333,
+      "revealSeconds": 182.833333
+    }
+  ],
+  "summarySeconds": 207.466667
+}

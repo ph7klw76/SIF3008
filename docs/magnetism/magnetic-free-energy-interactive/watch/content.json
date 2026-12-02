@@ -1,0 +1,324 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {
+          "path": "https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/media/magnetic-free-energy-and-landau-lifshitz.mp4",
+          "mime": "video/mp4"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "Magnetic free energy and Landau–Lifshitz dynamics",
+        "hideStartTitle": false,
+        "shortStartDescription": "Compare precession and damping, then test two predictions."
+      },
+      "textTracks": {
+        "defaultTrackLabel": "English",
+        "videoTrack": [
+          {
+            "label": "English",
+            "kind": "captions",
+            "srcLang": "en",
+            "track": {
+              "path": "files/magnetic-free-energy-captions.vtt",
+              "mime": "text/vtt"
+            }
+          }
+        ]
+      }
+    },
+    "assets": {
+      "interactions": [
+        {
+          "duration": {
+            "from": 89.6,
+            "to": 96.6
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Predict the tilt</p>",
+          "x": 14,
+          "y": 5,
+          "width": 72,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>With damping off, what happens to the angle to the field?</p>",
+              "answers": [
+                {
+                  "text": "<p>It decreases toward zero.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Damping would shrink the angle. The undamped torque preserves the projection on the field.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It stays at 60°.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Yes. The precession velocity is perpendicular to the field, so the projection is fixed.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It grows toward 180°.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The torque moves the tip around the field. Its component along the field is zero.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "a5bb0325-a90f-5b91-9b76-3c27cd780b52",
+            "metadata": {
+              "title": "Predict the tilt",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 96.6,
+              "allowOptOut": true,
+              "message": "Compare your prediction with the undamped trajectory.",
+              "seekLabel": "See the precession cone"
+            },
+            "wrong": {
+              "seekTo": 49.3,
+              "allowOptOut": true,
+              "message": "Relate the direction of the torque to the field.",
+              "seekLabel": "Review the effective field"
+            },
+            "requireCompletion": false
+          }
+        },
+        {
+          "duration": {
+            "from": 175.833333,
+            "to": 182.833333
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Test stability</p>",
+          "x": 14,
+          "y": 5,
+          "width": 72,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>The reverse direction has zero torque. What establishes its stability?</p>",
+              "answers": [
+                {
+                  "text": "<p>Its torque is exactly zero.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>A local maximum can also have zero torque. Compare nearby directions.</p>"
+                  }
+                },
+                {
+                  "text": "<p>Its energy is higher than the aligned state’s.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Another direction can be lower in energy while the reverse direction is a local minimum.</p>"
+                  }
+                },
+                {
+                  "text": "<p>The energy rises under a small tilt.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Yes. A strict local rise in energy makes the reverse direction a minimum under small tilts.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "ce612be9-0006-577d-9a33-f83e8942f823",
+            "metadata": {
+              "title": "Test stability",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 182.833333,
+              "allowOptOut": true,
+              "message": "Compare the curvature near the reverse direction.",
+              "seekLabel": "See both energy landscapes"
+            },
+            "wrong": {
+              "seekTo": 141.133333,
+              "allowOptOut": true,
+              "message": "Decide which changes of direction reduce energy.",
+              "seekLabel": "Review the energy trace"
+            },
+            "requireCompletion": false
+          }
+        }
+      ],
+      "bookmarks": [
+        {
+          "time": 0.0,
+          "label": "The tilted magnet"
+        },
+        {
+          "time": 13.9,
+          "label": "What sets the free energy"
+        },
+        {
+          "time": 49.3,
+          "label": "From energy to effective field"
+        },
+        {
+          "time": 96.6,
+          "label": "Precession with damping off"
+        },
+        {
+          "time": 119.6,
+          "label": "Damping and energy loss"
+        },
+        {
+          "time": 165.5,
+          "label": "Anisotropy and metastability"
+        },
+        {
+          "time": 207.466667,
+          "label": "Apply the model"
+        }
+      ],
+      "endscreens": []
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "<p>Select the correct statement in each group. Then continue to the Python lab invitation.</p>",
+          "summaries": [
+            {
+              "summary": [
+                "<p>A stationary magnetization can be parallel or antiparallel to a nonzero effective field.</p>",
+                "<p>Stationarity requires the effective field to be zero.</p>",
+                "<p>A component of the effective field parallel to magnetization changes its length.</p>"
+              ],
+              "tip": "A variation of a vector with fixed magnitude is tangent to the unit sphere."
+            },
+            {
+              "summary": [
+                "<p>In a fixed field, undamped precession preserves the projection of magnetization onto the field.</p>",
+                "<p>In a fixed field, undamped precession shrinks the polar angle on every turn.</p>",
+                "<p>The magnetization must stop moving for the Zeeman energy to remain constant.</p>"
+              ],
+              "tip": "Take the dot product of the precession velocity with the fixed field."
+            },
+            {
+              "summary": [
+                "<p>Zero torque alone leaves open whether nearby directions have higher or lower energy.</p>",
+                "<p>A direction with zero torque is always a global energy minimum.</p>",
+                "<p>A direction above the global minimum can never be stable against a small tilt.</p>"
+              ],
+              "tip": "Imagine a small tilt away from a stationary direction and compare the two energies."
+            }
+          ],
+          "overallFeedback": [],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Try another statement.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "c9052e7e-7f04-5fdb-8c3e-c5b7af64c7d9",
+        "metadata": {
+          "title": "Magnetic free energy summary",
+          "license": "U"
+        }
+      },
+      "displayAt": 22.733333
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "hasNoAutoPause": false,
+    "showSolutionButton": "off",
+    "retryButton": "on",
+    "showRewind10": true,
+    "showBookmarksmenuOnLoad": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  }
+}

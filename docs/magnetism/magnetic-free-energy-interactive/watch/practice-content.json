@@ -1,0 +1,56 @@
+{
+  "question": "<p>A field suddenly reverses direction while keeping the same magnitude. Magnetization initially points along the old field and has no time to rotate during the reversal. What happens to the Zeeman energy at that instant?</p>",
+  "answers": [
+    {
+      "text": "<p>It rises because the field changes from parallel to antiparallel to the magnetization.</p>",
+      "correct": true,
+      "tipsAndFeedback": {
+        "chosenFeedback": "<p>Yes. The dot product M·H changes sign while M stays fixed. Work done by changing the applied field raises the Zeeman energy.</p>"
+      }
+    },
+    {
+      "text": "<p>It falls because damping always reduces energy.</p>",
+      "correct": false,
+      "tipsAndFeedback": {
+        "chosenFeedback": "<p>The damping argument assumes a static energy landscape. Changing the applied field changes the energy landscape itself.</p>"
+      }
+    },
+    {
+      "text": "<p>It stays constant because the magnetization has yet to move.</p>",
+      "correct": false,
+      "tipsAndFeedback": {
+        "chosenFeedback": "<p>Zeeman energy depends on both vectors. Reversing H at fixed M reverses their dot product.</p>"
+      }
+    }
+  ],
+  "overallFeedback": [],
+  "behaviour": {
+    "type": "single",
+    "randomAnswers": false,
+    "enableCheckButton": true,
+    "enableRetry": true,
+    "enableSolutionsButton": false,
+    "singlePoint": true,
+    "passPercentage": 100,
+    "showScorePoints": true
+  },
+  "UI": {
+    "checkAnswerButton": "Check",
+    "submitAnswerButton": "Submit",
+    "showSolutionButton": "Show solution",
+    "tryAgainButton": "Retry",
+    "tipsLabel": "Show tip",
+    "scoreBarLabel": "You got :num out of :total points",
+    "tipAvailable": "Tip available",
+    "feedbackAvailable": "Feedback available",
+    "readFeedback": "Read feedback",
+    "wrongAnswer": "Wrong answer",
+    "correctAnswer": "Correct answer",
+    "shouldCheck": "Select this answer",
+    "shouldNotCheck": "Do not select this answer",
+    "noInput": "Select an answer first.",
+    "a11yCheck": "Check your selection and read the feedback.",
+    "a11yShowSolution": "Reveal the correct answer.",
+    "a11yRetry": "Clear your selection and try again."
+  }
+}
