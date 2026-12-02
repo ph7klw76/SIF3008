@@ -28,6 +28,13 @@
     if (play && player.currentState !== H5P.Video.PLAYING) player.play();
   }
 
+  function setCaptionLanguages() {
+    // H5P Video 1.6.81 assigns a camel-case property. HTML exposes the srclang attribute.
+    for (const track of holder.querySelectorAll('video track')) {
+      if (track.srcLang && !track.srclang) track.srclang = track.srcLang;
+    }
+  }
+
   window.addEventListener('message', (event) => {
     const message = event.data;
     if (event.origin !== origin || event.source !== window.parent ||
@@ -47,6 +54,8 @@
       player.video.setCaptionsTrack(null);
       player.video.once('captions', () => player.video.setCaptionsTrack(null));
     }
+    setCaptionLanguages();
+    player.video.on('loaded', setCaptionLanguages);
     player.video.on('loaded', seekWhenReady);
     player.video.on('error', () => send('error', {message: 'The embedded lecture could not play.'}));
     send('ready');

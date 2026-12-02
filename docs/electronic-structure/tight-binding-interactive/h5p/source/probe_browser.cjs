@@ -92,7 +92,7 @@ async function startPlayback(frame, url) {
     currentTime: video.currentTime, width: video.getBoundingClientRect().width, height: video.getBoundingClientRect().height,
     tracks: [...video.textTracks].map((track) => ({label: track.label, language: track.language, mode: track.mode})),
     trackElements: [...video.querySelectorAll('track')].map((track) => ({
-      label: track.label, language: track.srcLang, readiness: track.readyState,
+      label: track.label, language: track.srclang, readiness: track.readyState,
     })),
   }));
   assert.equal(source.url, new URL(configuration.video.path, url).href);
@@ -131,7 +131,8 @@ async function waitPaused(frame, cue) {
 async function overlay(frame, title, prompt) {
   const body = frame.getByText(prompt, {exact: true}).first();
   if (!await body.isVisible()) {
-    await frame.getByRole('button', {name: title, exact: false}).first().click({timeout: 5000});
+    await frame.getByRole('button', {name: 'Multiple Choice', exact: true})
+      .filter({hasText: title}).first().click({timeout: 5000});
   }
   await body.waitFor({state: 'visible', timeout: 5000});
 }
@@ -201,7 +202,7 @@ async function checkDesktopControls(frame) {
   await frame.waitForFunction(() => !document.fullscreenElement, null, poll);
   const captions = frame.locator('.h5p-control.h5p-captions');
   await captions.click();
-  await frame.getByRole('menuitemradio', {name: 'English', exact: true}).click();
+  await frame.getByText('English', {exact: true}).click();
   await frame.waitForFunction(() => {
     const track = document.querySelector('video track[srclang="en"]');
     return track?.track?.mode === 'showing' && track.readyState === 2 && track.track.cues?.length > 0;
@@ -209,7 +210,7 @@ async function checkDesktopControls(frame) {
   const cueCount = await frame.locator('video track[srclang="en"]').evaluate((track) => track.track.cues.length);
   assert.equal(cueCount, configuration.captions.length);
   await captions.click();
-  await frame.getByRole('menuitemradio', {name: 'Off', exact: true}).click();
+  await frame.getByText('Off', {exact: true}).click();
   await frame.waitForFunction(() => document.querySelector('video track').track.mode === 'disabled', null, poll);
   return {fullscreenAndReturn: true, selectableEnglishCues: cueCount};
 }
@@ -228,14 +229,13 @@ async function checkIntegrated(browser, url, mobile) {
     const frame = await frameElement.contentFrame();
     const source = await startPlayback(frame, url);
     await page.screenshot({path: join(evidencePath, label + '.png')});
-    const controls = mobile ? null : await checkDesktopControls(frame);
     evidence.phase = label + '-chapter';
     const chapter = configuration.chapters[1];
     await layout.getByRole('link', {name: chapter.title, exact: false}).click();
     await waitNear(frame, chapter.startFrame / provenance.fps);
     const chapterSeek = await now(frame);
     const questions = [];
-    const result = {label, source, chapterSeek, questions, controls};
+    const result = {label, source, chapterSeek, questions};
     evidence.checks.push(result);
     for (const [index, question] of configuration.questions.entries()) {
       questions.push(await checkQuestion(frame, question, index, mobile));
@@ -256,6 +256,10 @@ async function checkIntegrated(browser, url, mobile) {
       return {text: document.body.innerText.slice(0, 1400), moment: video?.currentTime, paused: video?.paused,
               state: window.H5P?.instances[0]?.currentState,
               play: play && getComputedStyle(play, '::before').fontFamily,
+              tracks: video && [...video.textTracks].map((track) => [track.label, track.mode, track.cues?.length]),
+              trackElements: video && [...video.querySelectorAll('track')].map((track) => [
+                track.src.slice(0, 90), track.readyState, track.track?.mode, track.track?.cues?.length,
+              ]),
               fonts: [...document.fonts].map((font) => [font.family, font.status]),
               buttons: [...document.querySelectorAll('[role="button"]')].filter((node) => node.offsetWidth > 0)
                 .map((node) => [node.textContent.trim(), node.getAttribute('aria-label'), node.className])};
@@ -280,7 +284,7 @@ async function main() {
     const standalone = await browser.newPage({viewport: {width: 980, height: 750}});
     await begin(standalone, new URL(configuration.h5p.player, url));
     const source = await startPlayback(standalone, url);
-    evidence.checks.push({label: 'standalone', source});
+    evidence.checks.push({label: 'standalone', source, controls: await checkDesktopControls(standalone)});
     await standalone.close();
     assert.equal(evidence.errors.length, 0, JSON.stringify(evidence.errors));
     evidence.status = 'passed';
