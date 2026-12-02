@@ -103,24 +103,27 @@ async function startPlayback(frame, url) {
   return source;
 }
 
-async function seekLead(frame, seconds) {
-  const timeline = frame.locator('.h5p-slider .ui-slider');
-  const bounds = await timeline.boundingBox();
-  assert(bounds?.width > 20, 'The video timeline must have a usable width.');
-  const duration = provenance.totalFrames / provenance.fps;
-  const tolerance = 0.4 + duration / bounds.width;
-  await timeline.click({position: {x: bounds.width * seconds / duration, y: bounds.height / 2}});
-  await waitNear(frame, seconds, tolerance);
+async function resumeIfPaused(frame) {
   if (await frame.locator('video').evaluate((video) => video.paused)) {
     await frame.getByRole('button', {name: /^Play\b/}).first().click();
   }
 }
 
-async function waitPaused(frame, cue) {
+async function seekLead(page, frame, seconds) {
+  const transcript = page.locator('.watch__transcript');
+  if (!await transcript.evaluate((details) => details.open)) await transcript.locator('summary').click();
+  const index = configuration.captions.findLastIndex(({startFrame}) => startFrame / provenance.fps <= seconds);
+  assert(index >= 0, 'Expected a transcript timestamp before the checkpoint.');
+  await transcript.locator('a').nth(index).click();
+  await waitNear(frame, configuration.captions[index].startFrame / provenance.fps);
+  await resumeIfPaused(frame);
+}
+
+async function waitPaused(frame, cue, timeout = poll.timeout) {
   await frame.waitForFunction((time) => {
     const video = document.querySelector('video');
     return video.paused && Math.abs(video.currentTime - time) < 0.65;
-  }, cue, poll);
+  }, cue, {...poll, timeout});
   const a = await now(frame);
   await sleep(550);
   const b = await now(frame);
@@ -142,11 +145,11 @@ async function answer(frame, option) {
   await frame.getByRole('button', {name: /^Check\b/}).click();
 }
 
-async function checkQuestion(frame, question, index, mobile) {
+async function checkQuestion(page, frame, question, index, mobile) {
   const entry = authored.interactiveVideo.assets.interactions[index];
   const cue = entry.duration.from;
   evidence.phase = question.id + '-prediction';
-  await seekLead(frame, cue - 3);
+  await seekLead(page, frame, cue - 2);
   const paused = await waitPaused(frame, cue);
   await overlay(frame, question.title, question.prompt);
   const wrongChoices = question.options.map((_, i) => i).filter((i) => i !== question.answerIndex);
@@ -159,10 +162,10 @@ async function checkQuestion(frame, question, index, mobile) {
   const review = await now(frame);
   await sleep(500);
 
-  const retryNear = Math.max(entry.adaptivity.wrong.seekTo + 0.8, cue - 3);
   evidence.phase = question.id + '-retry';
-  await seekLead(frame, retryNear);
-  const returned = await waitPaused(frame, cue);
+  if (mobile) await resumeIfPaused(frame);
+  else await seekLead(page, frame, cue - 2);
+  const returned = await waitPaused(frame, cue, mobile ? 35_000 : poll.timeout);
   await overlay(frame, question.title, question.prompt);
   await answer(frame, question.options[question.answerIndex]);
   await frame.getByText(question.feedback[question.answerIndex], {exact: true}).waitFor({state: 'visible', timeout: 5000});
@@ -173,10 +176,10 @@ async function checkQuestion(frame, question, index, mobile) {
           correctAnswer: question.options[question.answerIndex], revealSeconds: await now(frame)};
 }
 
-async function checkSummary(frame) {
+async function checkSummary(page, frame) {
   evidence.phase = 'summary';
   const cue = provenance.summaryFrame / provenance.fps;
-  await seekLead(frame, cue - 3);
+  await seekLead(page, frame, cue - 2);
   await frame.getByRole('button', {name: /open summary dialog/i}).first().click();
   const before = await now(frame);
   const groups = authored.interactiveVideo.summary.task.params.summaries;
@@ -238,9 +241,9 @@ async function checkIntegrated(browser, url, mobile) {
     const result = {label, source, chapterSeek, questions};
     evidence.checks.push(result);
     for (const [index, question] of configuration.questions.entries()) {
-      questions.push(await checkQuestion(frame, question, index, mobile));
+      questions.push(await checkQuestion(page, frame, question, index, mobile));
     }
-    const summary = await checkSummary(frame);
+    const summary = await checkSummary(page, frame);
     const geometry = await frameElement.evaluate((node) => ({
       frameHeight: node.getBoundingClientRect().height, frameWidth: node.getBoundingClientRect().width,
       pageWidth: document.documentElement.scrollWidth, viewport: document.documentElement.clientWidth,
