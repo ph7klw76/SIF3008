@@ -3,134 +3,231 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore tight-binding bands with the SIF3008 lecture, interactive questions, model explorer, and browser Python lab.">
+  <meta name="description" content="SIF3008 Condensed Matter Physics course chapters, interactive lectures, model explorers, and browser-based Python labs.">
   <title>SIF3008 · Condensed Matter Physics</title>
   <style>
-    :root { color-scheme: light; --ink: #172a2b; --muted: #465c5b; --accent: #126254; --paper: #fcfaf5; --line: #d1ddd4; --wash: #eaf4ef; }
+    :root {
+      color-scheme: light;
+      --ink: #172a2b;
+      --muted: #455a57;
+      --accent: #126254;
+      --paper: #fcfaf5;
+      --line: #cbd9d0;
+      --wash: #eaf4ef;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 system-ui, sans-serif; }
-    a { color: var(--accent); text-underline-offset: .2em; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    a { color: var(--accent); text-underline-offset: .18em; }
     a:hover { text-decoration-thickness: .15em; }
     :focus-visible { outline: 3px solid #a44416; outline-offset: 4px; }
+    h1, h2, h3, h4, p, figure { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; letter-spacing: -.035em; }
+    h1 { font-size: clamp(2.75rem, 6.2vw, 5.25rem); line-height: 1; }
+    h2 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.12; }
+    h3 { font-size: 1.35rem; line-height: 1.2; }
+    h4 { font-size: 1.16rem; line-height: 1.3; }
+    .wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
     .skip { position: absolute; z-index: 1; padding: .6rem 1rem; background: white; transform: translateY(-120%); }
     .skip:focus { transform: translateY(0); }
-    .wrap { width: min(72rem, calc(100% - 3rem)); margin: auto; }
-    .masthead { border-bottom: 1px solid var(--line); }
-    .masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.25rem; padding: .5rem 0; }
+
+    .masthead { border-bottom: 1px solid var(--line); background: var(--paper); }
+    .masthead .wrap, .masthead nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.5rem; }
+    .masthead .wrap { justify-content: space-between; min-height: 4.2rem; padding-block: .4rem; }
+    .masthead a { display: inline-flex; align-items: center; min-height: 2.75rem; }
     .brand { color: var(--ink); font-weight: 800; text-decoration: none; }
-    .header-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
-    .hero { background: var(--wash); border-bottom: 1px solid var(--line); }
-    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); align-items: center; gap: clamp(2rem, 6vw, 5rem); padding: clamp(2.5rem, 7vw, 6rem) 0; }
-    .kicker { margin: 0 0 .8rem; color: var(--accent); font-weight: 750; }
-    h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -.035em; }
-    h1 { font: 700 clamp(2.8rem, 6vw, 5.5rem)/.98 Georgia, serif; letter-spacing: -.06em; }
-    h2 { font: 700 clamp(2rem, 4.5vw, 3rem)/1.08 Georgia, serif; }
-    h3 { font-size: 1.35rem; }
-    .prediction { max-width: 26ch; margin: 1.4rem 0 1.5rem; font-size: clamp(1.16rem, 2.3vw, 1.5rem); line-height: 1.4; }
-    .button { display: inline-flex; align-items: center; padding: .65rem 1.15rem; min-height: 2.75rem; border-radius: .45rem; color: white; background: var(--accent); font-weight: 750; text-decoration: none; }
+    .masthead nav { gap: .25rem 1.15rem; font-size: .93rem; font-weight: 650; }
+
+    .hero { border-bottom: 1px solid var(--line); background: var(--wash); }
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+      align-items: center;
+      gap: clamp(1.5rem, 5vw, 4.5rem);
+      padding-block: clamp(2.25rem, 5vw, 4.5rem);
+    }
+    .intro { max-width: 44ch; margin-top: 1.1rem; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.22rem); }
+    .actions { display: flex; align-items: center; gap: .25rem 1rem; flex-wrap: wrap; }
+    .hero .actions { margin-top: 1.25rem; }
+    .actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; }
+    .button { padding: .55rem .95rem; border-radius: .45rem; background: var(--accent); color: white; text-decoration: none; }
     .button:hover { background: #0b4c41; }
-    figure { margin: 0; min-width: 0; }
-    .cover { display: block; border-radius: .8rem; }
-    .cover img { display: block; width: 100%; height: auto; border-radius: inherit; box-shadow: 0 15px 36px #172a2b26; }
-    figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; }
-    .section { padding: clamp(2.4rem, 6vw, 4.5rem) 0; }
+    .feature { overflow: hidden; border: 1px solid var(--line); border-radius: .8rem; background: white; }
+    .feature img { display: block; width: 100%; height: auto; }
+    .feature figcaption { padding: .7rem 1rem .95rem; }
+    .feature a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 750; }
+    .feature p { color: var(--muted); font-size: .93rem; }
+
+    .section { padding-block: clamp(2.4rem, 5vw, 4rem); }
     .section + .section { border-top: 1px solid var(--line); }
-    .activity-grid, .chapter-grid { padding: 0; margin: 1.65rem 0 0; list-style: none; display: grid; gap: 1rem; }
-    .activity-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .activity-grid li { padding: 1.4rem; border: 1px solid var(--line); border-radius: .75rem; background: white; }
-    .activity-grid p { color: var(--muted); margin: .65rem 0 .75rem; }
-    .activity-grid a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
-    .activity-grid .download { display: block; width: fit-content; font-size: .9rem; line-height: 2.75rem; }
-    .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .chapter-grid a { display: block; min-height: 2.75rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: .45rem; font-weight: 650; }
-    footer { border-top: 1px solid var(--line); padding: 1.4rem 0; color: var(--muted); font-size: .9rem; }
-    footer p { margin: 0; }
-    @media (max-width: 48rem) { .hero .wrap { grid-template-columns: 1fr; } .activity-grid { grid-template-columns: 1fr; } }
-    @media (max-width: 34rem) { .wrap { width: calc(100% - 2rem); } .chapter-grid { grid-template-columns: 1fr; } }
+    .section-intro { max-width: 65ch; margin-top: .65rem; color: var(--muted); }
+    .chapter-grid, .lesson-grid { display: grid; gap: .85rem; padding: 0; list-style: none; }
+    .chapter-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1.35rem 0 0; }
+    .chapter-card { display: block; height: 100%; padding: 1rem; border: 1px solid var(--line); border-radius: .65rem; background: white; color: var(--ink); text-decoration: none; }
+    .chapter-card:hover { border-color: var(--accent); }
+    .chapter-card h3 { font-size: 1.13rem; }
+    .chapter-card:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
+    .chapter-label { display: block; margin-bottom: .4rem; color: var(--accent); font-size: .86rem; font-weight: 700; }
+    .chapter-card p { margin-top: .55rem; color: var(--muted); font-size: .94rem; }
+    .lesson-group { margin-top: 1.8rem; }
+    .lesson-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: .75rem 0 0; }
+    .lesson-grid li { display: flex; flex-direction: column; padding: 1rem 1rem .7rem; border: 1px solid var(--line); border-radius: .65rem; background: white; }
+    .lesson-grid p { margin-top: .35rem; flex: 1; color: var(--muted); }
+    .lesson-grid .actions { margin-top: .35rem; }
+    .lesson-grid .actions a { font-size: .92rem; }
+
+    footer { border-top: 1px solid var(--line); padding-block: .9rem; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 62rem) { .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 46rem) { .hero .wrap { grid-template-columns: 1fr; } }
+    @media (max-width: 34rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .masthead nav { gap: .15rem .7rem; font-size: .88rem; }
+      .chapter-grid, .lesson-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap">
-      <a class="brand" href="./">SIF3008 · Condensed Matter Physics</a>
-      <a class="header-link" href="#course">Course chapters</a>
+      <a class="brand" href="./" aria-label="SIF3008 course homepage">SIF3008</a>
+      <nav aria-label="Course navigation">
+        <a href="#course">Chapters</a>
+        <a href="#interactive-lessons">Interactive lessons</a>
+        <a href="docs/">Course notes</a>
+      </nav>
     </div>
   </header>
+
   <main id="main">
-    <section class="hero" aria-labelledby="lecture-title">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <div>
-          <p class="kicker">Electronic structure and transport</p>
-          <h1 id="lecture-title">Tight binding</h1>
-          <p class="prediction">How does an atomic energy level become a band when an electron can hop between neighboring sites?</p>
-          <a class="button" href="docs/electronic-structure/tight-binding-interactive/#watch">Watch &amp; Question</a>
+          <h1 id="hero-title">Condensed Matter Physics</h1>
+          <p class="intro">Study electronic structure, dielectrics, magnetism, and superconductivity. Make predictions with interactive lectures, then test them in a model or a Python lab.</p>
+          <div class="actions">
+            <a class="button" href="#course">Browse course chapters</a>
+            <a href="#interactive-lessons">Find an interactive lesson</a>
+          </div>
         </div>
-        <figure>
-          <a class="cover" href="docs/electronic-structure/tight-binding-interactive/#watch" aria-label="Watch the tight-binding lecture">
-            <img src="docs/electronic-structure/tight-binding-interactive/assets/cover.webp" width="1280" height="720" alt="Tight-binding lecture cover with a cosine energy band">
-          </a>
-          <figcaption>English narration and captions · 2 min 59 sec</figcaption>
+        <figure class="feature">
+          <img src="docs/electronic-structure/tight-binding-interactive/assets/cover.webp" width="1280" height="720" alt="Tight-binding lecture cover showing a cosine energy band">
+          <figcaption>
+            <a id="lecture-title" href="docs/electronic-structure/tight-binding-interactive/">Featured lesson · Tight binding</a>
+            <p>How does electron hopping turn an atomic energy level into a band?</p>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="section wrap" aria-labelledby="activities-title">
-      <h2 id="activities-title">Explore the lecture</h2>
-      <ul class="activity-grid">
-        <li>
-          <h3>Watch &amp; Question</h3>
-          <p>Predict how hopping changes an electronic band, then check your reasoning during the video.</p>
-          <a href="docs/electronic-structure/tight-binding-interactive/#watch">Start the interactive video</a>
-        </li>
-        <li>
-          <h3>Model explorer</h3>
-          <p>Vary the hopping, on-site energy and wavevector. Watch how the bandwidth and group velocity respond.</p>
-          <a href="docs/electronic-structure/tight-binding-interactive/#explore">Open the model explorer</a>
-        </li>
-        <li>
-          <h3>Python lab</h3>
-          <p>Diagonalize a finite ring Hamiltonian and check the result against the Bloch calculation.</p>
-          <a href="docs/electronic-structure/tight-binding-interactive/python/lab/index.html?path=tight-binding-lab.ipynb">Launch the Python lab</a>
-          <a class="download" href="docs/electronic-structure/tight-binding-interactive/lab/tight-binding-lab.ipynb" download>Download the notebook</a>
-        </li>
-      </ul>
-    </section>
-    <section class="section wrap" aria-labelledby="more-electronic-structure">
-      <h2 id="more-electronic-structure">More electronic structure</h2>
-      <ul class="chapter-grid">
-        <li><a href="docs/electronic-structure/kronig-penney-interactive/">Kronig–Penney model</a></li>
-        <li><a href="docs/electronic-structure/band-folding-interactive/">Band folding and density of states</a></li>
-        <li><a href="docs/electronic-structure/drude-interactive/">Drude and free-electron models</a></li>
-      </ul>
-    </section>
+
     <section class="section wrap" id="course" aria-labelledby="course-title">
       <h2 id="course-title">Course chapters</h2>
-      <ul class="chapter-grid">
-        <li><a href="docs/#chapter-1-electronic-structure-and-transport">1. Electronic structure and transport</a></li>
-        <li><a href="docs/#chapter-2-dielectrics-and-ferroelectrics">2. Dielectrics and ferroelectrics</a></li>
-        <li><a href="docs/#chapter-3-magnetism-and-magnetic-recording">3. Magnetism and magnetic recording</a></li>
-        <li><a href="docs/#chapter-4-superconductivity">4. Superconductivity</a></li>
-      </ul>
+      <p class="section-intro">Follow the course in order or open the notes for the topic you need.</p>
+      <ol class="chapter-grid">
+        <li>
+          <a class="chapter-card" href="docs/#chapter-1-electronic-structure-and-transport">
+            <span class="chapter-label">Chapter 1</span>
+            <h3>Electronic structure and transport</h3>
+            <p>Electron gases, charge transport, and energy bands.</p>
+          </a>
+        </li>
+        <li>
+          <a class="chapter-card" href="docs/#chapter-2-dielectrics-and-ferroelectrics">
+            <span class="chapter-label">Chapter 2</span>
+            <h3>Dielectrics and ferroelectrics</h3>
+            <p>Polarization, piezoelectricity, and hysteresis.</p>
+          </a>
+        </li>
+        <li>
+          <a class="chapter-card" href="docs/#chapter-3-magnetism-and-magnetic-recording">
+            <span class="chapter-label">Chapter 3</span>
+            <h3>Magnetism and magnetic recording</h3>
+            <p>Exchange, magnetization dynamics, and recording technologies.</p>
+          </a>
+        </li>
+        <li>
+          <a class="chapter-card" href="docs/#chapter-4-superconductivity">
+            <span class="chapter-label">Chapter 4</span>
+            <h3>Superconductivity</h3>
+            <p>Cooper pairing, superconducting models, and quantum locking.</p>
+          </a>
+        </li>
+      </ol>
     </section>
-    <section class="section wrap" aria-labelledby="magnetism-lesson">
-      <h2 id="magnetism-lesson">Exchange interaction</h2>
-      <p>Which spin state has the lower energy when the exchange coupling changes sign?</p>
-      <a class="button" href="docs/magnetism/exchange-interaction-interactive/">Open the interactive lesson</a>
-    </section>
-    <section class="section wrap" aria-labelledby="free-energy-lesson">
-      <h2 id="free-energy-lesson">Magnetic free energy and Landau–Lifshitz dynamics</h2>
-      <p>Tip a small magnet away from a steady field. What changes when damping is turned on?</p>
-      <div class="actions">
-        <a class="button" href="docs/magnetism/magnetic-free-energy-interactive/#watch">Watch &amp; Question</a>
-        <a href="docs/magnetism/magnetic-free-energy-interactive/#explore">Model explorer</a>
-        <a href="docs/magnetism/magnetic-free-energy-interactive/python/lab/index.html?path=magnetic-free-energy-lab.ipynb">Python lab</a>
-      </div>
+
+    <section class="section wrap" id="interactive-lessons" aria-labelledby="activities-title">
+      <h2 id="activities-title">Interactive lessons</h2>
+      <p class="section-intro">Open a lesson for its video questions, notes, and model explorer. Use the Python lab to test your prediction.</p>
+
+      <section class="lesson-group" aria-labelledby="more-electronic-structure">
+        <h3 id="more-electronic-structure">Electronic structure and transport</h3>
+        <ul class="lesson-grid">
+          <li>
+            <h4><a href="docs/electronic-structure/drude-interactive/">Drude and free-electron models</a></h4>
+            <p>Compare how a metal responds to steady and alternating electric fields.</p>
+            <div class="actions">
+              <a href="docs/electronic-structure/drude-interactive/#watch" aria-label="Watch and Question for Drude and free-electron models">Watch &amp; Question</a>
+              <a href="docs/electronic-structure/drude-interactive/python/lab/index.html?path=drude-lab.ipynb" aria-label="Drude Python lab">Python lab</a>
+            </div>
+          </li>
+          <li>
+            <h4><a href="docs/electronic-structure/kronig-penney-interactive/">Kronig–Penney model</a></h4>
+            <p>Find the allowed energy bands and gaps in a periodic array of barriers.</p>
+            <div class="actions">
+              <a href="docs/electronic-structure/kronig-penney-interactive/#watch" aria-label="Watch and Question for the Kronig–Penney model">Watch &amp; Question</a>
+              <a href="docs/electronic-structure/kronig-penney-interactive/python/lab/index.html?path=kronig-penney-interactive.ipynb" aria-label="Kronig–Penney Python lab">Python lab</a>
+            </div>
+          </li>
+          <li>
+            <h4><a href="docs/electronic-structure/tight-binding-interactive/">Tight binding</a></h4>
+            <p>Vary the hopping strength and compare the resulting band with a finite-chain calculation.</p>
+            <div class="actions">
+              <a href="docs/electronic-structure/tight-binding-interactive/#watch" aria-label="Watch and Question for tight binding">Watch &amp; Question</a>
+              <a href="docs/electronic-structure/tight-binding-interactive/python/lab/index.html?path=tight-binding-lab.ipynb" aria-label="Tight-binding Python lab">Python lab</a>
+            </div>
+          </li>
+          <li>
+            <h4><a href="docs/electronic-structure/band-folding-interactive/">Band folding and density of states</a></h4>
+            <p>Compare the effects of doubling the unit cell and alternating the bonds.</p>
+            <div class="actions">
+              <a href="docs/electronic-structure/band-folding-interactive/#watch" aria-label="Watch and Question for band folding and density of states">Watch &amp; Question</a>
+              <a href="docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb" aria-label="Band-folding Python lab">Python lab</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="lesson-group" aria-labelledby="magnetism-title">
+        <h3 id="magnetism-title">Magnetism and magnetic recording</h3>
+        <ul class="lesson-grid">
+          <li>
+            <h4 id="magnetism-lesson"><a href="docs/magnetism/exchange-interaction-interactive/">Exchange interaction</a></h4>
+            <p>Predict which spin state has lower energy when the exchange coupling changes sign.</p>
+            <div class="actions">
+              <a href="docs/magnetism/exchange-interaction-interactive/#watch" aria-label="Watch and Question for exchange interaction">Watch &amp; Question</a>
+              <a href="docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb" aria-label="Exchange interaction Python lab">Python lab</a>
+            </div>
+          </li>
+          <li>
+            <h4 id="free-energy-lesson"><a href="docs/magnetism/magnetic-free-energy-interactive/">Magnetic free energy</a></h4>
+            <p>Investigate precession, damping, and stability in a single-domain magnet.</p>
+            <div class="actions">
+              <a href="docs/magnetism/magnetic-free-energy-interactive/#watch" aria-label="Watch and Question for magnetic free energy">Watch &amp; Question</a>
+              <a href="docs/magnetism/magnetic-free-energy-interactive/python/lab/index.html?path=magnetic-free-energy-lab.ipynb" aria-label="Magnetic free energy Python lab">Python lab</a>
+            </div>
+          </li>
+        </ul>
+      </section>
     </section>
   </main>
+
   <footer>
-    <div class="wrap">
-      <p><a href="docs/">Full course index</a> · <a href="https://github.com/ph7klw76/SIF3008">GitHub repository</a></p>
-    </div>
+    <nav class="wrap actions" aria-label="Course resources">
+      <a href="docs/">Full course index</a>
+      <a href="docs/#learning-resources">Learning resources</a>
+      <a href="docs/#questions-and-answers">Questions and answers</a>
+      <a href="https://github.com/ph7klw76/SIF3008">GitHub repository</a>
+    </nav>
   </footer>
 </body>
 </html>

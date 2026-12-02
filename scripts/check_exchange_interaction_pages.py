@@ -16,6 +16,7 @@ from check_drude_pages import fetch
 ROOT = Path(__file__).resolve().parents[1]
 LESSON = "docs/magnetism/exchange-interaction-interactive/"
 PAGES_PREFIX = "/SIF3008/"
+PUBLIC_COURSE = "https://ph7klw76.github.io" + PAGES_PREFIX
 BROWSER_LAB = LESSON + "python/"
 WATCH = LESSON + "watch/"
 MEDIA = LESSON + "media/exchange-interaction.mp4"
@@ -55,8 +56,8 @@ def require(condition, message):
 def check_link(read, page, target):
     links = Links()
     links.feed(read(page).decode("utf-8"))
-    resolved = {urljoin(PAGES_PREFIX + page, href) for href in links.hrefs}
-    require(PAGES_PREFIX + target in resolved, f"{page} does not link to {target}.")
+    resolved = {urljoin(PUBLIC_COURSE + page, href) for href in links.hrefs}
+    require(PUBLIC_COURSE + target in resolved, f"{page} does not link to {target}.")
 
 
 def check(read):
@@ -64,7 +65,7 @@ def check(read):
         require(read(path) == (ROOT / path).read_bytes(), f"Built content differs from source: {path}.")
 
     check_link(read, "index.html", LESSON)
-    check_link(read, "docs/index.html", LESSON + "index.html")
+    check_link(read, "docs/index.html", LESSON)
     check_link(read, "exchange_interaction.html", LESSON)
     check_link(read, LESSON + "index.html", BROWSER_LAB + f"lab/index.html?path={NOTEBOOK}")
     check_link(read, LESSON + "index.html", LESSON + f"lab/{NOTEBOOK}")
