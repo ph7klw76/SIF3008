@@ -11,6 +11,7 @@ async function check(browser, url, viewport, directory) {
   try {
     const response = await page.goto(url, {waitUntil: 'domcontentloaded'});
     if (response) assert.ok(response.ok(), `Cannot open ${url}`);
+    assert.match(await page.locator('h1').innerText(), /^Magnetic\s+free energy$/);
     await page.waitForFunction(() => document.querySelector('#motion-result').textContent.includes('7.6°'));
     assert.equal(await page.locator('iframe#watch-player').count(), 1);
     assert.equal(await page.locator('#damping-value').textContent(), '0.18');
