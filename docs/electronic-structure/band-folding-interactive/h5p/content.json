@@ -1,0 +1,329 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {
+          "path": "https://www.youtube.com/watch?v=LQZxZXpzkoc",
+          "mime": "video/YouTube"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "Band Folding and the Density of States",
+        "hideStartTitle": false,
+        "shortStartDescription": "Watch the lecture and make two predictions."
+      },
+      "textTracks": {
+        "videoTrack": []
+      }
+    },
+    "assets": {
+      "interactions": [
+        {
+          "duration": {
+            "from": 71.5,
+            "to": 79.5
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Fold a wavevector</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>The real-space cell doubles from a to 2a. Where does k = 3π/(4a) fold in the reduced zone?</p>",
+              "answers": [
+                {
+                  "text": "<p>−π/(4a)</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. The reciprocal spacing is π/a. Subtract it from 3π/(4a) to get −π/(4a).</p>"
+                  }
+                },
+                {
+                  "text": "<p>+π/(4a)</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>This has the right magnitude and the opposite sign. Subtract a full π/a from 3π/(4a) to move across zero.</p>"
+                  }
+                },
+                {
+                  "text": "<p>0</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>A state folds to zero when its original wavevector is an integer multiple of π/a. Here the original wavevector is three quarters of that interval.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "d167a8f1-783d-5135-aeba-08b695a7468b",
+            "metadata": {
+              "title": "Fold a wavevector",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 79.5,
+              "allowOptOut": true,
+              "message": "Continue to the worked fold.",
+              "seekLabel": "Show the folded wavevector"
+            },
+            "wrong": {
+              "seekTo": 42.766667,
+              "allowOptOut": true,
+              "message": "Review the reciprocal shift, then revisit this prediction.",
+              "seekLabel": "Review the folding rule"
+            },
+            "requireCompletion": false
+          }
+        },
+        {
+          "duration": {
+            "from": 274.8,
+            "to": 282.8
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Regroup the square lattice</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Regroup the unchanged square lattice into 3×3 supercells. How many folded branches appear, and what happens to the DOS per primitive cell?</p>",
+              "answers": [
+                {
+                  "text": "<p>3 branches · same DOS</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Three is the count along one axis. Each of the three reciprocal shifts along x combines with three along y, giving 3×3 branches.</p>"
+                  }
+                },
+                {
+                  "text": "<p>9 branches · same DOS</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. The nine branches relabel the original states. Their energies and the DOS per primitive cell stay the same.</p>"
+                  }
+                },
+                {
+                  "text": "<p>9 branches · new DOS</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Nine is the right branch count. The hopping and spectrum stay fixed, so the normalized energy count per primitive cell stays the same as well.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "497c8348-2c51-55ad-a794-4f1e25695d51",
+            "metadata": {
+              "title": "Regroup the square lattice",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 282.8,
+              "allowOptOut": true,
+              "message": "Continue to the worked example.",
+              "seekLabel": "Show the nine-branch reasoning"
+            },
+            "wrong": {
+              "seekTo": 238.233333,
+              "allowOptOut": true,
+              "message": "Review the link between reciprocal-zone area and branch count, then revisit the prediction.",
+              "seekLabel": "Review state counting"
+            },
+            "requireCompletion": false
+          }
+        }
+      ],
+      "bookmarks": [
+        {
+          "time": 0.0,
+          "label": "Band Folding and the Density of States"
+        },
+        {
+          "time": 19.4,
+          "label": "Real space sets the zone width"
+        },
+        {
+          "time": 42.766667,
+          "label": "How to fold a wavevector"
+        },
+        {
+          "time": 62.866667,
+          "label": "Where does this state land?"
+        },
+        {
+          "time": 88.266667,
+          "label": "One cosine becomes two branches"
+        },
+        {
+          "time": 114.0,
+          "label": "What actually opens a gap?"
+        },
+        {
+          "time": 143.333333,
+          "label": "From a chain to a square lattice"
+        },
+        {
+          "time": 172.5,
+          "label": "Occupancy lives across the whole zone"
+        },
+        {
+          "time": 195.8,
+          "label": "Count states in energy bins"
+        },
+        {
+          "time": 238.233333,
+          "label": "Folding preserves the density of states"
+        },
+        {
+          "time": 262.233333,
+          "label": "Try it with a 3×3 cell"
+        }
+      ],
+      "endscreens": []
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "<p>Select the correct statement in each group. Then continue to the lab invitation.</p>",
+          "summaries": [
+            {
+              "summary": [
+                "<p>A doubled bookkeeping cell gives a narrower zone and more branches with the same original states.</p>",
+                "<p>A doubled bookkeeping cell doubles the total number of electronic states.</p>",
+                "<p>A doubled bookkeeping cell makes the reduced Brillouin zone wider.</p>"
+              ],
+              "tip": "Compare the reduced-zone width with the number of branches."
+            },
+            {
+              "summary": [
+                "<p>Alternating the hopping amplitudes changes the Hamiltonian and can open a gap at the zone edge.</p>",
+                "<p>Grouping consecutive sites into pairs always opens a gap at the zone edge.</p>",
+                "<p>The zone-edge gap is fixed by the bookkeeping cell length alone.</p>"
+              ],
+              "tip": "Compare the uniform chain and the chain with alternating bonds."
+            },
+            {
+              "summary": [
+                "<p>Normalizing per primitive cell gives the same DOS after pure folding of the unchanged square lattice.</p>",
+                "<p>Sampling only a high-symmetry path gives the two-dimensional DOS.</p>",
+                "<p>The DOS per primitive cell is multiplied by the number of folded branches.</p>"
+              ],
+              "tip": "Count each original state once with weights over the full two-dimensional zone."
+            }
+          ],
+          "overallFeedback": [],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Try another statement.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "d501ff35-6a16-5bbe-972c-85830cbd3c8e",
+        "metadata": {
+          "title": "Band folding and DOS summary",
+          "license": "U"
+        }
+      },
+      "displayAt": 15.833333
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "hasNoAutoPause": false,
+    "showSolutionButton": "off",
+    "retryButton": "on",
+    "showRewind10": true,
+    "showBookmarksmenuOnLoad": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  }
+}

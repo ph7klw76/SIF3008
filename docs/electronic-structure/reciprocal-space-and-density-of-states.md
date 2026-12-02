@@ -3,6 +3,8 @@ permalink: "/K-space.html"
 ---
 #  Physical Model: 2D Tight-Binding on a Square Lattice
 
+[Open the interactive density-of-states lesson](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/#explore) to compare the full Brillouin zone with a symmetry path and test the state count in Python.
+
 This code demonstrates the core ideas of a 2D tight-binding band structure, from the discrete lattice Hamiltonian to reciprocal-space energies and a numerical density of states. By embedding Matplotlib plots inside a Tkinter GUI, it becomes possible to interactively explore the Fermi level’s influence on both band filling and the DOS. Even though the model here is quite simple (nearest-neighbor hopping, no spin), the core ideas extend to more complex lattice geometries and hopping configurations.
 
 ### **Key Equations:**

@@ -1,0 +1,134 @@
+{
+  "scope": "Band-folding lesson prepublication checks",
+  "baseRevision": "d1413d42b8b5e4949573a2c1633b06bcd94689db",
+  "pathPrefix": "/SIF3008/docs/electronic-structure/band-folding-interactive/",
+  "video": {
+    "id": "LQZxZXpzkoc",
+    "url": "https://www.youtube.com/watch?v=LQZxZXpzkoc",
+    "metadata": "passed",
+    "youtubeWatchPlayback": {
+      "status": "passed",
+      "advancedMediaSeconds": [
+        0.408,
+        11.443
+      ],
+      "durationSeconds": 308.921,
+      "representativeFrames": [
+        {
+          "seconds": 76.78,
+          "result": "Reduced-zone prediction and its three choices visible before the reveal"
+        },
+        {
+          "seconds": 283.01,
+          "result": "Worked nine-branch transfer answer visible after the reveal"
+        }
+      ]
+    },
+    "releaseFrames": 9267,
+    "releaseDurationSeconds": 308.9
+  },
+  "integratedPreview": {
+    "status": "passed",
+    "source": "YouTube",
+    "browser": "Codex in-app Chromium",
+    "embeddedVideoId": "LQZxZXpzkoc",
+    "embeddedFramePixels": [
+      783,
+      440.4375
+    ],
+    "advancingEmbeddedSeconds": 10.763514,
+    "providerCaptionTextObserved": true,
+    "chapters": "Chapter clicked in parent page and playback continued in existing H5P iframe",
+    "questions": [
+      {
+        "id": "predict-fold",
+        "pausedSeconds": 71.653972,
+        "wrongPoints": 0,
+        "reviewSeconds": 43.114817,
+        "resetAndRetry": true,
+        "correctPoints": 1
+      },
+      {
+        "id": "predict-transfer",
+        "pausedSeconds": 274.945694,
+        "wrongPoints": 0,
+        "reviewSeconds": 238.294779,
+        "resetAndRetry": true,
+        "correctPoints": 1
+      }
+    ],
+    "summary": {
+      "correct": 3,
+      "total": 3,
+      "returnedToPlayer": true
+    }
+  },
+  "moduleLayout": {
+    "status": "passed",
+    "viewportWidths": [
+      390,
+      768,
+      1440
+    ],
+    "horizontalOverflow": false,
+    "independentPractice": "wrong feedback, review, reset, and correct feedback"
+  },
+  "mobileNativeVideo": {
+    "status": "passed",
+    "context": "390 px browser viewport with an isolated local MP4 fixture",
+    "bothTimedQuestionsPaused": true,
+    "wrongFeedbackReviewAndRetry": true,
+    "sameIframeChapterSeeks": true,
+    "fullscreenAndReturn": true,
+    "toolbarIconsAndBookmarkLabelVisible": true
+  },
+  "modelParity": {
+    "status": "passed",
+    "cellFactors": [
+      1,
+      2,
+      3
+    ],
+    "maxBandError": 3.552713678800501e-15,
+    "dosBinCountDifference": 0,
+    "fillingDifference": 0
+  },
+  "browserPython": {
+    "status": "passed",
+    "context": "fresh local Chromium at the exact Pages path prefix",
+    "jupyterLite": "0.8.7",
+    "pythonKernel": "Pyodide 0.8.6",
+    "cellsPerRun": 7,
+    "plotsPerRun": 3,
+    "cases": [
+      {
+        "cellFactor": 3,
+        "bondContrast": 0.3,
+        "fermiLevel": 4,
+        "branches": 9,
+        "chainGap": 1.2,
+        "occupiedPercent": 50
+      },
+      {
+        "cellFactor": 2,
+        "bondContrast": 0,
+        "fermiLevel": 2,
+        "branches": 4,
+        "chainGap": 0,
+        "occupiedPercent": 18.42
+      }
+    ],
+    "errors": []
+  },
+  "desktopPython": {
+    "status": "passed",
+    "codeCellsPerRun": 7,
+    "plotsPerRun": 3,
+    "cellFactors": [
+      1,
+      2,
+      3
+    ]
+  },
+  "publicationEvidence": "The Pages workflow checks built and public assets for the deployed revision. Browser reproduction steps are documented in the Pages build guide."
+}
