@@ -3,7 +3,7 @@
     "video": {
       "files": [
         {
-          "path": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding.mp4",
+          "path": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding-jett.mp4",
           "mime": "video/mp4"
         }
       ],
@@ -13,7 +13,7 @@
         "shortStartDescription": "Watch the lecture and test three predictions."
       },
       "textTracks": {
-        "defaultTrackLabel": "Off",
+        "defaultTrackLabel": "English",
         "videoTrack": [
           {
             "label": "English",
@@ -31,8 +31,8 @@
       "interactions": [
         {
           "duration": {
-            "from": 24.2,
-            "to": 32.2
+            "from": 20.066667,
+            "to": 28.066667
           },
           "pause": true,
           "displayType": "poster",
@@ -113,7 +113,7 @@
           },
           "adaptivity": {
             "correct": {
-              "seekTo": 32.2,
+              "seekTo": 28.066667,
               "allowOptOut": true,
               "message": "Continue to compare the energies across the zone.",
               "seekLabel": "See the flat-band result"
@@ -129,8 +129,8 @@
         },
         {
           "duration": {
-            "from": 120.066667,
-            "to": 128.066667
+            "from": 107.8,
+            "to": 115.8
           },
           "pause": true,
           "displayType": "poster",
@@ -211,13 +211,13 @@
           },
           "adaptivity": {
             "correct": {
-              "seekTo": 128.066667,
+              "seekTo": 115.8,
               "allowOptOut": true,
               "message": "Continue to compare the two dispersions.",
               "seekLabel": "See the new bandwidth"
             },
             "wrong": {
-              "seekTo": 96.033333,
+              "seekTo": 87.9,
               "allowOptOut": true,
               "message": "Check how ε₀ and t enter the edge energies.",
               "seekLabel": "Review the two band edges"
@@ -227,8 +227,8 @@
         },
         {
           "duration": {
-            "from": 158.533333,
-            "to": 166.533333
+            "from": 142.833333,
+            "to": 150.833333
           },
           "pause": true,
           "displayType": "poster",
@@ -309,13 +309,13 @@
           },
           "adaptivity": {
             "correct": {
-              "seekTo": 166.533333,
+              "seekTo": 150.833333,
               "allowOptOut": true,
               "message": "Continue to the group velocity at the zone edge.",
               "seekLabel": "See the stationary band edge"
             },
             "wrong": {
-              "seekTo": 137.866667,
+              "seekTo": 125.766667,
               "allowOptOut": true,
               "message": "Compare the local slope at the edge with the slope inside the zone.",
               "seekLabel": "Review group velocity and slope"
@@ -330,19 +330,19 @@
           "label": "The Tight-Binding Model"
         },
         {
-          "time": 45.666667,
+          "time": 42.7,
           "label": "Derive the cosine band"
         },
         {
-          "time": 96.033333,
+          "time": 87.9,
           "label": "Read the width"
         },
         {
-          "time": 137.866667,
+          "time": 125.766667,
           "label": "Read the velocity"
         },
         {
-          "time": 179.7,
+          "time": 162.166667,
           "label": "Test the model in Python"
         }
       ],
@@ -397,7 +397,7 @@
           "license": "U"
         }
       },
-      "displayAt": 18.133333
+      "displayAt": 16.433333
     }
   },
   "override": {

@@ -14,7 +14,7 @@ ROOTS = ("H5P.InteractiveVideo-1.28", "H5P.MultiChoice-1.16", "H5P.Summary-1.10"
 HUB_URL = "https://hub-api.h5p.org/v1/content-types/H5P.InteractiveVideo"
 HUB_SHA256 = "998af2aea0a7ac342a601919b45e68c0e3afc9f828faf6a6d19831e166fc6723"
 LESSON_URL = "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/"
-VIDEO_PATH = "media/tight-binding.mp4"
+VIDEO_PATH = "media/tight-binding-jett.mp4"
 CAPTIONS_PATH = "assets/tight-binding-captions.vtt"
 NATIVE_CAPTIONS_PATH = "files/tight-binding-captions.vtt"
 PACKAGE = "tight-binding-interactive-video.h5p"
@@ -305,11 +305,13 @@ def build(args):
         if native.read(f"content/{NATIVE_CAPTIONS_PATH}") != captions:
             raise ValueError("The native captions differ from the released captions.")
     pending.replace(package)
+    activity_digest = sha256(package.read_bytes()).hexdigest()
+    asset_version = sha256((video_digest + activity_digest).encode("ascii")).hexdigest()[:12]
 
     (output / "content.json").write_bytes(json_bytes(params))
     (output / "provenance.json").write_bytes(json_bytes({
         "source": HUB_URL, "sourceSHA256": hub_digest, "libraries": versions,
-        "activitySHA256": sha256(package.read_bytes()).hexdigest(),
+        "activitySHA256": activity_digest, "assetVersion": asset_version,
         "videoURL": LESSON_URL + VIDEO_PATH, "videoSHA256": video_digest,
         "captionSHA256": sha256(captions).hexdigest(), "timelineSHA256": sha256(timeline_source).hexdigest(),
         "fps": timeline["fps"], "totalFrames": timeline["totalFrames"], "summaryFrame": timeline["labFrame"],
@@ -319,7 +321,8 @@ def build(args):
         "video": {"path": VIDEO_PATH, "publicUrl": LESSON_URL + VIDEO_PATH, "sha256": video_digest,
                   "fps": timeline["fps"], "totalFrames": timeline["totalFrames"], "timingMode": timeline["timingMode"]},
         "captionPath": CAPTIONS_PATH,
-        "h5p": {"player": "h5p/player.html", "download": f"h5p/{PACKAGE}"},
+        "h5p": {"player": f"h5p/player.html?v={asset_version}",
+                "download": f"h5p/{PACKAGE}?v={activity_digest[:12]}", "assetVersion": asset_version},
         "chapters": timeline["chapters"], "captions": timeline["cues"],
         "questions": [{**entry, **QUESTIONS[entry["id"]]} for entry in timeline["questions"]],
     }))

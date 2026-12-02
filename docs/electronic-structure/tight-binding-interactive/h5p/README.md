@@ -15,7 +15,7 @@ Use the same final MP4, timeline and WebVTT files from the video production run.
 Run these commands from the lesson directory using fresh staging storage.
 
 ```powershell
-python h5p/source/build_h5p.py --hub interactive-video-hub.zip --timeline assets/timeline.json --captions assets/tight-binding-captions.vtt --video media/tight-binding.mp4 --lesson .
+python h5p/source/build_h5p.py --hub interactive-video-hub.zip --timeline assets/timeline.json --captions assets/tight-binding-captions.vtt --video media/tight-binding-jett.mp4 --lesson .
 python h5p/source/stage_package.py h5p/tight-binding-interactive-video.h5p staging
 node h5p/source/export_html.cjs lumi-install h5p-core staging h5p/player.html
 ```

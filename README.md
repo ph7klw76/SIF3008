@@ -6,11 +6,11 @@ Course notes, mathematical derivations, and simulations covering electronic stru
 
 How does an atomic energy level become a band? Predict what happens when the hopping doubles, then test the prediction with a one-dimensional chain.
 
-[Open the course site](https://ph7klw76.github.io/SIF3008/) · [Watch the lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding.mp4) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/python/lab/index.html?path=tight-binding-lab.ipynb)
+[Open the course site](https://ph7klw76.github.io/SIF3008/) · [Watch the lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding-jett.mp4) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/python/lab/index.html?path=tight-binding-lab.ipynb)
 
 [Watch & Question](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/#watch) · [Model explorer](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/#explore) · [Download the notebook](docs/electronic-structure/tight-binding-interactive/lab/tight-binding-lab.ipynb)
 
-The tight-binding video has on-screen captions and plays without audio.
+The tight-binding lecture has English narration synthesized locally with ZONOS3-Mini Jett and selectable English captions.
 
 ### Learn and investigate
 

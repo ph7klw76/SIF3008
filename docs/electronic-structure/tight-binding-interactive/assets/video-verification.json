@@ -1,101 +1,178 @@
 {
-  "verifiedAt": "2026-12-02T11:25:43+08:00",
-  "edition": "captioned-visual-reading-intervals",
-  "timelineSHA256": "422ff032be1b1fea11bfce54423ebd60d2af78ebe83b16c41e14c9d84b476497",
-  "durationSeconds": 197.83333333333334,
-  "narration": {
-    "status": "unexecuted",
-    "reason": "Local ZONOS3-Mini browser was unavailable."
+  "verifiedAt": "2026-12-02T12:00:00+08:00",
+  "filename": "tight-binding-model-master.mp4",
+  "sha256": "3e7f087ba8167f7f5307ad5b81ea7461048db235cc7e8f7bf585d68ea28136ab",
+  "bytes": 6141264,
+  "timelineSHA256": "61c5431a25dc96f628d9e0459bcdddc33b4f49fd5f3616508acc2ff976c33186",
+  "fullDecode": "pass",
+  "fastStart": true,
+  "video": {
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 5358,
+    "durationSeconds": 178.6,
+    "picturePayloadSHA256": "7e92e4c32f0e2631d983598a775cb878144637e451e18f1da7fa43f9d5d35ebb"
   },
-  "chapters": [
-    {
-      "id": "orbitals",
-      "title": "The Tight-Binding Model",
-      "startFrame": 0,
-      "endFrame": 1370
+  "audio": {
+    "codec": "aac",
+    "channels": 1,
+    "sampleRate": 48000,
+    "integratedLUFS": -17.02,
+    "truePeakDBTP": -1.93,
+    "correlationAgainstMaster": [
+      {
+        "utteranceId": "orbitals.flat-prompt",
+        "timeSeconds": 16.266667,
+        "sampleShift": 0,
+        "correlation": 0.999968
+      },
+      {
+        "utteranceId": "derive.phase",
+        "timeSeconds": 42.7,
+        "sampleShift": 0,
+        "correlation": 0.999969
+      },
+      {
+        "utteranceId": "width.edges",
+        "timeSeconds": 97.4,
+        "sampleShift": 0,
+        "correlation": 0.999959
+      },
+      {
+        "utteranceId": "velocity.slope",
+        "timeSeconds": 133.516667,
+        "sampleShift": 0,
+        "correlation": 0.999982
+      },
+      {
+        "utteranceId": "lab.close",
+        "timeSeconds": 174.666667,
+        "sampleShift": 0,
+        "correlation": 0.999979
+      }
+    ],
+    "voice": {
+      "engine": "Zyphra Zonos",
+      "model": "ZONOS3-Mini",
+      "label": "ZONOS3-Mini Jett",
+      "language": "en",
+      "modelRevision": "ab25a556ef61a9ce6a4ea8d102e649b4dc06e507",
+      "sourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+      "modelCard": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+      "runtimeSourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+      "sampleRate": 44100,
+      "voiceId": "Jett_en-energetic_M_1",
+      "speakerMode": "Keep as is",
+      "pace": "default",
+      "liveliness": 3,
+      "backend": "WebGPU",
+      "gpu": "NVIDIA GeForce RTX 4060, driver 610.88",
+      "modelLicense": "Apache-2.0"
     },
-    {
-      "id": "derive",
-      "title": "Derive the cosine band",
-      "startFrame": 1370,
-      "endFrame": 2881
+    "narrationReview": {
+      "method": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+      "listeningReview": "not performed",
+      "alignmentModelSHA256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+      "whisperRevision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "utterances": [
+        {
+          "id": "orbitals.intro",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "orbitals.flat-prompt",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "orbitals.flat-reveal",
+          "wordErrorRate": 0.0286,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "derive.phase",
+          "wordErrorRate": 0.087,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "derive.project",
+          "wordErrorRate": 0.0698,
+          "lowConfidenceWordCount": 1
+        },
+        {
+          "id": "derive.signed",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "width.edges",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "width.width-prompt",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "width.width-reveal",
+          "wordErrorRate": 0.12,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "velocity.slope",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 1
+        },
+        {
+          "id": "velocity.velocity-prompt",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "velocity.velocity-reveal",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        },
+        {
+          "id": "lab.close",
+          "wordErrorRate": 0.0,
+          "lowConfidenceWordCount": 0
+        }
+      ]
     },
-    {
-      "id": "width",
-      "title": "Read the width",
-      "startFrame": 2881,
-      "endFrame": 4136
-    },
-    {
-      "id": "velocity",
-      "title": "Read the velocity",
-      "startFrame": 4136,
-      "endFrame": 5391
-    },
-    {
-      "id": "lab",
-      "title": "Test the model in Python",
-      "startFrame": 5391,
-      "endFrame": 5935
-    }
-  ],
-  "questions": [
-    {
-      "id": "flat-band",
-      "prompt": "What happens when the hopping t drops to zero?",
-      "options": [
-        "The band is flat at ε₀.",
-        "Its width stays the same.",
-        "It splits into two bands."
-      ],
-      "answerIndex": 0,
-      "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
-      "promptFrame": 494,
-      "holdStartFrame": 726,
-      "holdEndFrame": 966,
-      "revealFrame": 966,
-      "reviewFrame": 0
-    },
-    {
-      "id": "double-hopping",
-      "prompt": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
-      "options": [
-        "It stays the same.",
-        "It doubles.",
-        "It quadruples."
-      ],
-      "answerIndex": 1,
-      "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
-      "promptFrame": 3381,
-      "holdStartFrame": 3602,
-      "holdEndFrame": 3842,
-      "revealFrame": 3842,
-      "reviewFrame": 2881
-    },
-    {
-      "id": "edge-velocity",
-      "prompt": "What is the group velocity at q = π?",
-      "options": [
-        "It is positive.",
-        "It is negative.",
-        "It is zero."
-      ],
-      "answerIndex": 2,
-      "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
-      "promptFrame": 4604,
-      "holdStartFrame": 4756,
-      "holdEndFrame": 4996,
-      "revealFrame": 4996,
-      "reviewFrame": 4136
-    }
-  ],
-  "sources": [
-    {
-      "label": "Kai Lin Woon · Tight Binding Model",
-      "url": "https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/tight-binding-model.md",
-      "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
-    }
-  ],
+    "speechEQ": ""
+  },
+  "captions": {
+    "alignment": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+    "embeddedEnglishCues": 43,
+    "externalSRTCues": 43,
+    "externalVTTCues": 43
+  },
+  "render": {
+    "startFrame": 0,
+    "endFrame": 5357,
+    "frameCount": 5358,
+    "capturedFrames": 287,
+    "staticSpans": 13,
+    "recapturedNonStaticSpans": 0,
+    "timelineSHA256": "61c5431a25dc96f628d9e0459bcdddc33b4f49fd5f3616508acc2ff976c33186",
+    "remotion": "4.0.539",
+    "width": 1920,
+    "height": 1080,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "30/1",
+    "nb_frames": "5358"
+  },
   "model": {
     "filename": "tight_binding_model.py",
     "sha256": "6aea1ab5e682aa5626c1851a5039d83a56d584522a51905abb12158fff4c8eae",
@@ -108,38 +185,81 @@
     "bandwidth_ev": 4.0,
     "peak_speed_m_s": 303853.4895757252
   },
-  "master": {
-    "filename": "tight-binding-model-master.mp4",
-    "bytes": 3528012,
-    "sha256": "5383e5365ab2f2184b4e28eba6e72bb6f4d084d11c114a83c8109ba34d4c65f8",
-    "video": {
-      "codec_name": "h264",
-      "pix_fmt": "yuv420p",
-      "color_range": "tv",
-      "color_space": "bt709",
-      "color_transfer": "bt709",
-      "color_primaries": "bt709",
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "frames": 5935
+  "embeddedChapterCount": 5,
+  "predictionHolds": [
+    {
+      "id": "flat-band",
+      "prompt": "What happens when the hopping t drops to zero?",
+      "options": [
+        "The band is flat at ε₀.",
+        "Its width stays the same.",
+        "It splits into two bands."
+      ],
+      "answerIndex": 0,
+      "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
+      "promptFrame": 458,
+      "holdStartFrame": 602,
+      "holdEndFrame": 842,
+      "revealFrame": 842,
+      "reviewFrame": 0
     },
-    "captions": {
-      "cues": 38,
-      "embeddedEnglish": "pass",
-      "srt": "pass",
-      "vtt": "pass",
-      "visibleOnPicture": true
+    {
+      "id": "double-hopping",
+      "prompt": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
+      "options": [
+        "It stays the same.",
+        "It doubles.",
+        "It quadruples."
+      ],
+      "answerIndex": 1,
+      "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
+      "promptFrame": 3090,
+      "holdStartFrame": 3234,
+      "holdEndFrame": 3474,
+      "revealFrame": 3474,
+      "reviewFrame": 2637
     },
-    "fastStart": "pass",
-    "fullDecode": "pass",
-    "audioTrackCount": 0,
-    "chapterCount": 5
+    {
+      "id": "edge-velocity",
+      "prompt": "What is the group velocity at q = π?",
+      "options": [
+        "It is positive.",
+        "It is negative.",
+        "It is zero."
+      ],
+      "answerIndex": 2,
+      "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
+      "promptFrame": 4161,
+      "holdStartFrame": 4285,
+      "holdEndFrame": 4525,
+      "revealFrame": 4525,
+      "reviewFrame": 3773
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kai Lin Woon · Tight Binding Model",
+      "url": "https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/tight-binding-model.md",
+      "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
+    }
+  ],
+  "timingDelta": {
+    "file": "timing-delta.json",
+    "mode": "renarration-recut",
+    "totalFrames": {
+      "old": 5935,
+      "new": 5358,
+      "delta": -577
+    }
   },
   "web": {
+    "verifiedAt": "2026-12-02T12:00:11+08:00",
     "filename": "tight-binding-model.mp4",
-    "bytes": 1936548,
-    "sha256": "de82ae176faeea239aaf1cae546db85da332bcce65c9d560fb330c01a46e6153",
+    "sha256": "c45b7347a05e9daf1bb96bca1d15fd641fff54c0d32f50746f6696252bf6e9aa",
+    "bytes": 4888208,
+    "timelineSHA256": "61c5431a25dc96f628d9e0459bcdddc33b4f49fd5f3616508acc2ff976c33186",
+    "fullDecode": "pass",
+    "fastStart": true,
     "video": {
       "codec_name": "h264",
       "pix_fmt": "yuv420p",
@@ -150,34 +270,261 @@
       "width": 1280,
       "height": 720,
       "fps": 30,
-      "frames": 5935
+      "frames": 5358,
+      "durationSeconds": 178.6,
+      "picturePayloadSHA256": "ee54efd2dd84836d07cd22620f49ecaa97ee86ab3bcdd7d6477f4a3bc15460a4"
+    },
+    "audio": {
+      "codec": "aac",
+      "channels": 1,
+      "sampleRate": 48000,
+      "integratedLUFS": -17.02,
+      "truePeakDBTP": -1.93,
+      "correlationAgainstMaster": [
+        {
+          "utteranceId": "orbitals.flat-prompt",
+          "timeSeconds": 16.266667,
+          "sampleShift": 0,
+          "correlation": 0.999968
+        },
+        {
+          "utteranceId": "derive.phase",
+          "timeSeconds": 42.7,
+          "sampleShift": 0,
+          "correlation": 0.999969
+        },
+        {
+          "utteranceId": "width.edges",
+          "timeSeconds": 97.4,
+          "sampleShift": 0,
+          "correlation": 0.999959
+        },
+        {
+          "utteranceId": "velocity.slope",
+          "timeSeconds": 133.516667,
+          "sampleShift": 0,
+          "correlation": 0.999982
+        },
+        {
+          "utteranceId": "lab.close",
+          "timeSeconds": 174.666667,
+          "sampleShift": 0,
+          "correlation": 0.999979
+        }
+      ],
+      "voice": {
+        "engine": "Zyphra Zonos",
+        "model": "ZONOS3-Mini",
+        "label": "ZONOS3-Mini Jett",
+        "language": "en",
+        "modelRevision": "ab25a556ef61a9ce6a4ea8d102e649b4dc06e507",
+        "sourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+        "modelCard": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+        "runtimeSourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+        "sampleRate": 44100,
+        "voiceId": "Jett_en-energetic_M_1",
+        "speakerMode": "Keep as is",
+        "pace": "default",
+        "liveliness": 3,
+        "backend": "WebGPU",
+        "gpu": "NVIDIA GeForce RTX 4060, driver 610.88",
+        "modelLicense": "Apache-2.0"
+      },
+      "narrationReview": {
+        "method": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+        "listeningReview": "not performed",
+        "alignmentModelSHA256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+        "whisperRevision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+        "utterances": [
+          {
+            "id": "orbitals.intro",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "orbitals.flat-prompt",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "orbitals.flat-reveal",
+            "wordErrorRate": 0.0286,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "derive.phase",
+            "wordErrorRate": 0.087,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "derive.project",
+            "wordErrorRate": 0.0698,
+            "lowConfidenceWordCount": 1
+          },
+          {
+            "id": "derive.signed",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "width.edges",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "width.width-prompt",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "width.width-reveal",
+            "wordErrorRate": 0.12,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "velocity.slope",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 1
+          },
+          {
+            "id": "velocity.velocity-prompt",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "velocity.velocity-reveal",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          },
+          {
+            "id": "lab.close",
+            "wordErrorRate": 0.0,
+            "lowConfidenceWordCount": 0
+          }
+        ]
+      },
+      "speechEQ": ""
     },
     "captions": {
-      "cues": 38,
-      "embeddedEnglish": "pass",
-      "srt": "pass",
-      "vtt": "pass",
-      "visibleOnPicture": true
+      "alignment": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+      "embeddedEnglishCues": 43,
+      "externalSRTCues": 43,
+      "externalVTTCues": 43
     },
-    "fastStart": "pass",
-    "fullDecode": "pass",
-    "audioTrackCount": 0,
-    "chapterCount": 5
+    "render": {
+      "startFrame": 0,
+      "endFrame": 5357,
+      "frameCount": 5358,
+      "capturedFrames": 287,
+      "staticSpans": 13,
+      "recapturedNonStaticSpans": 0,
+      "timelineSHA256": "61c5431a25dc96f628d9e0459bcdddc33b4f49fd5f3616508acc2ff976c33186",
+      "remotion": "4.0.539",
+      "width": 1920,
+      "height": 1080,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "5358"
+    },
+    "model": {
+      "filename": "tight_binding_model.py",
+      "sha256": "6aea1ab5e682aa5626c1851a5039d83a56d584522a51905abb12158fff4c8eae",
+      "model": "Periodic one-orbital chain with nearest-neighbor matrix elements −t.",
+      "defaultParameters": {
+        "epsilon_ev": 0,
+        "t_ev": 1,
+        "spacing_angstrom": 1
+      },
+      "bandwidth_ev": 4.0,
+      "peak_speed_m_s": 303853.4895757252
+    },
+    "embeddedChapterCount": 5,
+    "predictionHolds": [
+      {
+        "id": "flat-band",
+        "prompt": "What happens when the hopping t drops to zero?",
+        "options": [
+          "The band is flat at ε₀.",
+          "Its width stays the same.",
+          "It splits into two bands."
+        ],
+        "answerIndex": 0,
+        "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
+        "promptFrame": 458,
+        "holdStartFrame": 602,
+        "holdEndFrame": 842,
+        "revealFrame": 842,
+        "reviewFrame": 0
+      },
+      {
+        "id": "double-hopping",
+        "prompt": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
+        "options": [
+          "It stays the same.",
+          "It doubles.",
+          "It quadruples."
+        ],
+        "answerIndex": 1,
+        "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
+        "promptFrame": 3090,
+        "holdStartFrame": 3234,
+        "holdEndFrame": 3474,
+        "revealFrame": 3474,
+        "reviewFrame": 2637
+      },
+      {
+        "id": "edge-velocity",
+        "prompt": "What is the group velocity at q = π?",
+        "options": [
+          "It is positive.",
+          "It is negative.",
+          "It is zero."
+        ],
+        "answerIndex": 2,
+        "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
+        "promptFrame": 4161,
+        "holdStartFrame": 4285,
+        "holdEndFrame": 4525,
+        "revealFrame": 4525,
+        "reviewFrame": 3773
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kai Lin Woon · Tight Binding Model",
+        "url": "https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/tight-binding-model.md",
+        "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
+      }
+    ]
   },
-  "render": {
-    "startFrame": 0,
-    "endFrame": 5934,
-    "frameCount": 5935,
-    "capturedFrames": 374,
-    "staticSpans": 42,
-    "recapturedNonStaticSpans": 0,
-    "timelineSHA256": "422ff032be1b1fea11bfce54423ebd60d2af78ebe83b16c41e14c9d84b476497",
-    "remotion": "4.0.539",
-    "width": 1920,
-    "height": 1080,
-    "color_range": "tv",
-    "color_space": "bt709",
-    "r_frame_rate": "30/1",
-    "nb_frames": "5935"
+  "decodedFrameChecks": {
+    "inspectedCount": 24,
+    "predictions": [
+      {
+        "questionId": "flat-band",
+        "holdStartFrame": 602,
+        "revealFrame": 842,
+        "sampledRevealFrame": 857,
+        "maxChannelMeanDifferenceDuringHold": 0.005565200617283951,
+        "maxChannelMeanDifferenceAtReveal": 7.375538194444444
+      },
+      {
+        "questionId": "double-hopping",
+        "holdStartFrame": 3234,
+        "revealFrame": 3474,
+        "sampledRevealFrame": 3489,
+        "maxChannelMeanDifferenceDuringHold": 0.436087962962963,
+        "maxChannelMeanDifferenceAtReveal": 7.869413580246913
+      },
+      {
+        "questionId": "edge-velocity",
+        "holdStartFrame": 4285,
+        "revealFrame": 4525,
+        "sampledRevealFrame": 4540,
+        "maxChannelMeanDifferenceDuringHold": 0.16370949074074073,
+        "maxChannelMeanDifferenceAtReveal": 6.562635030864198
+      }
+    ]
   }
 }

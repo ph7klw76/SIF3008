@@ -17,6 +17,7 @@ const evidencePath = resolve(evidenceDirectory);
 const configuration = JSON.parse(readFileSync(join(lesson, 'assets', 'lecture.json'), 'utf8'));
 const authored = JSON.parse(readFileSync(join(lesson, 'h5p', 'content.json'), 'utf8'));
 const provenance = JSON.parse(readFileSync(join(lesson, 'h5p', 'provenance.json'), 'utf8'));
+const narrated = configuration.video.timingMode !== 'captioned-visual-reading-intervals';
 const evidence = {
   status: 'running',
   environment: provisionalMedia ? 'isolated development fixture with provisional media' : local ? 'local release' : 'public release',
@@ -100,6 +101,20 @@ async function startPlayback(frame, url) {
   assert(source.pictureWidth > 0 && source.width > 0 && source.height > 0);
   assert(source.tracks.some(({label}) => label === 'English') &&
          source.trackElements.some(({label, language}) => label === 'English' && language === 'en'), JSON.stringify(source));
+  if (narrated) {
+    const cue = configuration.captions.find(({endFrame}) => endFrame / provenance.fps > source.currentTime + 0.9);
+    assert(cue, 'Expected a timed English caption during the lecture opening.');
+    const witness = await frame.waitForFunction((text) => {
+      const video = document.querySelector('video');
+      const track = video.querySelector('track[srclang="en"]')?.track;
+      if (!video.webkitAudioDecodedByteCount || video.muted || !video.volume || track?.mode !== 'showing') return false;
+      const activeCaptions = [...(track.activeCues ?? [])].map((active) => active.text);
+      if (!activeCaptions.includes(text)) return false;
+      return {decodedAudioBytes: video.webkitAudioDecodedByteCount, volume: video.volume,
+              captionAtSeconds: video.currentTime, activeCaptions};
+    }, cue.text, poll);
+    source.narration = await witness.jsonValue();
+  }
   return source;
 }
 
@@ -165,7 +180,8 @@ async function checkQuestion(page, frame, question, index, mobile) {
   evidence.phase = question.id + '-retry';
   if (mobile) await resumeIfPaused(frame);
   else await seekLead(page, frame, cue - 2);
-  const returned = await waitPaused(frame, cue, mobile ? 35_000 : poll.timeout);
+  const reviewTimeout = Math.ceil((cue - entry.adaptivity.wrong.seekTo + 8) * 1000);
+  const returned = await waitPaused(frame, cue, mobile ? Math.max(poll.timeout, reviewTimeout) : poll.timeout);
   await overlay(frame, question.title, question.prompt);
   await answer(frame, question.options[question.answerIndex]);
   await frame.getByText(question.feedback[question.answerIndex], {exact: true}).waitFor({state: 'visible', timeout: 5000});
@@ -203,6 +219,16 @@ async function checkDesktopControls(frame) {
   await frame.waitForFunction(() => Boolean(document.fullscreenElement), null, poll);
   await fullscreen.click();
   await frame.waitForFunction(() => !document.fullscreenElement, null, poll);
+  if (narrated) {
+    const mute = frame.locator('.h5p-control.h5p-mute');
+    await mute.click();
+    await frame.waitForFunction(() => document.querySelector('video').muted, null, poll);
+    await mute.click();
+    await frame.waitForFunction(() => {
+      const video = document.querySelector('video');
+      return !video.muted && video.volume > 0;
+    }, null, poll);
+  }
   const captions = frame.locator('.h5p-control.h5p-captions');
   await captions.click();
   await frame.getByText('English', {exact: true}).click();
@@ -210,12 +236,22 @@ async function checkDesktopControls(frame) {
     const track = document.querySelector('video track[srclang="en"]');
     return track?.track?.mode === 'showing' && track.readyState === 2 && track.track.cues?.length > 0;
   }, null, poll);
-  const cueCount = await frame.locator('video track[srclang="en"]').evaluate((track) => track.track.cues.length);
-  assert.equal(cueCount, configuration.captions.length);
+  const cues = await frame.locator('video track[srclang="en"]').evaluate((element) =>
+    [...element.track.cues].map(({startTime, endTime, text}) => ({startTime, endTime, text})));
+  assert.equal(cues.length, configuration.captions.length);
+  for (const [index, cue] of cues.entries()) {
+    const expected = configuration.captions[index];
+    assert.equal(cue.text, expected.text, 'Caption text differs for cue ' + index);
+    assert(Math.abs(cue.startTime - expected.startFrame / provenance.fps) < 0.001,
+      'Caption start differs for cue ' + index);
+    assert(Math.abs(cue.endTime - expected.endFrame / provenance.fps) < 0.001,
+      'Caption end differs for cue ' + index);
+  }
   await captions.click();
   await frame.getByText('Off', {exact: true}).click();
   await frame.waitForFunction(() => document.querySelector('video track').track.mode === 'disabled', null, poll);
-  return {fullscreenAndReturn: true, selectableEnglishCues: cueCount};
+  return {fullscreenAndReturn: true, selectableEnglishCues: cues.length, cueContentAndTimingMatch: true,
+          ...(narrated && {muteAndUnmute: true})};
 }
 
 async function checkIntegrated(browser, url, mobile) {
@@ -252,7 +288,7 @@ async function checkIntegrated(browser, url, mobile) {
     Object.assign(result, {summary, geometry});
   } catch (error) {
     await page.screenshot({path: join(evidencePath, label + '-failure.png')}).catch(() => {});
-    const current = page.frames().find((child) => child.url().endsWith('/h5p/player.html'));
+    const current = page.frames().find((child) => child.url().split('?')[0].endsWith('/h5p/player.html'));
     const diagnostic = await current?.evaluate(() => {
       const video = document.querySelector('video');
       const play = document.querySelector('.h5p-control.h5p-play');
@@ -280,7 +316,7 @@ async function main() {
   const url = new URL(local ? localPrefix + 'index.html' : target,
                       local ? 'http://127.0.0.1:' + server.address().port : undefined);
   evidence.url = url.href;
-  const browser = await chromium.launch({executablePath: chrome, headless: true});
+  const browser = await chromium.launch({executablePath: chrome, headless: true, args: ['--disable-gpu']});
   try {
     for (const size of [false, true]) await checkIntegrated(browser, url, size);
     evidence.phase = 'standalone';
