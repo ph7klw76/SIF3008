@@ -91,6 +91,12 @@ const server = local && createServer((request, response) => {
 
 async function begin(page, url, label) {
   page.on('pageerror', (error) => evidence.errors.push({label, phase: evidence.phase, type: error.name, message: error.message}));
+  page.on('request', (request) => {
+    const method = request.method();
+    if (!['GET', 'HEAD', 'OPTIONS'].includes(method)) {
+      evidence.errors.push({label, phase: evidence.phase, type: 'unexpected-write', method, url: request.url()});
+    }
+  });
   page.on('requestfailed', (request) => {
     const error = request.failure()?.errorText;
     if (request.url().startsWith(url.origin) && error !== 'net::ERR_ABORTED') {
@@ -348,6 +354,8 @@ async function checkPractice(browser, lessonURL, mobile) {
     evidence.phase = label;
     await begin(page, new URL('watch/practice.html', lessonURL), label);
     await page.getByText(strip(practice.question), {exact: true}).waitFor({state: 'visible'});
+    const reportingEnabled = await page.evaluate(() => window.H5PIntegration.postUserStatistics);
+    assert.equal(reportingEnabled, false, 'Standalone practice must not submit score data.');
     const incorrect = practice.answers.filter(({correct}) => !correct)[Number(mobile)];
     const correct = practice.answers.find(({correct}) => correct);
     await answer(page, strip(incorrect.text));
@@ -368,7 +376,8 @@ async function checkPractice(browser, lessonURL, mobile) {
     assert(geometry.document <= geometry.viewport + 1 && geometry.cardScroll === 0 && geometry.questionOffset >= 0,
       JSON.stringify(geometry));
     await page.screenshot({path: join(evidencePath, label + '.png'), fullPage: true});
-    return {label, wrongFeedback: strip(incorrect.tipsAndFeedback.chosenFeedback), retry: true, score, geometry};
+    return {label, wrongFeedback: strip(incorrect.tipsAndFeedback.chosenFeedback), retry: true, score,
+      reportingEnabled, geometry};
   } finally {
     await page.close();
   }

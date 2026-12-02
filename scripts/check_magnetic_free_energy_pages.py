@@ -177,6 +177,12 @@ def check_watch(read, expected):
     original_timeline = json.loads(read(WATCH + "source/timeline.json"))
     derived = json.loads(read(WATCH + "timeline-derived.json"))
     check_provenance(read, derived)
+    for player in ("player-runtime.js", "practice.html"):
+        _, assignment, payload = read(WATCH + player).decode("utf-8").partition("window.H5PIntegration = ")
+        require(assignment, f"H5P Integration options are missing from {player}.")
+        options, _ = json.JSONDecoder().raw_decode(payload)
+        require(options.get("postUserStatistics") is False,
+                f"The static export {player} attempts to send scores to a server.")
     fps = original_timeline["fps"]
     require(derived["totalFrames"] == original_timeline["totalFrames"] and derived["fps"] == fps,
             "The exported timeline changes the measured lecture clock.")

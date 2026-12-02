@@ -48,10 +48,10 @@
     "core": "1.28.0",
     "lumiHtmlExporter": "10.0.4",
     "sha256": {
-      "player-runtime.js": "66a623e42aa4b0429c8de7b364dc284a5fd7e9795716721687392e3a0c6096d5",
+      "player-runtime.js": "da044d96474e686324a2401f49b34d03b5b8a3a18c22136a2006fc03920889b1",
       "player-runtime.css": "e3080c0f857a3a0b36532b337e307ebe70fd8988a2a510483a278e6ff5fac568",
       "player.html": "d5558118b55587591d770fbd0242a84e13a9e1109df451a8f8bd76e20e17a41f",
-      "practice.html": "3cfcfdf2bf03131763ea0d9a4e939639af175f40738080e91eeaeb8d1ee7c1f7",
+      "practice.html": "009a5f3f0eb7c199a05c89b1921fc1ddfbedbae6ae0735530576e8148e6ffa57",
       "player-bridge.js": "a07ef27d23763fa829aa40cf20c8844fd596563e0980f88dbcfc0672f44af837",
       "H5P-CORE-LICENSE.txt": "c53a65c2fd561c87eaabf1072ef5dcab8653042bc15308465f52413585eb6271"
     }
