@@ -66,6 +66,8 @@ Study exchange, molecular-field models, and magnetic free energy before applying
 ### Magnetic interactions and models
 
 - [Exchange interaction in solids](magnetism/exchange-interaction.md)
+  - [Interactive exchange lesson source](magnetism/exchange-interaction-interactive/index.html)
+  - [Download the Python notebook](magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
 - [Molecular field](magnetism/molecular-field.md)
 - [Curie constant](magnetism/curie-constant.md)
 - [Magnetic free energy and the Landau–Lifshitz equation](magnetism/magnetic-free-energy-and-landau-lifshitz.md)
