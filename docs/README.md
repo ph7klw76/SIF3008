@@ -1,15 +1,25 @@
 # Condensed Matter Physics Course Notes
 
-The notes follow the four chapters of SIF3008. The [examples guide](../examples/README.md) lists the standalone simulations and interactive demonstrations.
+Follow the four chapters in order, or open an interactive lesson alongside its notes. For standalone simulations, see the [examples guide](../examples/README.md). For editable lesson files and teaching downloads, see the [lesson source guide](lesson-sources.md).
+
+[Course homepage](https://ph7klw76.github.io/SIF3008/) · [Electronic structure](#chapter-1-electronic-structure-and-transport) · [Dielectrics](#chapter-2-dielectrics-and-ferroelectrics) · [Magnetism](#chapter-3-magnetism-and-magnetic-recording) · [Superconductivity](#chapter-4-superconductivity)
 
 ## Chapter 1 Electronic Structure and Transport
 
 Begin with the Drude and Sommerfeld electron gases, then study transport, electrons in periodic potentials, and band structure.
 
+### Interactive lessons in electronic structure
+
+| Lesson | Python lab |
+| --- | --- |
+| [Drude and free-electron models](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/drude-interactive/) | [Drude lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/drude-interactive/python/lab/index.html?path=drude-lab.ipynb) |
+| [Kronig–Penney model](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/) | [Kronig–Penney lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/python/lab/index.html?path=kronig-penney-interactive.ipynb) |
+| [Tight binding](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/) | [Tight-binding lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/python/lab/index.html?path=tight-binding-lab.ipynb) |
+| [Band folding and density of states](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/) | [Band-folding lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb) |
+
 ### Electron gas and transport
 
 - [Drude and free-electron models](electronic-structure/drude-and-free-electron-models.md)
-  - [Interactive Drude lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/drude-interactive/)
 - [Drude model and the Wiedemann–Franz law](electronic-structure/drude-model-and-wiedemann-franz-law.md)
 - [Sommerfeld free-electron model](electronic-structure/sommerfeld-free-electron-model.md)
 - [Density of states and the Fermi–Dirac distribution](electronic-structure/density-of-states-and-fermi-dirac-distribution.md)
@@ -25,18 +35,14 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 
 - [Nearly free-electron model](electronic-structure/nearly-free-electron-model.md)
 - [Kronig–Penney model](electronic-structure/kronig-penney-model.md)
-  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/) · [Lesson source](electronic-structure/kronig-penney-interactive/index.html)
 - [Deriving the Kronig–Penney delta-comb model](electronic-structure/kronig-penney-delta-comb-derivation.md)
-- [Effective mass](electronic-structure/effective-mass.md)
+- [Tight-binding model](electronic-structure/tight-binding-model.md)
+- [Tight-binding Python example](electronic-structure/tight-binding-python-example.md)
 - [Reciprocal space and density of states](electronic-structure/reciprocal-space-and-density-of-states.md)
 - [Reciprocal-space code walkthrough](electronic-structure/reciprocal-space-code-walkthrough.md)
 - [Band folding](electronic-structure/band-folding.md)
-  - [Interactive band folding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/)
-  - [Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
 - [Band-folding code walkthrough](electronic-structure/band-folding-code-walkthrough.md)
-- [Tight-binding model](electronic-structure/tight-binding-model.md)
-  - [Interactive tight-binding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/) · [Lesson source](https://github.com/ph7klw76/SIF3008/tree/main/docs/electronic-structure/tight-binding-interactive)
-- [Tight-binding Python example](electronic-structure/tight-binding-python-example.md)
+- [Effective mass](electronic-structure/effective-mass.md)
 - [Bloch dynamics](electronic-structure/bloch-dynamics.md)
 - [Quantum tunnelling](electronic-structure/quantum-tunnelling.md)
 
@@ -64,17 +70,19 @@ Connect microscopic polarizability to macroscopic response, then explore piezoel
 
 Study exchange, molecular-field models, and magnetic free energy before applying those ideas to thermal stability and hard-disk recording.
 
+### Interactive lessons in magnetism
+
+| Lesson | Python lab |
+| --- | --- |
+| [Exchange interaction](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/) | [Exchange interaction lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb) |
+| [Magnetic free energy](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/) | [Magnetic free energy lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/python/lab/index.html?path=magnetic-free-energy-lab.ipynb) |
+
 ### Magnetic interactions and models
 
 - [Exchange interaction in solids](magnetism/exchange-interaction.md)
-  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/)
-  - [Interactive exchange lesson source](magnetism/exchange-interaction-interactive/index.html)
-  - [Download the Python notebook](magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
 - [Molecular field](magnetism/molecular-field.md)
 - [Curie constant](magnetism/curie-constant.md)
 - [Magnetic free energy and the Landau–Lifshitz equation](magnetism/magnetic-free-energy-and-landau-lifshitz.md)
-  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/)
-  - [Interactive lesson source](magnetism/magnetic-free-energy-interactive/index.html) · [Download the notebook](magnetism/magnetic-free-energy-interactive/lab/magnetic-free-energy-lab.ipynb)
 - [Monte Carlo modelling of magnetic interactions](magnetism/monte-carlo-magnetism.md)
 
 ### Magnetic storage
@@ -91,8 +99,8 @@ Connect the London equations and Cooper pairing to BCS theory, Ginzburg–Landau
 
 - [London equation](superconductivity/london-equation.md)
 - [BCS theory and Cooper-pair formation](superconductivity/bcs-theory.md)
-- [Quantum locking in type II superconductors](superconductivity/quantum-locking.md)
 - [Ginzburg–Landau theory](superconductivity/ginzburg-landau-theory.md)
+- [Quantum locking in type II superconductors](superconductivity/quantum-locking.md)
 
 ## Learning Resources
 
