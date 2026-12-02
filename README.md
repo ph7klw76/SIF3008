@@ -53,7 +53,7 @@ How does a metal respond when an electric field switches on, and why do only ele
 
 When the exchange coupling changes sign, which of two spin states has the lower energy? Predict the level ordering, then use the model and Python lab to test it.
 
-[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb)
+[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/) · [Watch & Question](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/#watch) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb)
 
 [Interactive lesson source](docs/magnetism/exchange-interaction-interactive/index.html) · [Derivations](docs/magnetism/exchange-interaction-interactive/notes.html) · [Download the Python notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
 
@@ -116,6 +116,7 @@ The [course index](docs/README.md) includes all notes, [questions and answers](d
 | --- | --- |
 | [Exchange notes](docs/magnetism/exchange-interaction.md) | Two-electron exchange, Heisenberg coupling, and magnetic materials |
 | [Interactive lesson](docs/magnetism/exchange-interaction-interactive/index.html) | Predictions, model explorer, practice feedback, and lab launch |
+| [Watch & Question activity](docs/magnetism/exchange-interaction-interactive/watch/) | Native H5P package, HTML player, caption track, and chapter and question timings |
 | [Companion derivations](docs/magnetism/exchange-interaction-interactive/notes.html) | Exchange integrals, sign conventions, ordering estimates, spin waves, and domain walls |
 | [Canonical Python model](docs/magnetism/exchange-interaction-interactive/lab/exchange_model.py) and [notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb) | Spin spectra, spin waves, and independent numerical checks |
 | [Build the browser lab](scripts/build_exchange_interaction_lab.py) and [check Pages output](scripts/check_exchange_interaction_pages.py) | JupyterLite packaging and route verification |

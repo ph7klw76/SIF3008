@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="assets/lesson.css">
   <script defer src="assets/exchange-model.js"></script>
   <script defer src="assets/lesson.js"></script>
+  <script defer src="assets/watch.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to lesson</a>
@@ -15,8 +16,8 @@
     <div class="shell header-inner">
       <a class="course-link" href="../../../index.html"><span class="course-mark" aria-hidden="true">↗</span><span><strong>SIF3008</strong><small>Condensed Matter Physics</small></span></a>
       <nav aria-label="Lesson sections">
+        <a href="#watch" id="watch-nav" hidden>Watch</a>
         <a href="#explore">Explore</a>
-        <a href="#practice">Practice</a>
         <a href="#lab">Python lab</a>
       </nav>
     </div>
@@ -28,7 +29,8 @@
         <h1 id="title">Exchange<br class="title-break"> interaction</h1>
         <p class="hero-question">Can changing the sign of one coupling change which spin state has the lowest energy?</p>
         <div class="actions">
-          <a class="button primary" href="#explore">Explore the model <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#watch" id="watch-hero" hidden>Watch the lecture <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#explore" id="explore-hero">Explore the model <span aria-hidden="true">↓</span></a>
           <a class="text-link" href="notes.html">Read the derivation <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -42,6 +44,29 @@
         <div class="diagram-key" aria-hidden="true">
           <div><span class="diagram-dot triplet-dot"></span><span><b>Triplet</b><small>Total spin 1</small></span></div>
           <div><span class="diagram-dot singlet-dot"></span><span><b>Singlet</b><small>Total spin 0</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="watch" aria-labelledby="watch-title" hidden>
+      <div class="section-heading">
+        <div><span class="context">Watch &amp; Question</span><h2 id="watch-title">Why spins align</h2></div>
+        <p>Follow the coupling from a pair of electrons to a spin wave. The player pauses three times for a prediction.</p>
+      </div>
+      <div class="watch-layout">
+        <div class="watch-video">
+          <iframe id="watch-player" title="Exchange interaction video with timed questions"
+            allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <p class="watch-status" id="watch-status" role="status">Loading the interactive player.</p>
+        </div>
+        <div class="watch-chapters">
+          <h3>Chapters</h3>
+          <div id="watch-chapters" class="chapter-list"></div>
+          <div class="watch-links">
+            <a id="watch-direct">Open the video</a>
+            <a href="watch/captions.vtt" download>Download captions</a>
+            <a href="watch/exchange-interaction-video.h5p" download>Download H5P activity</a>
+          </div>
         </div>
       </div>
     </section>

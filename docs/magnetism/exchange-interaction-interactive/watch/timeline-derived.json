@@ -1,0 +1,159 @@
+{
+  "title": "Exchange interaction in solids",
+  "video": {
+    "path": "https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/media/exchange-interaction.mp4",
+    "mime": "video/mp4",
+    "sha256": "0770f1ae9165278c36e07f5fc5d826310908ad77622bb304e55ed676d6407694"
+  },
+  "fps": 30,
+  "totalFrames": 7078,
+  "chapters": [
+    {
+      "id": "hook",
+      "title": "What selects the ground state?",
+      "startFrame": 0,
+      "seconds": 0.0
+    },
+    {
+      "id": "symmetry",
+      "title": "Exchange symmetry",
+      "startFrame": 436,
+      "seconds": 14.533333
+    },
+    {
+      "id": "dimer",
+      "title": "The Heisenberg spin pair",
+      "startFrame": 1403,
+      "seconds": 46.766667
+    },
+    {
+      "id": "mechanisms",
+      "title": "Direct exchange and virtual hopping",
+      "startFrame": 2991,
+      "seconds": 99.7
+    },
+    {
+      "id": "chain",
+      "title": "A spin wave on a ferromagnetic chain",
+      "startFrame": 4014,
+      "seconds": 133.8
+    },
+    {
+      "id": "transfer",
+      "title": "Infer an exchange coupling",
+      "startFrame": 5411,
+      "seconds": 180.366667
+    },
+    {
+      "id": "lab",
+      "title": "Run the Python lab",
+      "startFrame": 6492,
+      "seconds": 216.4
+    }
+  ],
+  "questions": [
+    {
+      "id": "sign",
+      "scene": "dimer",
+      "answerScene": "dimer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "A spin pair has J = −8 meV. Which multiplet lies lower?",
+      "choices": [
+        "Triplet",
+        "Singlet",
+        "Equal energies"
+      ],
+      "correct": 1,
+      "feedback": [
+        "A negative J gives Eₜ − Eₛ = −J > 0. Recheck which state sits higher.",
+        "Eₛ = −6 meV and Eₜ = +2 meV, so the singlet is lower.",
+        "The levels coincide at J = 0. Evaluate the gap at J = −8 meV."
+      ],
+      "holdStartFrame": 2185,
+      "holdEndFrame": 2425,
+      "revealFrame": 2425,
+      "reviewFrame": 1403,
+      "title": "Which level lies lower?",
+      "options": [
+        "Triplet",
+        "Singlet",
+        "Equal energies"
+      ],
+      "answerIndex": 1,
+      "seconds": 72.833333,
+      "holdEndSeconds": 80.833333,
+      "reviewSeconds": 46.766667,
+      "revealSeconds": 80.833333
+    },
+    {
+      "id": "wave",
+      "scene": "chain",
+      "answerScene": "chain-answer",
+      "reviewScene": "chain",
+      "holdSeconds": 8,
+      "prompt": "Double a positive J. What happens to the center and edge energies?",
+      "choices": [
+        "Both energies become positive",
+        "Only the edge energy changes",
+        "Both energies stay the same"
+      ],
+      "correct": 1,
+      "feedback": [
+        "At ka = 0 the sine factor vanishes for every J.",
+        "The center stays at zero and the edge energy 4JS doubles.",
+        "At ka = π the sine factor is one. Recheck the edge energy."
+      ],
+      "holdStartFrame": 4615,
+      "holdEndFrame": 4855,
+      "revealFrame": 4855,
+      "reviewFrame": 4014,
+      "title": "Where does the energy go?",
+      "options": [
+        "Both energies become positive",
+        "Only the edge energy changes",
+        "Both energies stay the same"
+      ],
+      "answerIndex": 1,
+      "seconds": 153.833333,
+      "holdEndSeconds": 161.833333,
+      "reviewSeconds": 133.8,
+      "revealSeconds": 161.833333
+    },
+    {
+      "id": "transfer",
+      "scene": "transfer",
+      "answerScene": "transfer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "The triplet is lowest and the singlet is 5 meV higher. What is J?",
+      "choices": [
+        "J = −5 meV",
+        "J = +5 meV",
+        "J = +10 meV"
+      ],
+      "correct": 1,
+      "feedback": [
+        "Negative J puts the singlet lower. Use the observed order to find the sign.",
+        "Positive J makes the triplet lower, and Eₛ − Eₜ = J = 5 meV.",
+        "With J = +10 meV, Eₛ − Eₜ would also be 10 meV."
+      ],
+      "holdStartFrame": 5771,
+      "holdEndFrame": 6011,
+      "revealFrame": 6011,
+      "reviewFrame": 1403,
+      "title": "Infer a coupling",
+      "options": [
+        "J = −5 meV",
+        "J = +5 meV",
+        "J = +10 meV"
+      ],
+      "answerIndex": 1,
+      "seconds": 192.366667,
+      "holdEndSeconds": 200.366667,
+      "reviewSeconds": 46.766667,
+      "revealSeconds": 200.366667
+    }
+  ],
+  "summarySeconds": 228.933333
+}

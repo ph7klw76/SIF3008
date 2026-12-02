@@ -66,6 +66,7 @@ Study exchange, molecular-field models, and magnetic free energy before applying
 ### Magnetic interactions and models
 
 - [Exchange interaction in solids](magnetism/exchange-interaction.md)
+  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/)
   - [Interactive exchange lesson source](magnetism/exchange-interaction-interactive/index.html)
   - [Download the Python notebook](magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
 - [Molecular field](magnetism/molecular-field.md)
