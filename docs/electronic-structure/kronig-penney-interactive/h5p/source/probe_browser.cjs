@@ -141,7 +141,7 @@ async function checkCaptions(frame) {
     if (await control.isVisible()) await control.click();
     else {
       await frame.getByRole('button', {name: 'More player options', exact: true}).click();
-      await frame.getByText('Captions', {exact: true}).click();
+      await frame.getByRole('menuitem', {name: /Captions$/}).click();
     }
   }
   await openCaptionMenu();
@@ -251,11 +251,25 @@ async function checkQuestion(page, frame, index, mobile, setPhase) {
 }
 
 async function checkSummary(page, frame, label) {
-  await moveBeforeCue(page, frame, 'Approach the Summary', provenance.summaryFrame / provenance.fps);
+  const cue = provenance.summaryFrame / provenance.fps;
+  let exitedFullscreenBeforeChapter = false;
+  if (integrated) {
+    const exitFullscreen = frame.getByRole('button', {name: 'Exit fullscreen', exact: true});
+    if (await exitFullscreen.isVisible()) {
+      await exitFullscreen.click();
+      await frame.waitForFunction(() => !document.fullscreenElement, null, poll);
+      await exitFullscreen.waitFor({state: 'hidden'});
+      exitedFullscreenBeforeChapter = true;
+    }
+    const chapter = bookmarks.find(({time}) => Math.abs(time - cue) < 0.001);
+    assert(chapter, 'The compiled lesson must expose the Summary as a lab handoff chapter.');
+    await page.locator('#lecture-chapters').getByRole('button', {name: new RegExp(chapter.label)}).click();
+    await waitNear(frame, cue);
+  } else await moveBeforeCue(page, frame, 'Approach the Summary', cue);
   const launcher = frame.getByRole('button', {name: 'Open summary dialog', exact: true});
   await launcher.waitFor({state: 'visible'});
   const trigger = await now(frame);
-  assert(Math.abs(trigger - provenance.summaryFrame / provenance.fps) < 1.25);
+  assert(Math.abs(trigger - cue) < 1.25);
   await launcher.click();
   await frame.getByText('Select the correct statement', {exact: false}).first().waitFor({state: 'visible'});
   const paused = await now(frame);
@@ -272,7 +286,8 @@ async function checkSummary(page, frame, label) {
   await page.screenshot({path: join(output, label + '-summary.png')});
   await frame.getByRole('button', {name: 'Continue', exact: false}).last().click();
   await frame.waitForFunction((time) => document.querySelector('video').currentTime > time + 0.4, paused, poll);
-  return {groups: summary.length, wrongCountObserved: 1, trigger, paused, continuedTo: await now(frame)};
+  return {groups: summary.length, wrongCountObserved: 1, trigger, paused, continuedTo: await now(frame),
+    exitedFullscreenBeforeChapter};
 }
 
 async function checkFullscreen(frame) {

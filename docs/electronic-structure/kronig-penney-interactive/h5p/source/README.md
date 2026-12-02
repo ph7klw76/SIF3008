@@ -23,3 +23,9 @@ The browser test serves the exact final lecture at the course path on an isolate
 ```powershell
 node probe_browser.cjs $playwrightInstall $chromePath $release $finalTimeline $lectureMP4 $evidence
 ```
+
+Append the exact integrated lesson URL to test the compiled or deployed page, its chapter controls and its standalone player. In this mode the test also compares the served MP4 SHA-256 with the verified local file.
+
+```powershell
+node probe_browser.cjs $playwrightInstall $chromePath $release $finalTimeline $lectureMP4 $evidence $lessonUrl
+```
