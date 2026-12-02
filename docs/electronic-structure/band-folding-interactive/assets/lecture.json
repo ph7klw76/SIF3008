@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "video": {
+    "id": "LQZxZXpzkoc",
+    "url": "https://youtu.be/LQZxZXpzkoc",
+    "fps": 30,
+    "renderedFrames": 9267,
+    "renderedSeconds": 308.9,
+    "uploadedSeconds": 308.921,
+    "renderedSha256": "b5ac6bb2ae87fb3a6757cce1892c57fd870cfa3e8514d242db4f41ab4d791a53"
+  },
+  "h5p": {
+    "player": "h5p/player.html",
+    "download": "h5p/band-folding-interactive-video.h5p"
+  },
+  "chapters": [
+    {
+      "id": "intro",
+      "title": "Band Folding and the Density of States",
+      "startFrame": 0,
+      "endFrame": 582
+    },
+    {
+      "id": "reciprocal",
+      "title": "Real space sets the zone width",
+      "startFrame": 582,
+      "endFrame": 1283
+    },
+    {
+      "id": "fold",
+      "title": "How to fold a wavevector",
+      "startFrame": 1283,
+      "endFrame": 1886
+    },
+    {
+      "id": "predict-fold",
+      "title": "Where does this state land?",
+      "startFrame": 1886,
+      "endFrame": 2648
+    },
+    {
+      "id": "folded",
+      "title": "One cosine becomes two branches",
+      "startFrame": 2648,
+      "endFrame": 3420
+    },
+    {
+      "id": "gap",
+      "title": "What actually opens a gap?",
+      "startFrame": 3420,
+      "endFrame": 4300
+    },
+    {
+      "id": "square",
+      "title": "From a chain to a square lattice",
+      "startFrame": 4300,
+      "endFrame": 5175
+    },
+    {
+      "id": "filling",
+      "title": "Occupancy lives across the whole zone",
+      "startFrame": 5175,
+      "endFrame": 5874
+    },
+    {
+      "id": "dos",
+      "title": "Count states in energy bins",
+      "startFrame": 5874,
+      "endFrame": 7147
+    },
+    {
+      "id": "invariant",
+      "title": "Folding preserves the density of states",
+      "startFrame": 7147,
+      "endFrame": 7867
+    },
+    {
+      "id": "transfer",
+      "title": "Try it with a 3×3 cell",
+      "startFrame": 7867,
+      "endFrame": 9267
+    }
+  ],
+  "captions": [
+    {
+      "text": "Imagine redrawing the unit cell of a\nperfectly uniform crystal.",
+      "startFrame": 2,
+      "endFrame": 111
+    },
+    {
+      "text": "The new band plot has twice as many\nbranches.",
+      "startFrame": 123,
+      "endFrame": 203
+    },
+    {
+      "text": "Have we created any new electronic states?",
+      "startFrame": 212,
+      "endFrame": 290
+    },
+    {
+      "text": "We will follow one state as it folds, change\nthe hopping to open a real gap,",
+      "startFrame": 306,
+      "endFrame": 460
+    },
+    {
+      "text": "then count states across a two-dimensional\nBrillouin zone.",
+      "startFrame": 469,
+      "endFrame": 568
+    },
+    {
+      "text": "Here is a uniform chain with site spacing a.",
+      "startFrame": 583,
+      "endFrame": 666
+    },
+    {
+      "text": "Start with one site per cell, then group the\nsame sites in pairs.",
+      "startFrame": 678,
+      "endFrame": 798
+    },
+    {
+      "text": "Every bond in the chain is still identical.",
+      "startFrame": 809,
+      "endFrame": 879
+    },
+    {
+      "text": "The smallest positive reciprocal vector times\nthe cell length must equal two pi.",
+      "startFrame": 895,
+      "endFrame": 1039
+    },
+    {
+      "text": "The first Brillouin zone runs halfway to the\nreciprocal points on either side.",
+      "startFrame": 1048,
+      "endFrame": 1177
+    },
+    {
+      "text": "Doubling the cell length cuts the zone width\nin half.",
+      "startFrame": 1187,
+      "endFrame": 1268
+    },
+    {
+      "text": "For our doubled cell, the new reciprocal\nspacing is pi over a.",
+      "startFrame": 1284,
+      "endFrame": 1404
+    },
+    {
+      "text": "Subtract an integer multiple of that spacing\nuntil the wavevector lands in",
+      "startFrame": 1414,
+      "endFrame": 1549
+    },
+    {
+      "text": "the reduced zone.",
+      "startFrame": 1549,
+      "endFrame": 1578
+    },
+    {
+      "text": "The reduced wavevector is a label.",
+      "startFrame": 1593,
+      "endFrame": 1658
+    },
+    {
+      "text": "Two original wavevectors can land at the\nsame q and still represent different",
+      "startFrame": 1666,
+      "endFrame": 1811
+    },
+    {
+      "text": "states, on different branches.",
+      "startFrame": 1811,
+      "endFrame": 1869
+    },
+    {
+      "text": "Your turn.",
+      "startFrame": 1887,
+      "endFrame": 1913
+    },
+    {
+      "text": "The original wavevector is three pi over\nfour a.",
+      "startFrame": 1920,
+      "endFrame": 2008
+    },
+    {
+      "text": "Where should it appear in the doubled cell?",
+      "startFrame": 2020,
+      "endFrame": 2079
+    },
+    {
+      "text": "Work it out before the reveal.",
+      "startFrame": 2089,
+      "endFrame": 2143
+    },
+    {
+      "text": "The state starts to the right of the new\nboundary.",
+      "startFrame": 2386,
+      "endFrame": 2458
+    },
+    {
+      "text": "Subtract pi over a, and it lands at minus pi\nover four a, with its original energy.",
+      "startFrame": 2468,
+      "endFrame": 2633
+    },
+    {
+      "text": "In a nearest-neighbor chain, the energy is minus\ntwo t times the cosine of k a.",
+      "startFrame": 2650,
+      "endFrame": 2848
+    },
+    {
+      "text": "At the same reduced label, the two original\nwavevectors are separated by pi over a.",
+      "startFrame": 2851,
+      "endFrame": 3012
+    },
+    {
+      "text": "Shifting the cosine argument by pi flips its\nsign.",
+      "startFrame": 3029,
+      "endFrame": 3120
+    },
+    {
+      "text": "The branches meet at zero energy at the new\nzone edges.",
+      "startFrame": 3133,
+      "endFrame": 3228
+    },
+    {
+      "text": "The old band maximum at pi over a appears at the\nzone center, on the upper branch.",
+      "startFrame": 3238,
+      "endFrame": 3402
+    },
+    {
+      "text": "Now strengthen every other bond and weaken\nthe bonds between them.",
+      "startFrame": 3422,
+      "endFrame": 3531
+    },
+    {
+      "text": "The two-site period is now a property of the\nHamiltonian.",
+      "startFrame": 3546,
+      "endFrame": 3645
+    },
+    {
+      "text": "States that met at the boundary can mix.",
+      "startFrame": 3659,
+      "endFrame": 3723
+    },
+    {
+      "text": "At the edge, the two hopping amplitudes\nenter with opposite signs, so the",
+      "startFrame": 3746,
+      "endFrame": 3888
+    },
+    {
+      "text": "energy separation is twice their absolute\ndifference.",
+      "startFrame": 3888,
+      "endFrame": 3982
+    },
+    {
+      "text": "With these hoppings the gap is one point two\nt.",
+      "startFrame": 3995,
+      "endFrame": 4074
+    },
+    {
+      "text": "This distinction also matters when\ninterpreting folded bands in a",
+      "startFrame": 4091,
+      "endFrame": 4212
+    },
+    {
+      "text": "superlattice or a reconstructed surface.",
+      "startFrame": 4212,
+      "endFrame": 4283
+    },
+    {
+      "text": "On a square lattice, nearest-neighbor\nhopping acts along both axes.",
+      "startFrame": 4303,
+      "endFrame": 4423
+    },
+    {
+      "text": "Each direction contributes a cosine.",
+      "startFrame": 4434,
+      "endFrame": 4498
+    },
+    {
+      "text": "Measure energy in units of the hopping, and\nset zero at the band bottom.",
+      "startFrame": 4507,
+      "endFrame": 4633
+    },
+    {
+      "text": "The dispersion then runs from zero to eight.",
+      "startFrame": 4639,
+      "endFrame": 4711
+    },
+    {
+      "text": "A path through Gamma, X, and M shows how the\nenergy changes along selected",
+      "startFrame": 4729,
+      "endFrame": 4887
+    },
+    {
+      "text": "directions.",
+      "startFrame": 4887,
+      "endFrame": 4913
+    },
+    {
+      "text": "In a two by two supercell, folding gives\nfour values at each reduced",
+      "startFrame": 4925,
+      "endFrame": 5060
+    },
+    {
+      "text": "wavevector.",
+      "startFrame": 5060,
+      "endFrame": 5086
+    },
+    {
+      "text": "To count states, we need the whole zone.",
+      "startFrame": 5087,
+      "endFrame": 5160
+    },
+    {
+      "text": "At zero temperature, fill the states below\nthe Fermi energy.",
+      "startFrame": 5177,
+      "endFrame": 5293
+    },
+    {
+      "text": "Raising that energy grows the occupied\nregion in momentum space.",
+      "startFrame": 5300,
+      "endFrame": 5425
+    },
+    {
+      "text": "Its boundary is the Fermi contour.",
+      "startFrame": 5433,
+      "endFrame": 5500
+    },
+    {
+      "text": "At four t, exactly half the states are\noccupied in the continuum.",
+      "startFrame": 5517,
+      "endFrame": 5656
+    },
+    {
+      "text": "The contour reaches the saddle points, where\nenergy rises in one direction",
+      "startFrame": 5664,
+      "endFrame": 5796
+    },
+    {
+      "text": "and falls in the perpendicular direction.",
+      "startFrame": 5797,
+      "endFrame": 5859
+    },
+    {
+      "text": "Sample a uniform two-dimensional grid.",
+      "startFrame": 5877,
+      "endFrame": 5950
+    },
+    {
+      "text": "For each energy bin, divide its count by the\ntotal number of wavevectors and",
+      "startFrame": 5960,
+      "endFrame": 6106
+    },
+    {
+      "text": "by the bin width.",
+      "startFrame": 6106,
+      "endFrame": 6134
+    },
+    {
+      "text": "The area under the resulting density of\nstates curve is one state per",
+      "startFrame": 6143,
+      "endFrame": 6276
+    },
+    {
+      "text": "primitive cell.",
+      "startFrame": 6276,
+      "endFrame": 6303
+    },
+    {
+      "text": "Near each saddle point, many nearby\nwavevectors have nearly the same energy.",
+      "startFrame": 6319,
+      "endFrame": 6458
+    },
+    {
+      "text": "This creates a van Hove singularity at four\nt.",
+      "startFrame": 6467,
+      "endFrame": 6575
+    },
+    {
+      "text": "The plotted peak has finite height because\nthe energy bins are finite.",
+      "startFrame": 6592,
+      "endFrame": 6712
+    },
+    {
+      "text": "The dashed histogram uses points along the\nsymmetry path alone.",
+      "startFrame": 6728,
+      "endFrame": 6835
+    },
+    {
+      "text": "It weights energies differently because that\npath has no area in the",
+      "startFrame": 6846,
+      "endFrame": 6965
+    },
+    {
+      "text": "two-dimensional zone.",
+      "startFrame": 6965,
+      "endFrame": 6998
+    },
+    {
+      "text": "For a physical density of states, use area\nweights over the whole zone.",
+      "startFrame": 7011,
+      "endFrame": 7133
+    },
+    {
+      "text": "When we describe the same square lattice\nwith a two by two supercell, four",
+      "startFrame": 7148,
+      "endFrame": 7282
+    },
+    {
+      "text": "branches fill a zone one quarter the\noriginal area.",
+      "startFrame": 7282,
+      "endFrame": 7372
+    },
+    {
+      "text": "Each original state is counted exactly once.",
+      "startFrame": 7380,
+      "endFrame": 7466
+    },
+    {
+      "text": "Add every folded branch, normalize per\nprimitive cell, and the two histograms",
+      "startFrame": 7485,
+      "endFrame": 7641
+    },
+    {
+      "text": "lie on top of each other.",
+      "startFrame": 7641,
+      "endFrame": 7681
+    },
+    {
+      "text": "If the hopping changes, we are counting a\ndifferent spectrum and the density",
+      "startFrame": 7692,
+      "endFrame": 7813
+    },
+    {
+      "text": "of states can change.",
+      "startFrame": 7813,
+      "endFrame": 7852
+    },
+    {
+      "text": "Try one more prediction.",
+      "startFrame": 7869,
+      "endFrame": 7907
+    },
+    {
+      "text": "Regroup the same square lattice into three by\nthree cells, with the hopping unchanged.",
+      "startFrame": 7918,
+      "endFrame": 8072
+    },
+    {
+      "text": "How many branches should you plot, and what\nhappens to the density of states",
+      "startFrame": 8085,
+      "endFrame": 8206
+    },
+    {
+      "text": "per primitive cell?",
+      "startFrame": 8211,
+      "endFrame": 8243
+    },
+    {
+      "text": "Three shifts along each axis give nine\nbranches.",
+      "startFrame": 8485,
+      "endFrame": 8591
+    },
+    {
+      "text": "The reduced zone has one ninth the area, and\nthe energy count per primitive",
+      "startFrame": 8601,
+      "endFrame": 8733
+    },
+    {
+      "text": "cell is unchanged.",
+      "startFrame": 8733,
+      "endFrame": 8776
+    },
+    {
+      "text": "For a quick check, compare the energy\nhistograms for one, two, and three",
+      "startFrame": 8793,
+      "endFrame": 8921
+    },
+    {
+      "text": "sites per side.",
+      "startFrame": 8921,
+      "endFrame": 8951
+    },
+    {
+      "text": "Then alternate the bonds in the chain and\ncheck when the gap appears.",
+      "startFrame": 8959,
+      "endFrame": 9076
+    },
+    {
+      "text": "Those are two different operations:\nrelabeling states and changing the",
+      "startFrame": 9085,
+      "endFrame": 9213
+    },
+    {
+      "text": "Hamiltonian.",
+      "startFrame": 9213,
+      "endFrame": 9237
+    }
+  ],
+  "questions": [
+    {
+      "id": "predict-fold",
+      "prompt": "Fold k = 3π/(4a) into the reduced zone",
+      "options": [
+        "−π/(4a)",
+        "+π/(4a)",
+        "0"
+      ],
+      "answerIndex": 0,
+      "feedback": "Subtract π/a from 3π/(4a) to land at −π/(4a).",
+      "promptFrame": 1886,
+      "holdStartFrame": 2145,
+      "holdEndFrame": 2385,
+      "revealFrame": 2385,
+      "reviewFrame": 1283
+    },
+    {
+      "id": "predict-transfer",
+      "prompt": "Same square lattice, larger bookkeeping cell",
+      "options": [
+        "3 branches · same DOS",
+        "9 branches · same DOS",
+        "9 branches · new DOS"
+      ],
+      "answerIndex": 1,
+      "feedback": "Three shifts along each reciprocal axis give nine branches. The unchanged spectrum gives the same DOS.",
+      "promptFrame": 7867,
+      "holdStartFrame": 8244,
+      "holdEndFrame": 8484,
+      "revealFrame": 8484,
+      "reviewFrame": 7147
+    }
+  ],
+  "summaryFrame": 8484,
+  "labFrame": 8792,
+  "practice": [
+    {
+      "prompt": "Two folded bands touch at the new zone edge. Which change can split them in this chain?",
+      "choices": [
+        {
+          "text": "Label the same chain with a larger cell again.",
+          "feedback": "Regrouping sites leaves the hopping and spectrum unchanged. Look for a change in the bonds."
+        },
+        {
+          "text": "Make alternate hopping amplitudes unequal.",
+          "feedback": "Correct. Unequal hopping breaks translation by one site and opens a gap of 2|t₁ − t₂| at the new edge."
+        },
+        {
+          "text": "Change the Fermi energy while keeping both hoppings equal.",
+          "feedback": "The Fermi energy changes occupation. The single-particle energies and crossing stay where they were."
+        }
+      ],
+      "answerIndex": 1,
+      "reviewChapter": "gap"
+    },
+    {
+      "prompt": "A student builds a DOS histogram from Γ–X–M–Γ alone. Why can the bin heights differ from a full-zone histogram?",
+      "choices": [
+        {
+          "text": "The path does not sample equal areas across the zone.",
+          "feedback": "Correct. The path selects directions with zero area in the zone. A DOS counts states throughout the zone."
+        },
+        {
+          "text": "A histogram cannot use the units E/t.",
+          "feedback": "Either E or E/t works with consistent bin widths. The sampling measure is the issue here."
+        },
+        {
+          "text": "Band folding always changes the energy spectrum.",
+          "feedback": "The same crystal described with a larger cell has the same energies. Compare path and full-zone samples for a fixed cell."
+        }
+      ],
+      "answerIndex": 0,
+      "reviewChapter": "dos"
+    }
+  ],
+  "provenance": {
+    "timelineSHA256": "5704da67c8a565604576bfac1eff9e44dc3fdcd3d5147c36ac4cb1d13159e25c",
+    "notesBlob": "cfbba1743bdd8c8a59c1da5e603ee2c2b2526360",
+    "voice": "ZONOS3-Mini Jett"
+  }
+}

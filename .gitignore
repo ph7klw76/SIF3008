@@ -1,0 +1,5 @@
+/_site/
+/_pages/
+/.preview/
+/.venv/
+__pycache__/

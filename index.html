@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore electrical transport and the Fermi sphere with the SIF3008 Drude lecture, interactive questions, and a Python lab.">
+  <meta name="description" content="Explore band folding and the density of states with the SIF3008 lecture, interactive questions, a model explorer, and a browser Python lab.">
   <title>SIF3008 · Condensed Matter Physics</title>
   <style>
     :root { color-scheme: light; --ink: #172a2b; --muted: #465c5b; --accent: #126254; --paper: #fcfaf5; --line: #d1ddd4; --wash: #eaf4ef; }
@@ -62,15 +62,15 @@
       <div class="wrap">
         <div>
           <p class="kicker">Electronic structure and transport</p>
-          <h1 id="lecture-title">Drude &amp; free-electron models</h1>
-          <p class="prediction">If the electron density doubles, does the Fermi radius double?</p>
-          <a class="button" href="docs/electronic-structure/drude-interactive/#watch">Watch &amp; Question</a>
+          <h1 id="lecture-title">Band folding &amp; density of states</h1>
+          <p class="prediction">If you double a crystal’s unit cell, does an energy gap open?</p>
+          <a class="button" href="docs/electronic-structure/band-folding-interactive/#watch">Watch &amp; Question</a>
         </div>
         <figure>
-          <a class="cover" href="docs/electronic-structure/drude-interactive/#watch" aria-label="Watch the Drude and free-electron lecture">
-            <img src="docs/electronic-structure/drude-interactive/assets/cover.webp" width="1280" height="720" alt="Lecture slide with a Fermi sphere and occupied quantum states">
+          <a class="cover" href="docs/electronic-structure/band-folding-interactive/#watch" aria-label="Watch the band folding and density of states lecture">
+            <img src="docs/electronic-structure/band-folding-interactive/assets/cover.webp" width="1280" height="720" alt="Two folded energy branches in the reduced Brillouin zone">
           </a>
-          <figcaption>Lecture video · 4 min 38 sec</figcaption>
+          <figcaption>Lecture video · 5 min 9 sec</figcaption>
         </figure>
       </div>
     </section>
@@ -79,21 +79,25 @@
       <ul class="activity-grid">
         <li>
           <h3>Watch &amp; Question</h3>
-          <p>Make a prediction during the video and check your understanding with two review questions.</p>
-          <a href="docs/electronic-structure/drude-interactive/#watch">Start the interactive video</a>
+          <p>Predict where a wavevector folds and what happens to the density of states when you choose a larger cell.</p>
+          <a href="docs/electronic-structure/band-folding-interactive/#watch">Start the interactive video</a>
         </li>
         <li>
           <h3>Model explorer</h3>
-          <p>Vary carrier density and relaxation time to see how the model changes conductivity and Fermi radius.</p>
-          <a href="docs/electronic-structure/drude-interactive/#explore">Open the model explorer</a>
+          <p>Change the cell size and bond strengths to see when bands fold and when a gap opens.</p>
+          <a href="docs/electronic-structure/band-folding-interactive/#explore">Open the model explorer</a>
         </li>
         <li>
           <h3>Python lab</h3>
-          <p>Use a Jupyter notebook to reproduce the Drude transport and Fermi-sphere calculations.</p>
-          <a href="docs/electronic-structure/drude-interactive/python/lab/index.html?path=drude-lab.ipynb">Launch the Python lab</a>
-          <a class="download" href="docs/electronic-structure/drude-interactive/lab/drude-lab.ipynb" download>Download the notebook</a>
+          <p>Compare spectra and count states over the whole Brillouin zone in a browser notebook.</p>
+          <a href="docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb">Launch the Python lab</a>
+          <a class="download" href="docs/electronic-structure/band-folding-interactive/lab/band-folding-lab.ipynb" download>Download the notebook</a>
         </li>
       </ul>
+    </section>
+    <section class="section wrap" aria-labelledby="more-electronic-structure">
+      <h2 id="more-electronic-structure">More electronic structure</h2>
+      <p><a href="docs/electronic-structure/drude-interactive/">Drude and free-electron models</a> includes its own interactive lecture, model explorer, and browser Python lab.</p>
     </section>
     <section class="section wrap" id="course" aria-labelledby="course-title">
       <h2 id="course-title">Course chapters</h2>
