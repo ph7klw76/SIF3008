@@ -3,13 +3,15 @@ permalink: "/free_energy_masgnetism.html"
 ---
 # First Principles and Landau-Lifshitz Equation
 
+[Open the interactive lecture, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/).
+
 We will start from first principles, proceed through the definitions of each energy contribution, and ultimately show how these lead to the effective magnetic field and, finally, the Landau-Lifshitz equation of motion for the magnetization.
 
 ## 1. Context and Motivation
 
 Magnetic materials organize their magnetization $M(r, t)$ into domains to minimize their total free energy. The equilibrium domain structure and the response of the magnetization to external perturbations (applied fields, stress, etc.) can be understood by considering a free-energy functional. The Landau-Lifshitz free energy functional is a cornerstone of micromagnetic theory, combining several energy contributions that depend on the spatial distribution of $M$.
 
-At equilibrium, the magnetization configuration is one that minimizes the total free energy. For dynamical processes, the time evolution of $M$ can be described by a Landau-Lifshitz-type equation of motion derived from the same free-energy functional. Thus, understanding the free energy is essential for both static and dynamic properties of magnetic materials.
+Stable equilibrium configurations minimize the free energy locally under the fixed-magnitude constraint. For dynamical processes, the time evolution of $M$ can be described by a Landau-Lifshitz-type equation of motion derived from the same free-energy functional. Thus, understanding the free energy is essential for both static and dynamic properties of magnetic materials.
 
 ## 2. Landau-Lifshitz Free-Energy Functional
 
@@ -41,7 +43,7 @@ $$
 E_{ex} = \int_V d^3r \, A (\nabla m)^2,
 $$
 
-where $m(r) = M(r)/M_s$ is the normalized magnetization ($M_s = |M|$ at saturation), and $A$ is the exchange stiffness (a positive constant with units of J/m).
+where $m(r) = M(r)/M_s$ is the normalized magnetization ($M_s = \lvert M\rvert$ at saturation), and $A$ is the exchange stiffness (a positive constant with units of J/m).
 
 Expanding $(\nabla m)^2 = (\partial_x m_x)^2 + (\partial_x m_y)^2 + \dots$ for all spatial derivatives and vector components, this term penalizes spatial inhomogeneities in $m$. Minimizing $E_{ex}$ alone would favor a uniform magnetization state.
 
@@ -54,7 +56,8 @@ A magnetized body creates a magnetic field in space. The portion of this field o
 If $H_{demag}$ is the demagnetizing field produced by the magnetization distribution $M$, the magnetostatic energy is:
 
 $$
-E_D = \frac{\mu_0}{2} \int_V d^3r \, M \cdot H_{demag}.
+E_D = -\frac{\mu_0}{2} \int_V d^3r \, M \cdot H_{demag}
+= \frac{\mu_0}{2} \int_{\mathbb R^3} d^3r \, \lvert H_{demag}\rvert^2.
 $$
 
 Here, $H_{demag}$ is determined by the magnetostatic Maxwell’s equations:
@@ -69,7 +72,7 @@ $$
 \nabla^2 \Phi = \nabla \cdot M.
 $$
 
-Solving this Poisson equation for a given $M$ gives the demagnetizing field, and thus the magnetostatic energy.
+Solving this Poisson equation for a given $M$ gives the demagnetizing field, and thus the magnetostatic energy. Extend $M$ by zero outside the sample and require the potential to decay at infinity.
 
 ### 2.3 Magnetoelastic Energy ($E_\lambda$)
 
@@ -130,41 +133,41 @@ This term is minimized by orienting $M$ parallel to $H_{ext}$.
 The total energy is:
 
 $$
-E[M] = \int_V d^3r \, \left[ A (\nabla m)^2 + f_D(M) + f_\lambda(m, \epsilon_{ij}) + f_k(m) - \mu_0 M \cdot H_{ext} \right].
+E[M] = E_D[M] + \int_V d^3r \, \left[ A (\nabla m)^2 + f_\lambda(m, \epsilon_{ij}) + f_k(m) - \mu_0 M \cdot H_{ext} \right].
 $$
 
-At equilibrium, the magnetization configuration $M(r)$ satisfies:
+For fixed magnitude $M_s$, allowed variations are perpendicular to $M$. A stationary magnetization satisfies
 
 $$
-\frac{\delta E}{\delta M} = 0.
+M(r) \times \frac{\delta E}{\delta M(r)} = 0.
 $$
 
-This condition ensures a stationary point of the energy functional.
+This condition permits local minima, maxima and other stationary points. Use nearby configurations to check stability.
 
 **Effective Field**:  
 The effective magnetic field $H_{eff}$ is defined as:
 
 $$
-H_{eff}(r) = -\frac{\delta E}{\delta M(r)}.
+H_{eff}(r) = -\frac{1}{\mu_0}\frac{\delta E}{\delta M(r)}.
 $$
 
-The equilibrium condition becomes $H_{eff} = 0$ in the absence of dynamics.
+Here $H_{eff}$ is in A/m. The stationary condition is $M \times H_{eff}=0$, so a field parallel or antiparallel to $M$ can remain nonzero.
 
 ## 4. Landau-Lifshitz Equation of Motion
 
 The Landau-Lifshitz equation describes the temporal evolution of $M$:
 
 $$
-\frac{dM}{dt} = -\gamma M \times H_{eff},
+\frac{dM}{dt} = -\gamma_{\rm LL} M \times H_{eff},
 $$
 
-where $\gamma$ is the gyromagnetic ratio.
+where $\gamma_{\rm LL}$ is positive and includes the factor appropriate to an A/m field.
 
 **With Damping**:  
 Including dissipation, the equation becomes:
 
 $$
-\frac{dM}{dt} = -\gamma M \times H_{eff} - \frac{\lambda}{M_s} M \times (M \times H_{eff}),
+\frac{dM}{dt} = -\gamma_{\rm LL} M \times H_{eff} - \frac{\lambda}{M_s} M \times (M \times H_{eff}),
 $$
 
 where $\lambda$ is the damping parameter.
@@ -172,10 +175,10 @@ where $\lambda$ is the damping parameter.
 **Landau-Lifshitz-Gilbert Form**:
 
 $$
-\frac{dM}{dt} = -\gamma M \times H_{eff} + \frac{\alpha}{M_s} \left( M \times \frac{dM}{dt} \right),
+\frac{dM}{dt} = -\gamma_{\rm G} M \times H_{eff} + \frac{\alpha}{M_s} \left( M \times \frac{dM}{dt} \right),
 $$
 
-where $\alpha$ is the Gilbert damping constant.
+where $\alpha$ is the Gilbert damping constant. The forms are equivalent with $\gamma_{\rm LL}=\gamma_{\rm G}/(1+\alpha^2)$ and $\lambda=\alpha\gamma_{\rm LL}$. [See the derivation and references](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/physics-notes.html).
 
 ## 5. Summary and Physical Insight
 

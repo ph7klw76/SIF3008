@@ -72,6 +72,8 @@ Study exchange, molecular-field models, and magnetic free energy before applying
 - [Molecular field](magnetism/molecular-field.md)
 - [Curie constant](magnetism/curie-constant.md)
 - [Magnetic free energy and the Landau–Lifshitz equation](magnetism/magnetic-free-energy-and-landau-lifshitz.md)
+  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/)
+  - [Interactive lesson source](magnetism/magnetic-free-energy-interactive/index.html) · [Download the notebook](magnetism/magnetic-free-energy-interactive/lab/magnetic-free-energy-lab.ipynb)
 - [Monte Carlo modelling of magnetic interactions](magnetism/monte-carlo-magnetism.md)
 
 ### Magnetic storage

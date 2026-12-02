@@ -1,0 +1,74 @@
+{
+  "title": "Magnetic free energy and Landau–Lifshitz dynamics",
+  "course": "SIF3008 Condensed Matter Physics",
+  "sourceNote": "https://github.com/ph7klw76/SIF3008/blob/main/docs/magnetism/magnetic-free-energy-and-landau-lifshitz.md",
+  "questions": [
+    {
+      "id": "fixed-angle",
+      "holdSeconds": 7,
+      "reviewScene": "field",
+      "prompt": "With damping off, what happens to the angle to the field?",
+      "choices": [
+        "It decreases toward zero.",
+        "It stays at 60°.",
+        "It grows toward 180°."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Damping would shrink the angle. The undamped torque preserves the projection on the field.",
+        "Yes. The precession velocity is perpendicular to the field, so the projection is fixed.",
+        "The torque moves the tip around the field. Its component along the field is zero."
+      ]
+    },
+    {
+      "id": "metastability",
+      "holdSeconds": 7,
+      "reviewScene": "trace",
+      "prompt": "The reverse direction has zero torque. What establishes its stability?",
+      "choices": [
+        "Its torque is exactly zero.",
+        "Its energy is higher than the aligned state’s.",
+        "The energy rises under a small tilt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "A local maximum can also have zero torque. Compare nearby directions.",
+        "Another direction can be lower in energy while the reverse direction is a local minimum.",
+        "Yes. A strict local rise in energy makes the reverse direction a minimum under small tilts."
+      ]
+    }
+  ],
+  "summary": [
+    [
+      "A stationary magnetization can be parallel or antiparallel to a nonzero effective field.",
+      "Stationarity requires the effective field to be zero.",
+      "A component of the effective field parallel to magnetization changes its length."
+    ],
+    [
+      "In a fixed field, undamped precession preserves the projection of magnetization onto the field.",
+      "In a fixed field, undamped precession shrinks the polar angle on every turn.",
+      "The magnetization must stop moving for the Zeeman energy to remain constant."
+    ],
+    [
+      "Zero torque alone leaves open whether nearby directions have higher or lower energy.",
+      "A direction with zero torque is always a global energy minimum.",
+      "A direction above the global minimum can never be stable against a small tilt."
+    ]
+  ],
+  "practice": {
+    "id": "field-reversal",
+    "title": "A sudden field reversal",
+    "prompt": "A field suddenly reverses direction while keeping the same magnitude. Magnetization initially points along the old field and has no time to rotate during the reversal. What happens to the Zeeman energy at that instant?",
+    "options": [
+      "It rises because the field changes from parallel to antiparallel to the magnetization.",
+      "It falls because damping always reduces energy.",
+      "It stays constant because the magnetization has yet to move."
+    ],
+    "answerIndex": 0,
+    "feedback": [
+      "Yes. The dot product M·H changes sign while M stays fixed. Work done by changing the applied field raises the Zeeman energy.",
+      "The damping argument assumes a static energy landscape. Changing the applied field changes the energy landscape itself.",
+      "Zeeman energy depends on both vectors. Reversing H at fixed M reverses their dot product."
+    ]
+  }
+}

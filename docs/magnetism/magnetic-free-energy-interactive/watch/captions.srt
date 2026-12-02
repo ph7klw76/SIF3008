@@ -1,0 +1,315 @@
+1
+00:00:00,330 --> 00:00:03,885
+Tilt a tiny magnet away from a steady
+field and let go.
+
+2
+00:00:04,350 --> 00:00:06,825
+Which way does its magnetization move
+first?
+
+3
+00:00:07,197 --> 00:00:11,257
+We’ll use free energy to find the
+effective field, then see how precession
+
+4
+00:00:11,257 --> 00:00:13,626
+and damping turn that field into motion.
+
+5
+00:00:14,169 --> 00:00:17,384
+Exchange penalizes spatial changes in
+magnetization.
+
+6
+00:00:17,769 --> 00:00:21,529
+The demagnetizing field makes the
+configuration depend on the sample’s
+
+7
+00:00:21,529 --> 00:00:21,979
+shape.
+
+8
+00:00:22,289 --> 00:00:25,504
+Crystal anisotropy favors particular
+directions.
+
+9
+00:00:25,896 --> 00:00:29,291
+Magnetoelastic coupling links
+magnetization to strain.
+
+10
+00:00:29,776 --> 00:00:32,771
+The Zeeman term favors alignment with the
+applied field.
+
+11
+00:00:33,116 --> 00:00:36,732
+Together these contributions can favor
+domains in an extended sample.
+
+12
+00:00:37,053 --> 00:00:41,913
+Here we use a macrospin, a single vector
+of fixed length for a uniformly
+
+13
+00:00:41,913 --> 00:00:43,108
+magnetized sample.
+
+14
+00:00:43,353 --> 00:00:45,248
+Its exchange gradient vanishes.
+
+15
+00:00:45,693 --> 00:00:49,002
+Our field-only example keeps just the
+Zeeman energy.
+
+16
+00:00:49,499 --> 00:00:53,399
+The effective H field is minus the energy
+variation with respect to
+
+17
+00:00:53,399 --> 00:00:55,934
+magnetization, divided by mu naught.
+
+18
+00:00:56,379 --> 00:00:59,274
+This convention measures H in amperes per
+metre.
+
+19
+00:00:59,597 --> 00:01:03,892
+For the Zeeman term alone, the effective
+field equals the applied field.
+
+20
+00:01:04,217 --> 00:01:08,457
+The vector can tilt on its sphere, so only
+the component of the field tangent
+
+21
+00:01:08,457 --> 00:01:10,233
+to the sphere can change its direction.
+
+22
+00:01:10,563 --> 00:01:13,398
+At a stationary direction the cross
+product vanishes.
+
+23
+00:01:13,923 --> 00:01:15,698
+The field may still be nonzero.
+
+24
+00:01:16,083 --> 00:01:19,718
+To tell a minimum from a maximum, inspect
+nearby directions.
+
+25
+00:01:20,373 --> 00:01:23,668
+Start sixty degrees from the field and
+turn damping off.
+
+26
+00:01:24,213 --> 00:01:27,468
+What happens to the angle between
+magnetization and field?
+
+27
+00:01:28,093 --> 00:01:29,328
+Take a moment to choose.
+
+28
+00:01:36,809 --> 00:01:38,064
+The angle stays fixed.
+
+29
+00:01:38,369 --> 00:01:42,609
+The first Landau–Lifshitz term is minus
+gamma times the cross product of
+
+30
+00:01:42,609 --> 00:01:44,124
+magnetization and field.
+
+31
+00:01:44,409 --> 00:01:47,678
+It moves the tip sideways, perpendicular
+to both vectors.
+
+32
+00:01:47,997 --> 00:01:50,052
+The magnetization traces a cone.
+
+33
+00:01:50,477 --> 00:01:54,172
+Its length and its projection onto the
+field both stay constant.
+
+34
+00:01:54,417 --> 00:01:58,737
+The Zeeman energy therefore stays
+constant, even though the direction is
+
+35
+00:01:58,737 --> 00:01:59,312
+changing.
+
+36
+00:01:59,799 --> 00:02:02,534
+Turn damping on and keep the initial tilt
+fixed.
+
+37
+00:02:02,959 --> 00:02:06,399
+The double cross product adds motion along
+the tangent component of the
+
+38
+00:02:06,399 --> 00:02:07,274
+effective field.
+
+39
+00:02:07,639 --> 00:02:10,214
+The orbit now spirals toward the applied
+field.
+
+40
+00:02:10,659 --> 00:02:14,599
+Both torques are perpendicular to
+magnetization, so its length remains
+
+41
+00:02:14,599 --> 00:02:15,074
+fixed.
+
+42
+00:02:15,379 --> 00:02:19,199
+The energy changes because the damped
+orbit increases the component of
+
+43
+00:02:19,199 --> 00:02:20,814
+magnetization along the field.
+
+44
+00:02:21,333 --> 00:02:23,688
+Take the field dot product of the
+equation.
+
+45
+00:02:24,173 --> 00:02:25,908
+The precession term drops out.
+
+46
+00:02:26,293 --> 00:02:31,128
+With a static energy, the energy
+derivative is minus a positive coefficient
+
+47
+00:02:31,313 --> 00:02:33,928
+times the squared length of the cross
+product.
+
+48
+00:02:34,330 --> 00:02:35,845
+The flat curve is undamped.
+
+49
+00:02:36,230 --> 00:02:39,285
+The falling curve uses damping of zero
+point one eight.
+
+50
+00:02:39,750 --> 00:02:43,890
+Here the energy falls toward its aligned
+minimum, and the fall slows as the
+
+51
+00:02:43,890 --> 00:02:45,225
+torque tends to zero.
+
+52
+00:02:45,749 --> 00:02:48,644
+Now add an easy axis along the applied
+field.
+
+53
+00:02:49,129 --> 00:02:51,404
+The reverse direction has zero torque.
+
+54
+00:02:51,849 --> 00:02:55,464
+Is that enough to tell whether a tiny tilt
+grows or shrinks?
+
+55
+00:03:03,033 --> 00:03:04,588
+Compare nearby energies.
+
+56
+00:03:04,973 --> 00:03:08,288
+With a weak field, the reverse direction
+is a local minimum.
+
+57
+00:03:08,513 --> 00:03:12,733
+A small tilt raises the energy, so damping
+brings it back even though the
+
+58
+00:03:12,733 --> 00:03:14,628
+other direction has lower energy.
+
+59
+00:03:15,006 --> 00:03:19,426
+Increase the field past the anisotropy
+threshold and the reverse minimum
+
+60
+00:03:19,426 --> 00:03:20,221
+disappears.
+
+61
+00:03:20,686 --> 00:03:25,261
+Exactly at the reverse direction the
+torque is still zero, but a small tilt
+
+62
+00:03:25,426 --> 00:03:27,161
+now takes the system downhill.
+
+63
+00:03:27,726 --> 00:03:30,081
+Expand the energy near the reverse
+direction.
+
+64
+00:03:30,446 --> 00:03:34,001
+Which coefficient changes sign when the
+field crosses the threshold?
+
+65
+00:03:34,326 --> 00:03:37,641
+Then use the companion Python model to
+compare both sides.
+
+66
+00:03:38,049 --> 00:03:41,744
+This threshold belongs to a uniform,
+zero-temperature model.
+
+67
+00:03:42,089 --> 00:03:46,369
+A real sample can switch through spatial
+variations, and thermal fluctuations
+
+68
+00:03:46,369 --> 00:03:47,904
+can change when it switches.

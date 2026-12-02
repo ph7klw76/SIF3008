@@ -1,0 +1,146 @@
+{
+  "frames": 6906,
+  "durationSeconds": 230.2,
+  "geometry": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "colors": "limited-range BT.709",
+  "audioCodec": "aac",
+  "audioChannels": 1,
+  "audioSampleRate": 48000,
+  "integratedLUFS": -17.08,
+  "truePeakDBTP": -1.95,
+  "chapterCount": 7,
+  "captionCueCount": 68,
+  "captions": "Selectable embedded English plus verified SRT and VTT sidecars",
+  "fullDecode": "passed",
+  "exactPictureTimestamps": "passed",
+  "voiceAlignment": [
+    {
+      "id": "hook-1",
+      "atSeconds": 5.8,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999670746931565
+    },
+    {
+      "id": "energy-1",
+      "atSeconds": 18.566666666666666,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999323267702201
+    },
+    {
+      "id": "field-1",
+      "atSeconds": 55.21666666666667,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999665844538476
+    },
+    {
+      "id": "predict-1",
+      "atSeconds": 85.55,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999606345797906
+    },
+    {
+      "id": "precession-1",
+      "atSeconds": 100.51666666666667,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999598456246733
+    },
+    {
+      "id": "damping-1",
+      "atSeconds": 121.26666666666667,
+      "lagSeconds": 0.0,
+      "correlation": 0.9998800370968636
+    },
+    {
+      "id": "trace-1",
+      "atSeconds": 148.05,
+      "lagSeconds": 0.0,
+      "correlation": 0.999843655498835
+    },
+    {
+      "id": "predict-2",
+      "atSeconds": 167.41666666666666,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999747357443423
+    },
+    {
+      "id": "minima-1",
+      "atSeconds": 188.75,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999941313193601
+    },
+    {
+      "id": "closing-1",
+      "atSeconds": 211.88333333333333,
+      "lagSeconds": 0.0,
+      "correlation": 0.9999798317693422
+    }
+  ],
+  "predictionSilence": [
+    {
+      "id": "fixed-angle",
+      "seconds": 6.933333333333334,
+      "decodedPeakLinear": 0.0
+    },
+    {
+      "id": "metastability",
+      "seconds": 6.933333333333334,
+      "decodedPeakLinear": 0.0
+    }
+  ],
+  "status": "render-verified",
+  "timestamp": "2026-12-02T07:45:42.009256+00:00",
+  "timelineSha256": "02984faf07dfac1e92193e2083074082a5d4ce0b8d6af6b5b21adb3a4fc1a886",
+  "pictureSha256": "208b867a9956f74b50721b7700a5cdd33d087ab7fd165ad9ca2bf4600ce06e6b",
+  "files": {
+    "magnetic-free-energy-and-landau-lifshitz.mp4": {
+      "bytes": 9128015,
+      "sha256": "0c04429e7f57ddfc21584412498966f5e854952a3e247b207ba6ab225cbc0a37"
+    },
+    "thumbnail.png": {
+      "bytes": 300054,
+      "sha256": "f49d8f267b95423daa00f1771c9da1dc85b6398229e989b43af07b7cadc18d62"
+    },
+    "narration.wav": {
+      "bytes": 33148902,
+      "sha256": "84ffdda7a5faf14ae791af4300846e6b3888256c2db3584bdd56afeee9f8af23"
+    },
+    "captions.srt": {
+      "bytes": 5992,
+      "sha256": "b31899d15efe4c09f429b098a05decb8a93691cd6fa61d7e5a64748b906fded7"
+    },
+    "captions.vtt": {
+      "bytes": 5739,
+      "sha256": "7a5a716363dfe2b8ebe452cba3728cdc23848e3dfc9bdc958cc5239e7b9635ed"
+    },
+    "chapters.txt": {
+      "bytes": 221,
+      "sha256": "b31d0788810ec7b6e39d09e992d23603d2f7e9a780a687909ea299d0325baaa6"
+    },
+    "description.txt": {
+      "bytes": 738,
+      "sha256": "c5856733ecd7e73785abd75b660fb3a5ff278be020e1e77e2d1bf0a7fb6849cd"
+    },
+    "title.txt": {
+      "bytes": 53,
+      "sha256": "61e6f992e1a070c5a8c214ccd6917a2e8ea359cceab8d9b0592435fe1cff4db4"
+    },
+    "quiz.json": {
+      "bytes": 1855,
+      "sha256": "5431f6f6c432e5aa0ae6be03532e599d570e3101a6a8dfd9123d9c7bf371852d"
+    },
+    "quiz.md": {
+      "bytes": 971,
+      "sha256": "557e664b5ea104b8783a35be1059415d2226a952ca75eac0d73e03214c2e23a6"
+    },
+    "narration-verification.json": {
+      "bytes": 107023,
+      "sha256": "b162854b8c83e9eaf83f739adaad7b183d3ee3bb96c2a30913f2de44a884ffc8"
+    }
+  }
+}

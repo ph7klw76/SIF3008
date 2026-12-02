@@ -61,6 +61,18 @@ When the exchange coupling changes sign, which of two spin states has the lower 
 - Explain how a product state with opposite spin projections combines the singlet and one triplet state.
 - Relate the two-spin result to a spin chain and explain the model’s limits for a solid.
 
+## Explore magnetic free energy
+
+Why does a tilted magnet precess, and what changes when damping is turned on? Use a single-domain model to connect the energy slope to motion and test when a reverse magnetization loses stability.
+
+[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/) · [Watch & Question](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/#watch) · [Model explorer](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/#explore) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/magnetic-free-energy-interactive/python/lab/index.html?path=magnetic-free-energy-lab.ipynb)
+
+[Lesson source](docs/magnetism/magnetic-free-energy-interactive/index.html) · [Derivations](docs/magnetism/magnetic-free-energy-interactive/physics-notes.html) · [Download the notebook](docs/magnetism/magnetic-free-energy-interactive/lab/magnetic-free-energy-lab.ipynb)
+
+- Derive the effective field from the free energy and identify the condition for a stationary direction.
+- Compare the orbit and the energy trace with and without damping.
+- Locate the reverse-direction stability threshold and explain the model’s assumptions.
+
 ## Course chapters
 
 | Chapter | Topics |
@@ -120,6 +132,16 @@ The [course index](docs/README.md) includes all notes, [questions and answers](d
 | [Companion derivations](docs/magnetism/exchange-interaction-interactive/notes.html) | Exchange integrals, sign conventions, ordering estimates, spin waves, and domain walls |
 | [Canonical Python model](docs/magnetism/exchange-interaction-interactive/lab/exchange_model.py) and [notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb) | Spin spectra, spin waves, and independent numerical checks |
 | [Build the browser lab](scripts/build_exchange_interaction_lab.py) and [check Pages output](scripts/check_exchange_interaction_pages.py) | JupyterLite packaging and route verification |
+
+## Magnetic-free-energy lesson source map
+
+| Location | Purpose |
+| --- | --- |
+| [Course notes](docs/magnetism/magnetic-free-energy-and-landau-lifshitz.md) and [derivation](docs/magnetism/magnetic-free-energy-interactive/physics-notes.html) | Free-energy terms, dynamics, and stability |
+| [Watch & Question source](docs/magnetism/magnetic-free-energy-interactive/watch/source/) and [native video activity](docs/magnetism/magnetic-free-energy-interactive/watch/magnetic-free-energy-video.h5p) | Timing, timed questions, feedback, review seeks and summary |
+| [Canonical model](docs/magnetism/magnetic-free-energy-interactive/lab/macrospin_model.py), [browser explorer](docs/magnetism/magnetic-free-energy-interactive/assets/model.js) and [video verification](docs/magnetism/magnetic-free-energy-interactive/assets/video-verification.json) | Synthetic macrospin calculations and rendered media evidence |
+| [Notebook](docs/magnetism/magnetic-free-energy-interactive/lab/magnetic-free-energy-lab.ipynb) and [lab builder](scripts/build_magnetic_free_energy_lab.py) | Desktop and browser exercises on energy decay and metastability |
+| [Pages build guide](docs/pages-build.md) and [verification script](scripts/check_magnetic_free_energy_pages.py) | Build instructions, routing and publication checks |
 
 ## Build and run
 

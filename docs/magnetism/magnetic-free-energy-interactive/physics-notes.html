@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The effective field, energy decay and the reverse-direction stability threshold in the SIF3008 macrospin lesson.">
+  <title>Magnetic free energy derivation | SIF3008</title>
+  <link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to derivation</a>
+  <header class="site-header"><div class="header-inner shell"><a class="brand" href="../../../index.html">SIF3008 <small>Condensed Matter Physics</small></a><nav aria-label="Lesson navigation"><a href="./#watch">Watch</a><a href="./#explore">Explore</a><a href="./#lab">Python lab</a></nav></div></header>
+  <main class="shell notes" id="main">
+    <a href="./">← Back to the interactive lesson</a>
+    <h1>From energy to magnetization dynamics</h1>
+    <p>The examples use a uniformly magnetized particle in a static field. The saturation magnetization <i>M</i><sub>s</sub> is fixed, with unit direction <b>m</b> = <b>M</b>/<i>M</i><sub>s</sub>. The parameters are synthetic. Spatial gradients, strain and thermal fluctuations are absent from the two examples.</p>
+
+    <h2>Free energy and the effective field</h2>
+    <p>The continuum free energy includes exchange, demagnetizing, magnetoelastic, magnetocrystalline anisotropy and Zeeman terms. Exchange costs <i>A</i>|∇<b>m</b>|² per volume, so it vanishes in a spatially uniform state. The applied field contributes the Zeeman density −μ₀<b>M</b> · <b>H</b><sub>ext</sub>.</p>
+    <p>For the demagnetizing self-field <b>H</b><sub>d</sub> = −∇φ, extend <b>M</b> by zero outside the sample and let φ decay at infinity. The potential satisfies ∇²φ = ∇ · <b>M</b>, with the surface term included in the distributional divergence. The two equivalent forms of the self-energy are</p>
+    <math display="block" aria-label="Demagnetizing energy is minus mu naught over two times the integral over the sample of M dot H d, equal to mu naught over two times the integral over all space of the squared magnitude of H d">
+      <msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mo>−</mo><mfrac><msub><mi>μ</mi><mn>0</mn></msub><mn>2</mn></mfrac><msub><mo>∫</mo><mi>V</mi></msub><mi mathvariant="bold">M</mi><mo>·</mo><msub><mi mathvariant="bold">H</mi><mi>d</mi></msub><mi>d</mi><mi>V</mi><mo>=</mo><mfrac><msub><mi>μ</mi><mn>0</mn></msub><mn>2</mn></mfrac><msub><mo>∫</mo><msup><mi mathvariant="double-struck">R</mi><mn>3</mn></msup></msub><msup><mrow><mo>|</mo><msub><mi mathvariant="bold">H</mi><mi>d</mi></msub><mo>|</mo></mrow><mn>2</mn></msup><mi>d</mi><mi>V</mi><mo>.</mo>
+    </math>
+    <p>In SI, <b>H</b><sub>eff</sub> = −(1/μ₀) δ<i>E</i>/δ<b>M</b> is measured in A/m. For a uniform particle, take the derivative of the density <i>f</i>. Only tangent variations are admissible on the unit sphere. A stationary direction satisfies <b>m</b> × <b>H</b><sub>eff</sub> = 0, which allows a nonzero field parallel or antiparallel to <b>m</b>. Nearby energies determine stability.</p>
+    <p><a href="https://math.nist.gov/oommf/doc/userguide20b0/userguide.pdf#page=71">NIST micromagnetic formulation</a> · <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.67.351">Osborn’s ellipsoid calculation</a></p>
+
+    <h2>Precession and damping</h2>
+    <p>Take γ<sub>H</sub> &gt; 0 as the Landau–Lifshitz precession coefficient with an A/m field and let α ≥ 0 be the ratio of the damping and precession coefficients.</p>
+    <math display="block" aria-label="Time derivative of m equals negative gamma H times m cross H effective plus alpha times m cross m cross H effective">
+      <mover><mi mathvariant="bold">m</mi><mo>˙</mo></mover><mo>=</mo><mo>−</mo><msub><mi>γ</mi><mi>H</mi></msub><mo>[</mo><mi mathvariant="bold">m</mi><mo>×</mo><msub><mi mathvariant="bold">H</mi><mi mathvariant="normal">eff</mi></msub><mo>+</mo><mi>α</mi><mi mathvariant="bold">m</mi><mo>×</mo><mo>(</mo><mi mathvariant="bold">m</mi><mo>×</mo><msub><mi mathvariant="bold">H</mi><mi mathvariant="normal">eff</mi></msub><mo>)</mo><mo>]</mo><mo>.</mo>
+    </math>
+    <p>Dot this equation with <b>m</b> to show that the magnitude stays fixed. Dot it with −μ₀<i>M</i><sub>s</sub><b>H</b><sub>eff</sub> to get the energy derivative. Precession contributes zero and damping gives</p>
+    <math display="block" aria-label="Time derivative of energy density equals negative mu naught M s gamma H alpha times the squared magnitude of m cross H effective">
+      <mover><mi>f</mi><mo>˙</mo></mover><mo>=</mo><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub><msub><mi>M</mi><mi>s</mi></msub><msub><mi>γ</mi><mi>H</mi></msub><mi>α</mi><msup><mrow><mo>|</mo><mi mathvariant="bold">m</mi><mo>×</mo><msub><mi mathvariant="bold">H</mi><mi mathvariant="normal">eff</mi></msub><mo>|</mo></mrow><mn>2</mn></msup><mo>.</mo>
+    </math>
+    <p>For a constant field <i>H</i> along +z, the azimuth increases at γ<sub>H</sub><i>H</i>. The longitudinal component <i>u</i> = <i>m</i><sub>z</sub> satisfies <i>u</i>̇ = αγ<sub>H</sub><i>H</i>(1 − <i>u</i>²). For |<i>u</i><sub>0</sub>| &lt; 1, separation of variables gives <i>u</i>(<i>t</i>) = tanh[artanh(<i>u</i><sub>0</sub>) + αγ<sub>H</sub><i>Ht</i>]. Damping increases the projection onto the field, so the Zeeman energy falls. At α = 0 that projection stays fixed.</p>
+    <p>In equivalent Gilbert notation, the coefficient of <b>m</b> × <b>m</b>̇ is the same α and γ<sub>G,H</sub> = (1 + α²)γ<sub>H</sub>. Use the convention appropriate to the coefficient when converting to physical time. The explorer uses τ = γ<sub>B</sub><i>B</i><sub>0</sub><i>t</i> with γ<sub>B</sub> = γ<sub>H</sub>/μ₀ and <i>B</i><sub>0</sub> = 0.10 T.</p>
+    <p><a href="https://doi.org/10.1016/B978-0-08-036364-6.50008-9">Landau and Lifshitz, 1935</a> · <a href="https://doi.org/10.1109/TMAG.2004.836740">Gilbert, 2004</a></p>
+
+    <h2>When the reverse direction loses stability</h2>
+    <p>With a positive uniaxial anisotropy <i>K</i> and the field along the easy axis, the density is <i>f</i>(θ) = <i>K</i> sin²θ − μ₀<i>M</i><sub>s</sub><i>H</i> cos θ. Write θ = π − δ. Then</p>
+    <math display="block" aria-label="Change in energy density equals K minus mu naught M s H over two, times delta squared, plus terms of fourth order">
+      <mi>Δ</mi><mi>f</mi><mo>=</mo><mo>(</mo><mi>K</mi><mo>−</mo><mfrac><mrow><msub><mi>μ</mi><mn>0</mn></msub><msub><mi>M</mi><mi>s</mi></msub><mi>H</mi></mrow><mn>2</mn></mfrac><mo>)</mo><msup><mi>δ</mi><mn>2</mn></msup><mo>+</mo><mi>O</mi><mo>(</mo><msup><mi>δ</mi><mn>4</mn></msup><mo>)</mo><mo>.</mo>
+    </math>
+    <p>For 0 &lt; <i>H</i> &lt; <i>H</i><sub>k</sub> = 2<i>K</i>/(μ₀<i>M</i><sub>s</sub>), the reverse direction is a local minimum. Above <i>H</i><sub>k</sub>, a small tilt lowers the energy. The exact reverse direction stays torque-free in both regimes. At the threshold the quadratic term vanishes and the leading term is −<i>K</i>δ⁴/4.</p>
+    <p>The example uses <i>K</i> = 4.0 × 10⁴ J/m³ and <i>M</i><sub>s</sub> = 8.0 × 10⁵ A/m, so μ₀<i>H</i><sub>k</sub> = 0.10 T. Spatially nonuniform reversal and thermal activation can change switching in a real sample. <a href="https://doi.org/10.1098/rsta.1948.0007">Stoner and Wohlfarth’s coherent-rotation model</a></p>
+    <p>Use the Python lab to compare <i>f</i>(π − δ) and <i>f</i>(π) on either side of the threshold. Then halve δ to distinguish quadratic and quartic scaling. <a href="./#lab">Open the lab</a></p>
+  </main>
+</body>
+</html>
