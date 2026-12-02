@@ -28,7 +28,9 @@ function renderWatch({video, captionPath, h5p, chapters, captions}) {
   const chapterTitle = element('h3', 'Chapters');
   chapterTitle.id = 'watch-chapters';
   chapterBox.setAttribute('aria-labelledby', chapterTitle.id);
-  const format = video.timingMode === 'captioned-visual-reading-intervals' ? 'Captioned video without audio' : 'English captions';
+  const format = video.timingMode === 'captioned-visual-reading-intervals'
+    ? 'Captioned video without audio'
+    : 'English narration and captions';
   const duration = element('p', clock(Math.round(video.totalFrames / video.fps)) + ' · ' + format, 'watch__duration');
   const chapterList = element('ol', '', 'watch__chapter-list');
   chapterBox.append(chapterTitle, duration, chapterList);
@@ -125,7 +127,7 @@ function renderWatch({video, captionPath, h5p, chapters, captions}) {
 }
 
 if (host) {
-  fetch(new URL('./lecture.json', import.meta.url))
+  fetch(new URL('./lecture.json', import.meta.url), { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error('Lecture configuration unavailable');
       return response.json();
@@ -134,7 +136,7 @@ if (host) {
     .catch(() => {
       host.replaceChildren(element('p', 'The interactive video could not start.'));
       const direct = element('a', 'Open the lecture video');
-      direct.href = 'media/tight-binding.mp4';
+      direct.href = 'media/tight-binding-jett.mp4';
       host.append(direct);
     });
 }

@@ -1,5 +1,4 @@
 {
-  "schemaVersion": 1,
   "title": "The Tight-Binding Model",
   "course": "SIF3008 · Electronic Structure",
   "fps": 30,
@@ -12,6 +11,29 @@
       "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
     }
   ],
+  "schemaVersion": 1,
+  "timingMode": "renarration-recut",
+  "totalFrames": 5358,
+  "narration": "audio/narration.wav",
+  "captionAlignment": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+  "voice": {
+    "engine": "Zyphra Zonos",
+    "model": "ZONOS3-Mini",
+    "label": "ZONOS3-Mini Jett",
+    "language": "en",
+    "modelRevision": "ab25a556ef61a9ce6a4ea8d102e649b4dc06e507",
+    "sourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+    "modelCard": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+    "runtimeSourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+    "sampleRate": 44100,
+    "voiceId": "Jett_en-energetic_M_1",
+    "speakerMode": "Keep as is",
+    "pace": "default",
+    "liveliness": 3,
+    "backend": "WebGPU",
+    "gpu": "NVIDIA GeForce RTX 4060, driver 610.88",
+    "modelLicense": "Apache-2.0"
+  },
   "scenes": [
     {
       "id": "orbitals",
@@ -19,6 +41,12 @@
       "eyebrow": "The lattice",
       "chapter": "From sites to states",
       "visual": "physics/chain.png",
+      "startFrame": 0,
+      "endFrame": 1281,
+      "sourceFrameRange": [
+        0,
+        1370
+      ],
       "beats": [
         {
           "key": "intro",
@@ -27,12 +55,218 @@
           "equations": [],
           "options": [],
           "startFrame": 0,
-          "endFrame": 494,
+          "endFrame": 458,
           "utterances": [
             {
               "id": "orbitals.intro",
-              "text": "Start with a periodic chain of identical sites and one localized orbital on each site. The tight-binding model gives that orbital an on-site energy and connects neighboring sites through hopping. How does that one atomic level become a band?"
+              "text": "Start with a periodic chain of identical sites and one localized orbital on each site. The tight-binding model gives that orbital an on-site energy and connects neighboring sites through hopping. How does that one atomic level become a band?",
+              "startFrame": 0,
+              "endFrame": 444,
+              "speechStartSeconds": 0.127511,
+              "speechEndSeconds": 14.607511,
+              "sourceAudioSha256": "57d3a132223b170ac2287d153c0442b40bb189a900712ce11c7933d3b73e468a",
+              "words": [
+                {
+                  "text": "Start",
+                  "startSeconds": 0.127511,
+                  "endSeconds": 0.367511
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 0.427511,
+                  "endSeconds": 0.547511
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 0.607511,
+                  "endSeconds": 0.627511
+                },
+                {
+                  "text": "periodic",
+                  "startSeconds": 0.687511,
+                  "endSeconds": 1.187511
+                },
+                {
+                  "text": "chain",
+                  "startSeconds": 1.307511,
+                  "endSeconds": 1.567511
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 1.727511,
+                  "endSeconds": 1.767511
+                },
+                {
+                  "text": "identical",
+                  "startSeconds": 1.887511,
+                  "endSeconds": 2.347511
+                },
+                {
+                  "text": "sites",
+                  "startSeconds": 2.447511,
+                  "endSeconds": 2.767511
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 3.107511,
+                  "endSeconds": 3.187511
+                },
+                {
+                  "text": "one",
+                  "startSeconds": 3.347511,
+                  "endSeconds": 3.467511
+                },
+                {
+                  "text": "localized",
+                  "startSeconds": 3.547511,
+                  "endSeconds": 4.087511
+                },
+                {
+                  "text": "orbital",
+                  "startSeconds": 4.227511,
+                  "endSeconds": 4.527511
+                },
+                {
+                  "text": "on",
+                  "startSeconds": 4.727511,
+                  "endSeconds": 4.767511
+                },
+                {
+                  "text": "each",
+                  "startSeconds": 4.927511,
+                  "endSeconds": 5.067511
+                },
+                {
+                  "text": "site.",
+                  "startSeconds": 5.147511,
+                  "endSeconds": 5.387511
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 5.887511,
+                  "endSeconds": 5.967511
+                },
+                {
+                  "text": "tight-binding",
+                  "startSeconds": 6.047511,
+                  "endSeconds": 6.707511
+                },
+                {
+                  "text": "model",
+                  "startSeconds": 6.787511,
+                  "endSeconds": 7.047511
+                },
+                {
+                  "text": "gives",
+                  "startSeconds": 7.167511,
+                  "endSeconds": 7.367511
+                },
+                {
+                  "text": "that",
+                  "startSeconds": 7.427511,
+                  "endSeconds": 7.567511
+                },
+                {
+                  "text": "orbital",
+                  "startSeconds": 7.747511,
+                  "endSeconds": 8.047511
+                },
+                {
+                  "text": "an",
+                  "startSeconds": 8.187511,
+                  "endSeconds": 8.227511
+                },
+                {
+                  "text": "on-site",
+                  "startSeconds": 8.467511,
+                  "endSeconds": 8.867511
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 9.007511,
+                  "endSeconds": 9.367511
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 9.527511,
+                  "endSeconds": 9.607511
+                },
+                {
+                  "text": "connects",
+                  "startSeconds": 9.667511,
+                  "endSeconds": 9.987511
+                },
+                {
+                  "text": "neighboring",
+                  "startSeconds": 10.107511,
+                  "endSeconds": 10.507511
+                },
+                {
+                  "text": "sites",
+                  "startSeconds": 10.627511,
+                  "endSeconds": 10.887511
+                },
+                {
+                  "text": "through",
+                  "startSeconds": 10.947511,
+                  "endSeconds": 11.127511
+                },
+                {
+                  "text": "hopping.",
+                  "startSeconds": 11.187511,
+                  "endSeconds": 11.527511
+                },
+                {
+                  "text": "How",
+                  "startSeconds": 11.987511,
+                  "endSeconds": 12.127511
+                },
+                {
+                  "text": "does",
+                  "startSeconds": 12.187511,
+                  "endSeconds": 12.327511
+                },
+                {
+                  "text": "that",
+                  "startSeconds": 12.367511,
+                  "endSeconds": 12.507511
+                },
+                {
+                  "text": "one",
+                  "startSeconds": 12.647511,
+                  "endSeconds": 12.747511
+                },
+                {
+                  "text": "atomic",
+                  "startSeconds": 12.867511,
+                  "endSeconds": 13.327511
+                },
+                {
+                  "text": "level",
+                  "startSeconds": 13.427511,
+                  "endSeconds": 13.687511
+                },
+                {
+                  "text": "become",
+                  "startSeconds": 13.787511,
+                  "endSeconds": 14.147511
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 14.207511,
+                  "endSeconds": 14.227511
+                },
+                {
+                  "text": "band?",
+                  "startSeconds": 14.307511,
+                  "endSeconds": 14.607511
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            0,
+            494
           ]
         },
         {
@@ -45,17 +279,102 @@
             "Its width stays the same.",
             "It splits into two bands."
           ],
-          "startFrame": 494,
-          "endFrame": 966,
+          "startFrame": 458,
+          "endFrame": 842,
           "utterances": [
             {
               "id": "orbitals.flat-prompt",
               "text": "What happens when the hopping t drops to zero? Decide what becomes of the band.",
-              "tts": "What happens when the hopping tee drops to zero? Decide what becomes of the band."
+              "startFrame": 458,
+              "endFrame": 602,
+              "speechStartSeconds": 15.354178,
+              "speechEndSeconds": 19.914178,
+              "sourceAudioSha256": "44af1f72fd17bf224c6ece8cc6579dd9591fc0e9f0621552671400c5b83d4407",
+              "words": [
+                {
+                  "text": "What",
+                  "startSeconds": 15.354178,
+                  "endSeconds": 15.454178
+                },
+                {
+                  "text": "happens",
+                  "startSeconds": 15.534178,
+                  "endSeconds": 15.874178
+                },
+                {
+                  "text": "when",
+                  "startSeconds": 15.954178,
+                  "endSeconds": 16.074178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 16.114178,
+                  "endSeconds": 16.194178
+                },
+                {
+                  "text": "hopping",
+                  "startSeconds": 16.234178,
+                  "endSeconds": 16.554178
+                },
+                {
+                  "text": "tee",
+                  "startSeconds": 16.654178,
+                  "endSeconds": 16.834178
+                },
+                {
+                  "text": "drops",
+                  "startSeconds": 16.974178,
+                  "endSeconds": 17.294178
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 17.354178,
+                  "endSeconds": 17.454178
+                },
+                {
+                  "text": "zero?",
+                  "startSeconds": 17.534178,
+                  "endSeconds": 17.854178
+                },
+                {
+                  "text": "Decide",
+                  "startSeconds": 18.434178,
+                  "endSeconds": 18.794178
+                },
+                {
+                  "text": "what",
+                  "startSeconds": 18.854178,
+                  "endSeconds": 18.974178
+                },
+                {
+                  "text": "becomes",
+                  "startSeconds": 19.034178,
+                  "endSeconds": 19.374178
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 19.434178,
+                  "endSeconds": 19.474178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 19.534178,
+                  "endSeconds": 19.594178
+                },
+                {
+                  "text": "band.",
+                  "startSeconds": 19.654178,
+                  "endSeconds": 19.914178
+                }
+              ]
             }
           ],
-          "holdStartFrame": 726,
-          "holdEndFrame": 966
+          "holdStartFrame": 602,
+          "holdEndFrame": 842,
+          "sourceFrameRange": [
+            494,
+            966
+          ]
         },
         {
           "key": "flat-reveal",
@@ -66,21 +385,196 @@
           ],
           "options": [],
           "visual": "physics/flat.png",
-          "startFrame": 966,
-          "endFrame": 1370,
+          "startFrame": 842,
+          "endFrame": 1281,
           "utterances": [
             {
               "id": "orbitals.flat-reveal",
-              "text": "The band becomes flat at the on-site energy. Each localized orbital is an eigenstate. The Bloch combinations are also eigenstates, with that same energy, because the chains of coefficients have no coupling between sites."
+              "text": "The band becomes flat at the on-site energy. Each localized orbital is an eigenstate. The Bloch combinations are also eigenstates, with that same energy, because the chains of coefficients have no coupling between sites.",
+              "startFrame": 842,
+              "endFrame": 1267,
+              "speechStartSeconds": 28.141684,
+              "speechEndSeconds": 41.981684,
+              "sourceAudioSha256": "b09e6cc495a38112744911aa3dbfcc05f996cfd94996fc9fd515d4f71282e02b",
+              "words": [
+                {
+                  "text": "The",
+                  "startSeconds": 28.141684,
+                  "endSeconds": 28.221684
+                },
+                {
+                  "text": "band",
+                  "startSeconds": 28.281684,
+                  "endSeconds": 28.461684
+                },
+                {
+                  "text": "becomes",
+                  "startSeconds": 28.521684,
+                  "endSeconds": 28.821684
+                },
+                {
+                  "text": "flat",
+                  "startSeconds": 28.961684,
+                  "endSeconds": 29.261684
+                },
+                {
+                  "text": "at",
+                  "startSeconds": 29.501684,
+                  "endSeconds": 29.541684
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 29.601684,
+                  "endSeconds": 29.701684
+                },
+                {
+                  "text": "on-site",
+                  "startSeconds": 29.861684,
+                  "endSeconds": 30.241684
+                },
+                {
+                  "text": "energy.",
+                  "startSeconds": 30.321684,
+                  "endSeconds": 30.641684
+                },
+                {
+                  "text": "Each",
+                  "startSeconds": 31.221684,
+                  "endSeconds": 31.361684
+                },
+                {
+                  "text": "localized",
+                  "startSeconds": 31.481684,
+                  "endSeconds": 32.001684
+                },
+                {
+                  "text": "orbital",
+                  "startSeconds": 32.161684,
+                  "endSeconds": 32.461684
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 32.621684,
+                  "endSeconds": 32.681684
+                },
+                {
+                  "text": "an",
+                  "startSeconds": 32.741684,
+                  "endSeconds": 32.781684
+                },
+                {
+                  "text": "eigenstate.",
+                  "startSeconds": 32.961684,
+                  "endSeconds": 33.521684
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 34.041684,
+                  "endSeconds": 34.121684
+                },
+                {
+                  "text": "Bloch",
+                  "startSeconds": 34.181684,
+                  "endSeconds": 34.401684
+                },
+                {
+                  "text": "combinations",
+                  "startSeconds": 34.501684,
+                  "endSeconds": 35.141684
+                },
+                {
+                  "text": "are",
+                  "startSeconds": 35.201684,
+                  "endSeconds": 35.281684
+                },
+                {
+                  "text": "also",
+                  "startSeconds": 35.401684,
+                  "endSeconds": 35.641684
+                },
+                {
+                  "text": "eigenstates,",
+                  "startSeconds": 35.821684,
+                  "endSeconds": 36.401684
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 36.801684,
+                  "endSeconds": 36.921684
+                },
+                {
+                  "text": "that",
+                  "startSeconds": 36.981684,
+                  "endSeconds": 37.121684
+                },
+                {
+                  "text": "same",
+                  "startSeconds": 37.281684,
+                  "endSeconds": 37.521684
+                },
+                {
+                  "text": "energy,",
+                  "startSeconds": 37.641684,
+                  "endSeconds": 37.961684
+                },
+                {
+                  "text": "because",
+                  "startSeconds": 38.321684,
+                  "endSeconds": 38.581684
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 38.661684,
+                  "endSeconds": 38.741684
+                },
+                {
+                  "text": "chains",
+                  "startSeconds": 38.821684,
+                  "endSeconds": 39.141684
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 39.201684,
+                  "endSeconds": 39.241684
+                },
+                {
+                  "text": "coefficients",
+                  "startSeconds": 39.341684,
+                  "endSeconds": 40.001684
+                },
+                {
+                  "text": "have",
+                  "startSeconds": 40.201684,
+                  "endSeconds": 40.361684
+                },
+                {
+                  "text": "no",
+                  "startSeconds": 40.501684,
+                  "endSeconds": 40.621684
+                },
+                {
+                  "text": "coupling",
+                  "startSeconds": 40.761684,
+                  "endSeconds": 41.161684
+                },
+                {
+                  "text": "between",
+                  "startSeconds": 41.261684,
+                  "endSeconds": 41.581684
+                },
+                {
+                  "text": "sites.",
+                  "startSeconds": 41.701684,
+                  "endSeconds": 41.981684
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            966,
+            1370
           ]
         }
-      ],
-      "startFrame": 0,
-      "endFrame": 1370,
-      "sourceFrameRange": [
-        0,
-        1370
       ]
     },
     {
@@ -89,6 +583,12 @@
       "eyebrow": "The Bloch phase",
       "chapter": "Derive the cosine band",
       "visual": "physics/phases.png",
+      "startFrame": 1281,
+      "endFrame": 2637,
+      "sourceFrameRange": [
+        1370,
+        2881
+      ],
       "beats": [
         {
           "key": "phase",
@@ -98,14 +598,254 @@
             "cₘ = exp(i m q) / √N"
           ],
           "options": [],
-          "startFrame": 1370,
-          "endFrame": 1960,
+          "startFrame": 1281,
+          "endFrame": 1763,
           "utterances": [
             {
               "id": "derive.phase",
               "text": "Now allow hopping. A Bloch state has the same weight on each site, with a phase step q, equal to k times a. On a ring of N sites, divide the coefficients by the square root of N so that their squared magnitudes sum to one.",
-              "tts": "Now allow hopping. A Block state has the same weight on each site, with a phase step cue, equal to kay times ay. On a ring of en sites, divide the coefficients by the square root of en so that their squared magnitudes sum to one."
+              "startFrame": 1281,
+              "endFrame": 1749,
+              "speechStartSeconds": 42.817511,
+              "speechEndSeconds": 58.197511,
+              "sourceAudioSha256": "dee491a953ce8f259b888b6b01185ec752989a84d9024ac034f959d6e744fe4b",
+              "words": [
+                {
+                  "text": "Now",
+                  "startSeconds": 42.817511,
+                  "endSeconds": 42.937511
+                },
+                {
+                  "text": "allow",
+                  "startSeconds": 43.037511,
+                  "endSeconds": 43.277511
+                },
+                {
+                  "text": "hopping.",
+                  "startSeconds": 43.397511,
+                  "endSeconds": 43.777511
+                },
+                {
+                  "text": "A",
+                  "startSeconds": 44.337511,
+                  "endSeconds": 44.357511
+                },
+                {
+                  "text": "Block",
+                  "startSeconds": 44.437511,
+                  "endSeconds": 44.697511
+                },
+                {
+                  "text": "state",
+                  "startSeconds": 44.777511,
+                  "endSeconds": 45.057511
+                },
+                {
+                  "text": "has",
+                  "startSeconds": 45.157511,
+                  "endSeconds": 45.297511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 45.397511,
+                  "endSeconds": 45.477511
+                },
+                {
+                  "text": "same",
+                  "startSeconds": 45.577511,
+                  "endSeconds": 45.817511
+                },
+                {
+                  "text": "weight",
+                  "startSeconds": 45.917511,
+                  "endSeconds": 46.137511
+                },
+                {
+                  "text": "on",
+                  "startSeconds": 46.317511,
+                  "endSeconds": 46.357511
+                },
+                {
+                  "text": "each",
+                  "startSeconds": 46.537511,
+                  "endSeconds": 46.677511
+                },
+                {
+                  "text": "site,",
+                  "startSeconds": 46.777511,
+                  "endSeconds": 47.017511
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 47.437511,
+                  "endSeconds": 47.557511
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 47.617511,
+                  "endSeconds": 47.637511
+                },
+                {
+                  "text": "phase",
+                  "startSeconds": 47.737511,
+                  "endSeconds": 48.017511
+                },
+                {
+                  "text": "step",
+                  "startSeconds": 48.097511,
+                  "endSeconds": 48.317511
+                },
+                {
+                  "text": "cue,",
+                  "startSeconds": 48.397511,
+                  "endSeconds": 48.577511
+                },
+                {
+                  "text": "equal",
+                  "startSeconds": 49.057511,
+                  "endSeconds": 49.297511
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 49.377511,
+                  "endSeconds": 49.457511
+                },
+                {
+                  "text": "kay",
+                  "startSeconds": 49.537511,
+                  "endSeconds": 49.777511
+                },
+                {
+                  "text": "times",
+                  "startSeconds": 49.937511,
+                  "endSeconds": 50.257511
+                },
+                {
+                  "text": "ay.",
+                  "startSeconds": 50.397511,
+                  "endSeconds": 50.477511
+                },
+                {
+                  "text": "On",
+                  "startSeconds": 51.177511,
+                  "endSeconds": 51.237511
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 51.297511,
+                  "endSeconds": 51.337511
+                },
+                {
+                  "text": "ring",
+                  "startSeconds": 51.437511,
+                  "endSeconds": 51.597511
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 51.657511,
+                  "endSeconds": 51.697511
+                },
+                {
+                  "text": "en",
+                  "startSeconds": 51.877511,
+                  "endSeconds": 51.937511
+                },
+                {
+                  "text": "sites,",
+                  "startSeconds": 52.097511,
+                  "endSeconds": 52.397511
+                },
+                {
+                  "text": "divide",
+                  "startSeconds": 52.757511,
+                  "endSeconds": 53.117511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 53.177511,
+                  "endSeconds": 53.237511
+                },
+                {
+                  "text": "coefficients",
+                  "startSeconds": 53.297511,
+                  "endSeconds": 53.917511
+                },
+                {
+                  "text": "by",
+                  "startSeconds": 53.997511,
+                  "endSeconds": 54.097511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 54.157511,
+                  "endSeconds": 54.237511
+                },
+                {
+                  "text": "square",
+                  "startSeconds": 54.297511,
+                  "endSeconds": 54.577511
+                },
+                {
+                  "text": "root",
+                  "startSeconds": 54.657511,
+                  "endSeconds": 54.817511
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 54.877511,
+                  "endSeconds": 54.917511
+                },
+                {
+                  "text": "en",
+                  "startSeconds": 55.097511,
+                  "endSeconds": 55.177511
+                },
+                {
+                  "text": "so",
+                  "startSeconds": 55.637511,
+                  "endSeconds": 55.737511
+                },
+                {
+                  "text": "that",
+                  "startSeconds": 55.797511,
+                  "endSeconds": 55.897511
+                },
+                {
+                  "text": "their",
+                  "startSeconds": 55.937511,
+                  "endSeconds": 56.117511
+                },
+                {
+                  "text": "squared",
+                  "startSeconds": 56.217511,
+                  "endSeconds": 56.617511
+                },
+                {
+                  "text": "magnitudes",
+                  "startSeconds": 56.717511,
+                  "endSeconds": 57.297511
+                },
+                {
+                  "text": "sum",
+                  "startSeconds": 57.437511,
+                  "endSeconds": 57.597511
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 57.737511,
+                  "endSeconds": 57.837511
+                },
+                {
+                  "text": "one.",
+                  "startSeconds": 58.037511,
+                  "endSeconds": 58.197511
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            1370,
+            1960
           ]
         },
         {
@@ -117,14 +857,234 @@
             "E(q) = ε₀ − 2t cos q"
           ],
           "options": [],
-          "startFrame": 1960,
-          "endFrame": 2464,
+          "startFrame": 1763,
+          "endFrame": 2307,
           "utterances": [
             {
               "id": "derive.project",
               "text": "Project the Schrödinger equation onto one site. Its two neighboring coefficients bring in phase factors with opposite angles. Their sum is twice the cosine of q. With hopping matrix element minus t, the energy is epsilon zero minus two t cosine q.",
-              "tts": "Project the Shroedinger equation onto one site. Its two neighboring coefficients bring in phase factors with opposite angles. Their sum is twice the cosine of cue. With hopping matrix element minus tee, the energy is epsilon zero minus two tee cosine cue."
+              "startFrame": 1763,
+              "endFrame": 2293,
+              "speechStartSeconds": 58.854178,
+              "speechEndSeconds": 76.374178,
+              "sourceAudioSha256": "dedc51b115fd52a58a688f64a2cb16550d6a7d5eaca6edfe959909b6fbbe52a2",
+              "words": [
+                {
+                  "text": "Project",
+                  "startSeconds": 58.854178,
+                  "endSeconds": 59.194178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 59.254178,
+                  "endSeconds": 59.314178
+                },
+                {
+                  "text": "Shroedinger",
+                  "startSeconds": 59.394178,
+                  "endSeconds": 60.014178
+                },
+                {
+                  "text": "equation",
+                  "startSeconds": 60.074178,
+                  "endSeconds": 60.594178
+                },
+                {
+                  "text": "onto",
+                  "startSeconds": 60.814178,
+                  "endSeconds": 61.014178
+                },
+                {
+                  "text": "one",
+                  "startSeconds": 61.174178,
+                  "endSeconds": 61.274178
+                },
+                {
+                  "text": "site.",
+                  "startSeconds": 61.374178,
+                  "endSeconds": 61.634178
+                },
+                {
+                  "text": "Its",
+                  "startSeconds": 62.134178,
+                  "endSeconds": 62.254178
+                },
+                {
+                  "text": "two",
+                  "startSeconds": 62.314178,
+                  "endSeconds": 62.474178
+                },
+                {
+                  "text": "neighboring",
+                  "startSeconds": 62.594178,
+                  "endSeconds": 62.994178
+                },
+                {
+                  "text": "coefficients",
+                  "startSeconds": 63.054178,
+                  "endSeconds": 63.714178
+                },
+                {
+                  "text": "bring",
+                  "startSeconds": 63.934178,
+                  "endSeconds": 64.094178
+                },
+                {
+                  "text": "in",
+                  "startSeconds": 64.174178,
+                  "endSeconds": 64.214178
+                },
+                {
+                  "text": "phase",
+                  "startSeconds": 64.354178,
+                  "endSeconds": 64.614178
+                },
+                {
+                  "text": "factors",
+                  "startSeconds": 64.714178,
+                  "endSeconds": 65.174178
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 65.234178,
+                  "endSeconds": 65.354178
+                },
+                {
+                  "text": "opposite",
+                  "startSeconds": 65.554178,
+                  "endSeconds": 65.954178
+                },
+                {
+                  "text": "angles.",
+                  "startSeconds": 66.094178,
+                  "endSeconds": 66.414178
+                },
+                {
+                  "text": "Their",
+                  "startSeconds": 66.834178,
+                  "endSeconds": 66.994178
+                },
+                {
+                  "text": "sum",
+                  "startSeconds": 67.094178,
+                  "endSeconds": 67.294178
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 67.514178,
+                  "endSeconds": 67.594178
+                },
+                {
+                  "text": "twice",
+                  "startSeconds": 67.674178,
+                  "endSeconds": 68.034178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 68.154178,
+                  "endSeconds": 68.234178
+                },
+                {
+                  "text": "cosine",
+                  "startSeconds": 68.294178,
+                  "endSeconds": 68.814178
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 68.874178,
+                  "endSeconds": 68.914178
+                },
+                {
+                  "text": "cue.",
+                  "startSeconds": 69.034178,
+                  "endSeconds": 69.234178
+                },
+                {
+                  "text": "With",
+                  "startSeconds": 69.774178,
+                  "endSeconds": 69.914178
+                },
+                {
+                  "text": "hopping",
+                  "startSeconds": 69.974178,
+                  "endSeconds": 70.274178
+                },
+                {
+                  "text": "matrix",
+                  "startSeconds": 70.354178,
+                  "endSeconds": 70.694178
+                },
+                {
+                  "text": "element",
+                  "startSeconds": 70.894178,
+                  "endSeconds": 71.214178
+                },
+                {
+                  "text": "minus",
+                  "startSeconds": 71.414178,
+                  "endSeconds": 71.734178
+                },
+                {
+                  "text": "tee,",
+                  "startSeconds": 71.834178,
+                  "endSeconds": 71.994178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 72.474178,
+                  "endSeconds": 72.574178
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 72.674178,
+                  "endSeconds": 73.014178
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 73.154178,
+                  "endSeconds": 73.214178
+                },
+                {
+                  "text": "epsilon",
+                  "startSeconds": 73.354178,
+                  "endSeconds": 73.794178
+                },
+                {
+                  "text": "zero",
+                  "startSeconds": 73.914178,
+                  "endSeconds": 74.234178
+                },
+                {
+                  "text": "minus",
+                  "startSeconds": 74.434178,
+                  "endSeconds": 74.774178
+                },
+                {
+                  "text": "two",
+                  "startSeconds": 74.894178,
+                  "endSeconds": 75.034178
+                },
+                {
+                  "text": "tee",
+                  "startSeconds": 75.194178,
+                  "endSeconds": 75.334178
+                },
+                {
+                  "text": "cosine",
+                  "startSeconds": 75.474178,
+                  "endSeconds": 75.974178
+                },
+                {
+                  "text": "cue.",
+                  "startSeconds": 76.094178,
+                  "endSeconds": 76.374178
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            1960,
+            2464
           ]
         },
         {
@@ -136,22 +1096,186 @@
           ],
           "options": [],
           "visual": "physics/band.png",
-          "startFrame": 2464,
-          "endFrame": 2881,
+          "startFrame": 2307,
+          "endFrame": 2637,
           "utterances": [
             {
               "id": "derive.signed",
               "text": "The notes also write the cosine term with a plus sign. In that notation, beta is the signed matrix element. With beta equal to minus t, both forms give the same band.",
-              "tts": "The notes also write the cosine term with a plus sign. In that notation, bayta is the signed matrix element. With bayta equal to minus tee, both forms give the same band."
+              "startFrame": 2307,
+              "endFrame": 2623,
+              "speechStartSeconds": 76.977511,
+              "speechEndSeconds": 87.357511,
+              "sourceAudioSha256": "8bd48caeb48dd18082081ea36ab34711cedff251c5e0d640eb1f3a04bb00053c",
+              "words": [
+                {
+                  "text": "The",
+                  "startSeconds": 76.977511,
+                  "endSeconds": 77.037511
+                },
+                {
+                  "text": "notes",
+                  "startSeconds": 77.097511,
+                  "endSeconds": 77.297511
+                },
+                {
+                  "text": "also",
+                  "startSeconds": 77.477511,
+                  "endSeconds": 77.737511
+                },
+                {
+                  "text": "write",
+                  "startSeconds": 77.857511,
+                  "endSeconds": 78.057511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 78.117511,
+                  "endSeconds": 78.177511
+                },
+                {
+                  "text": "cosine",
+                  "startSeconds": 78.237511,
+                  "endSeconds": 78.677511
+                },
+                {
+                  "text": "term",
+                  "startSeconds": 78.737511,
+                  "endSeconds": 78.917511
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 78.997511,
+                  "endSeconds": 79.117511
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 79.177511,
+                  "endSeconds": 79.197511
+                },
+                {
+                  "text": "plus",
+                  "startSeconds": 79.257511,
+                  "endSeconds": 79.477511
+                },
+                {
+                  "text": "sign.",
+                  "startSeconds": 79.517511,
+                  "endSeconds": 79.757511
+                },
+                {
+                  "text": "In",
+                  "startSeconds": 80.177511,
+                  "endSeconds": 80.217511
+                },
+                {
+                  "text": "that",
+                  "startSeconds": 80.277511,
+                  "endSeconds": 80.417511
+                },
+                {
+                  "text": "notation,",
+                  "startSeconds": 80.477511,
+                  "endSeconds": 80.957511
+                },
+                {
+                  "text": "bayta",
+                  "startSeconds": 81.317511,
+                  "endSeconds": 81.697511
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 81.897511,
+                  "endSeconds": 81.957511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 82.017511,
+                  "endSeconds": 82.117511
+                },
+                {
+                  "text": "signed",
+                  "startSeconds": 82.197511,
+                  "endSeconds": 82.497511
+                },
+                {
+                  "text": "matrix",
+                  "startSeconds": 82.557511,
+                  "endSeconds": 82.877511
+                },
+                {
+                  "text": "element.",
+                  "startSeconds": 83.057511,
+                  "endSeconds": 83.357511
+                },
+                {
+                  "text": "With",
+                  "startSeconds": 83.777511,
+                  "endSeconds": 83.917511
+                },
+                {
+                  "text": "bayta",
+                  "startSeconds": 83.997511,
+                  "endSeconds": 84.297511
+                },
+                {
+                  "text": "equal",
+                  "startSeconds": 84.497511,
+                  "endSeconds": 84.717511
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 84.797511,
+                  "endSeconds": 84.877511
+                },
+                {
+                  "text": "minus",
+                  "startSeconds": 84.937511,
+                  "endSeconds": 85.257511
+                },
+                {
+                  "text": "tee,",
+                  "startSeconds": 85.337511,
+                  "endSeconds": 85.497511
+                },
+                {
+                  "text": "both",
+                  "startSeconds": 85.917511,
+                  "endSeconds": 86.097511
+                },
+                {
+                  "text": "forms",
+                  "startSeconds": 86.177511,
+                  "endSeconds": 86.457511
+                },
+                {
+                  "text": "give",
+                  "startSeconds": 86.537511,
+                  "endSeconds": 86.657511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 86.717511,
+                  "endSeconds": 86.797511
+                },
+                {
+                  "text": "same",
+                  "startSeconds": 86.837511,
+                  "endSeconds": 87.037511
+                },
+                {
+                  "text": "band.",
+                  "startSeconds": 87.097511,
+                  "endSeconds": 87.357511
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            2464,
+            2881
           ]
         }
-      ],
-      "startFrame": 1370,
-      "endFrame": 2881,
-      "sourceFrameRange": [
-        1370,
-        2881
       ]
     },
     {
@@ -160,6 +1284,12 @@
       "eyebrow": "Band edges",
       "chapter": "Read the width",
       "visual": "physics/band.png",
+      "startFrame": 2637,
+      "endFrame": 3773,
+      "sourceFrameRange": [
+        2881,
+        4136
+      ],
       "beats": [
         {
           "key": "edges",
@@ -169,14 +1299,239 @@
             "W = Eₘₐₓ − Eₘᵢₙ"
           ],
           "options": [],
-          "startFrame": 2881,
-          "endFrame": 3381,
+          "startFrame": 2637,
+          "endFrame": 3090,
           "utterances": [
             {
               "id": "width.edges",
               "text": "At q equal to zero, the energy is epsilon zero minus two t. At the zone edge, where q is plus or minus pi, the energy is epsilon zero plus two t. To find the width, subtract the bottom energy from the top.",
-              "tts": "At cue equal to zero, the energy is epsilon zero minus two tee. At the zone edge, where cue is plus or minus pie, the energy is epsilon zero plus two tee. To find the width, subtract the bottom energy from the top."
+              "startFrame": 2637,
+              "endFrame": 3076,
+              "speechStartSeconds": 88.027511,
+              "speechEndSeconds": 102.427511,
+              "sourceAudioSha256": "4fe5547455c042d0ba8824605f13e2684803224d49b4f5d89dda331491fcc92d",
+              "words": [
+                {
+                  "text": "At",
+                  "startSeconds": 88.027511,
+                  "endSeconds": 88.087511
+                },
+                {
+                  "text": "cue",
+                  "startSeconds": 88.207511,
+                  "endSeconds": 88.467511
+                },
+                {
+                  "text": "equal",
+                  "startSeconds": 88.627511,
+                  "endSeconds": 88.807511
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 88.887511,
+                  "endSeconds": 88.967511
+                },
+                {
+                  "text": "zero,",
+                  "startSeconds": 89.027511,
+                  "endSeconds": 89.347511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 89.787511,
+                  "endSeconds": 89.887511
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 90.007511,
+                  "endSeconds": 90.307511
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 90.427511,
+                  "endSeconds": 90.487511
+                },
+                {
+                  "text": "epsilon",
+                  "startSeconds": 90.627511,
+                  "endSeconds": 91.027511
+                },
+                {
+                  "text": "zero",
+                  "startSeconds": 91.127511,
+                  "endSeconds": 91.467511
+                },
+                {
+                  "text": "minus",
+                  "startSeconds": 91.707511,
+                  "endSeconds": 92.007511
+                },
+                {
+                  "text": "two",
+                  "startSeconds": 92.087511,
+                  "endSeconds": 92.227511
+                },
+                {
+                  "text": "tee.",
+                  "startSeconds": 92.327511,
+                  "endSeconds": 92.487511
+                },
+                {
+                  "text": "At",
+                  "startSeconds": 93.207511,
+                  "endSeconds": 93.247511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 93.287511,
+                  "endSeconds": 93.387511
+                },
+                {
+                  "text": "zone",
+                  "startSeconds": 93.447511,
+                  "endSeconds": 93.687511
+                },
+                {
+                  "text": "edge,",
+                  "startSeconds": 93.807511,
+                  "endSeconds": 93.947511
+                },
+                {
+                  "text": "where",
+                  "startSeconds": 94.287511,
+                  "endSeconds": 94.447511
+                },
+                {
+                  "text": "cue",
+                  "startSeconds": 94.507511,
+                  "endSeconds": 94.687511
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 94.767511,
+                  "endSeconds": 94.847511
+                },
+                {
+                  "text": "plus",
+                  "startSeconds": 94.927511,
+                  "endSeconds": 95.167511
+                },
+                {
+                  "text": "or",
+                  "startSeconds": 95.227511,
+                  "endSeconds": 95.287511
+                },
+                {
+                  "text": "minus",
+                  "startSeconds": 95.327511,
+                  "endSeconds": 95.627511
+                },
+                {
+                  "text": "pie,",
+                  "startSeconds": 95.687511,
+                  "endSeconds": 95.947511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 96.327511,
+                  "endSeconds": 96.427511
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 96.507511,
+                  "endSeconds": 96.827511
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 96.947511,
+                  "endSeconds": 97.007511
+                },
+                {
+                  "text": "epsilon",
+                  "startSeconds": 97.167511,
+                  "endSeconds": 97.567511
+                },
+                {
+                  "text": "zero",
+                  "startSeconds": 97.647511,
+                  "endSeconds": 97.967511
+                },
+                {
+                  "text": "plus",
+                  "startSeconds": 98.247511,
+                  "endSeconds": 98.447511
+                },
+                {
+                  "text": "two",
+                  "startSeconds": 98.527511,
+                  "endSeconds": 98.647511
+                },
+                {
+                  "text": "tee.",
+                  "startSeconds": 98.747511,
+                  "endSeconds": 98.907511
+                },
+                {
+                  "text": "To",
+                  "startSeconds": 99.487511,
+                  "endSeconds": 99.567511
+                },
+                {
+                  "text": "find",
+                  "startSeconds": 99.647511,
+                  "endSeconds": 99.847511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 99.887511,
+                  "endSeconds": 99.967511
+                },
+                {
+                  "text": "width,",
+                  "startSeconds": 100.027511,
+                  "endSeconds": 100.227511
+                },
+                {
+                  "text": "subtract",
+                  "startSeconds": 100.567511,
+                  "endSeconds": 101.007511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 101.067511,
+                  "endSeconds": 101.147511
+                },
+                {
+                  "text": "bottom",
+                  "startSeconds": 101.207511,
+                  "endSeconds": 101.467511
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 101.567511,
+                  "endSeconds": 101.867511
+                },
+                {
+                  "text": "from",
+                  "startSeconds": 101.927511,
+                  "endSeconds": 102.047511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 102.087511,
+                  "endSeconds": 102.167511
+                },
+                {
+                  "text": "top.",
+                  "startSeconds": 102.207511,
+                  "endSeconds": 102.427511
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            2881,
+            3381
           ]
         },
         {
@@ -189,16 +1544,102 @@
             "It doubles.",
             "It quadruples."
           ],
-          "startFrame": 3381,
-          "endFrame": 3842,
+          "startFrame": 3090,
+          "endFrame": 3474,
           "utterances": [
             {
               "id": "width.width-prompt",
-              "text": "If the hopping doubles while the on-site energy stays fixed, what happens to the bandwidth?"
+              "text": "If the hopping doubles while the on-site energy stays fixed, what happens to the bandwidth?",
+              "startFrame": 3090,
+              "endFrame": 3234,
+              "speechStartSeconds": 103.097511,
+              "speechEndSeconds": 107.737511,
+              "sourceAudioSha256": "8ec4b21c6a2534632020393d7da8cd386cb9ce2d1c9b363810549ec55c840a88",
+              "words": [
+                {
+                  "text": "If",
+                  "startSeconds": 103.097511,
+                  "endSeconds": 103.137511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 103.217511,
+                  "endSeconds": 103.277511
+                },
+                {
+                  "text": "hopping",
+                  "startSeconds": 103.357511,
+                  "endSeconds": 103.677511
+                },
+                {
+                  "text": "doubles",
+                  "startSeconds": 103.757511,
+                  "endSeconds": 104.057511
+                },
+                {
+                  "text": "while",
+                  "startSeconds": 104.117511,
+                  "endSeconds": 104.277511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 104.317511,
+                  "endSeconds": 104.397511
+                },
+                {
+                  "text": "on-site",
+                  "startSeconds": 104.577511,
+                  "endSeconds": 104.957511
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 105.057511,
+                  "endSeconds": 105.337511
+                },
+                {
+                  "text": "stays",
+                  "startSeconds": 105.437511,
+                  "endSeconds": 105.737511
+                },
+                {
+                  "text": "fixed,",
+                  "startSeconds": 105.837511,
+                  "endSeconds": 106.117511
+                },
+                {
+                  "text": "what",
+                  "startSeconds": 106.537511,
+                  "endSeconds": 106.657511
+                },
+                {
+                  "text": "happens",
+                  "startSeconds": 106.737511,
+                  "endSeconds": 107.057511
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 107.117511,
+                  "endSeconds": 107.197511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 107.257511,
+                  "endSeconds": 107.317511
+                },
+                {
+                  "text": "bandwidth?",
+                  "startSeconds": 107.357511,
+                  "endSeconds": 107.737511
+                }
+              ]
             }
           ],
-          "holdStartFrame": 3602,
-          "holdEndFrame": 3842
+          "holdStartFrame": 3234,
+          "holdEndFrame": 3474,
+          "sourceFrameRange": [
+            3381,
+            3842
+          ]
         },
         {
           "key": "width-reveal",
@@ -209,22 +1650,151 @@
           ],
           "options": [],
           "visual": "physics/width.mp4",
-          "startFrame": 3842,
-          "endFrame": 4136,
+          "startFrame": 3474,
+          "endFrame": 3773,
           "utterances": [
             {
               "id": "width.width-reveal",
               "text": "The bandwidth is four t, so it doubles. Doubling the hopping lowers the minimum and raises the maximum. The band center stays at epsilon zero.",
-              "tts": "The bandwidth is four tee, so it doubles. Doubling the hopping lowers the minimum and raises the maximum. The band center stays at epsilon zero."
+              "startFrame": 3474,
+              "endFrame": 3759,
+              "speechStartSeconds": 115.875017,
+              "speechEndSeconds": 125.195017,
+              "sourceAudioSha256": "635acbeca25715c01e250a3f4a8ebfcfcf1b05114d61f541037a7e6f94b297a3",
+              "words": [
+                {
+                  "text": "The",
+                  "startSeconds": 115.875017,
+                  "endSeconds": 115.975017
+                },
+                {
+                  "text": "bandwidth",
+                  "startSeconds": 116.055017,
+                  "endSeconds": 116.555017
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 116.695017,
+                  "endSeconds": 116.755017
+                },
+                {
+                  "text": "four",
+                  "startSeconds": 116.875017,
+                  "endSeconds": 117.095017
+                },
+                {
+                  "text": "tee,",
+                  "startSeconds": 117.195017,
+                  "endSeconds": 117.375017
+                },
+                {
+                  "text": "so",
+                  "startSeconds": 117.795017,
+                  "endSeconds": 117.895017
+                },
+                {
+                  "text": "it",
+                  "startSeconds": 117.995017,
+                  "endSeconds": 118.035017
+                },
+                {
+                  "text": "doubles.",
+                  "startSeconds": 118.095017,
+                  "endSeconds": 118.435017
+                },
+                {
+                  "text": "Doubling",
+                  "startSeconds": 119.055017,
+                  "endSeconds": 119.395017
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 119.455017,
+                  "endSeconds": 119.535017
+                },
+                {
+                  "text": "hopping",
+                  "startSeconds": 119.575017,
+                  "endSeconds": 119.935017
+                },
+                {
+                  "text": "lowers",
+                  "startSeconds": 120.055017,
+                  "endSeconds": 120.395017
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 120.495017,
+                  "endSeconds": 120.575017
+                },
+                {
+                  "text": "minimum",
+                  "startSeconds": 120.615017,
+                  "endSeconds": 120.935017
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 121.075017,
+                  "endSeconds": 121.155017
+                },
+                {
+                  "text": "raises",
+                  "startSeconds": 121.215017,
+                  "endSeconds": 121.575017
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 121.655017,
+                  "endSeconds": 121.735017
+                },
+                {
+                  "text": "maximum.",
+                  "startSeconds": 121.795017,
+                  "endSeconds": 122.255017
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 122.815017,
+                  "endSeconds": 122.895017
+                },
+                {
+                  "text": "band",
+                  "startSeconds": 122.955017,
+                  "endSeconds": 123.175017
+                },
+                {
+                  "text": "center",
+                  "startSeconds": 123.255017,
+                  "endSeconds": 123.555017
+                },
+                {
+                  "text": "stays",
+                  "startSeconds": 123.635017,
+                  "endSeconds": 123.915017
+                },
+                {
+                  "text": "at",
+                  "startSeconds": 124.075017,
+                  "endSeconds": 124.115017
+                },
+                {
+                  "text": "epsilon",
+                  "startSeconds": 124.295017,
+                  "endSeconds": 124.735017
+                },
+                {
+                  "text": "zero.",
+                  "startSeconds": 124.855017,
+                  "endSeconds": 125.195017
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            3842,
+            4136
           ]
         }
-      ],
-      "startFrame": 2881,
-      "endFrame": 4136,
-      "sourceFrameRange": [
-        2881,
-        4136
       ]
     },
     {
@@ -233,6 +1803,12 @@
       "eyebrow": "Band slope",
       "chapter": "Read the velocity",
       "visual": "physics/band.png",
+      "startFrame": 3773,
+      "endFrame": 4865,
+      "sourceFrameRange": [
+        4136,
+        5391
+      ],
       "beats": [
         {
           "key": "slope",
@@ -243,14 +1819,224 @@
             "v = (2ta/ℏ) sin q"
           ],
           "options": [],
-          "startFrame": 4136,
-          "endFrame": 4604,
+          "startFrame": 3773,
+          "endFrame": 4161,
           "utterances": [
             {
               "id": "velocity.slope",
               "text": "A wave packet travels at the group velocity. Take the slope of energy with respect to k and divide by h bar. The chain rule brings down a factor of the site spacing. Now read the slope on the plot.",
-              "tts": "A wave packet travels at the group velocity. Take the slope of energy with respect to kay and divide by aitch bar. The chain rule brings down a factor of the site spacing. Now read the slope on the plot."
+              "startFrame": 3773,
+              "endFrame": 4147,
+              "speechStartSeconds": 125.894178,
+              "speechEndSeconds": 138.054178,
+              "sourceAudioSha256": "ce293d451f0e6af9e580285bf660078fa7193d035978adbaf560eb5c36931a75",
+              "words": [
+                {
+                  "text": "A",
+                  "startSeconds": 125.894178,
+                  "endSeconds": 125.914178
+                },
+                {
+                  "text": "wave",
+                  "startSeconds": 126.014178,
+                  "endSeconds": 126.274178
+                },
+                {
+                  "text": "packet",
+                  "startSeconds": 126.354178,
+                  "endSeconds": 126.714178
+                },
+                {
+                  "text": "travels",
+                  "startSeconds": 126.794178,
+                  "endSeconds": 127.174178
+                },
+                {
+                  "text": "at",
+                  "startSeconds": 127.254178,
+                  "endSeconds": 127.294178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 127.334178,
+                  "endSeconds": 127.394178
+                },
+                {
+                  "text": "group",
+                  "startSeconds": 127.474178,
+                  "endSeconds": 127.654178
+                },
+                {
+                  "text": "velocity.",
+                  "startSeconds": 127.754178,
+                  "endSeconds": 128.294178
+                },
+                {
+                  "text": "Take",
+                  "startSeconds": 128.734178,
+                  "endSeconds": 128.914178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 128.974178,
+                  "endSeconds": 129.054178
+                },
+                {
+                  "text": "slope",
+                  "startSeconds": 129.134178,
+                  "endSeconds": 129.414178
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 129.474178,
+                  "endSeconds": 129.514178
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 129.594178,
+                  "endSeconds": 129.914178
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 129.994178,
+                  "endSeconds": 130.114178
+                },
+                {
+                  "text": "respect",
+                  "startSeconds": 130.194178,
+                  "endSeconds": 130.574178
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 130.634178,
+                  "endSeconds": 130.734178
+                },
+                {
+                  "text": "kay",
+                  "startSeconds": 130.814178,
+                  "endSeconds": 131.074178
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 131.254178,
+                  "endSeconds": 131.334178
+                },
+                {
+                  "text": "divide",
+                  "startSeconds": 131.394178,
+                  "endSeconds": 131.774178
+                },
+                {
+                  "text": "by",
+                  "startSeconds": 131.874178,
+                  "endSeconds": 131.974178
+                },
+                {
+                  "text": "aitch",
+                  "startSeconds": 132.154178,
+                  "endSeconds": 132.334178
+                },
+                {
+                  "text": "bar.",
+                  "startSeconds": 132.414178,
+                  "endSeconds": 132.614178
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 133.214178,
+                  "endSeconds": 133.294178
+                },
+                {
+                  "text": "chain",
+                  "startSeconds": 133.374178,
+                  "endSeconds": 133.594178
+                },
+                {
+                  "text": "rule",
+                  "startSeconds": 133.694178,
+                  "endSeconds": 133.894178
+                },
+                {
+                  "text": "brings",
+                  "startSeconds": 133.974178,
+                  "endSeconds": 134.234178
+                },
+                {
+                  "text": "down",
+                  "startSeconds": 134.314178,
+                  "endSeconds": 134.494178
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 134.554178,
+                  "endSeconds": 134.574178
+                },
+                {
+                  "text": "factor",
+                  "startSeconds": 134.654178,
+                  "endSeconds": 135.014178
+                },
+                {
+                  "text": "of",
+                  "startSeconds": 135.074178,
+                  "endSeconds": 135.114178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 135.174178,
+                  "endSeconds": 135.234178
+                },
+                {
+                  "text": "site",
+                  "startSeconds": 135.314178,
+                  "endSeconds": 135.534178
+                },
+                {
+                  "text": "spacing.",
+                  "startSeconds": 135.594178,
+                  "endSeconds": 136.034178
+                },
+                {
+                  "text": "Now",
+                  "startSeconds": 136.594178,
+                  "endSeconds": 136.734178
+                },
+                {
+                  "text": "read",
+                  "startSeconds": 136.854178,
+                  "endSeconds": 137.014178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 137.074178,
+                  "endSeconds": 137.134178
+                },
+                {
+                  "text": "slope",
+                  "startSeconds": 137.214178,
+                  "endSeconds": 137.494178
+                },
+                {
+                  "text": "on",
+                  "startSeconds": 137.574178,
+                  "endSeconds": 137.614178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 137.674178,
+                  "endSeconds": 137.734178
+                },
+                {
+                  "text": "plot.",
+                  "startSeconds": 137.774178,
+                  "endSeconds": 138.054178
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            4136,
+            4604
           ]
         },
         {
@@ -263,17 +2049,92 @@
             "It is negative.",
             "It is zero."
           ],
-          "startFrame": 4604,
-          "endFrame": 4996,
+          "startFrame": 4161,
+          "endFrame": 4525,
           "utterances": [
             {
               "id": "velocity.velocity-prompt",
               "text": "What is the group velocity at the zone edge, where q equals pi?",
-              "tts": "What is the group velocity at the zone edge, where cue equals pie?"
+              "startFrame": 4161,
+              "endFrame": 4285,
+              "speechStartSeconds": 138.787511,
+              "speechEndSeconds": 142.767511,
+              "sourceAudioSha256": "02fc92318d444d0288f7166e18f4d820e0ed1aed9c677178102b63fa3e2eb6d3",
+              "words": [
+                {
+                  "text": "What",
+                  "startSeconds": 138.787511,
+                  "endSeconds": 138.867511
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 138.927511,
+                  "endSeconds": 138.987511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 139.047511,
+                  "endSeconds": 139.107511
+                },
+                {
+                  "text": "group",
+                  "startSeconds": 139.147511,
+                  "endSeconds": 139.327511
+                },
+                {
+                  "text": "velocity",
+                  "startSeconds": 139.407511,
+                  "endSeconds": 139.927511
+                },
+                {
+                  "text": "at",
+                  "startSeconds": 140.107511,
+                  "endSeconds": 140.167511
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 140.227511,
+                  "endSeconds": 140.307511
+                },
+                {
+                  "text": "zone",
+                  "startSeconds": 140.367511,
+                  "endSeconds": 140.587511
+                },
+                {
+                  "text": "edge,",
+                  "startSeconds": 140.667511,
+                  "endSeconds": 140.807511
+                },
+                {
+                  "text": "where",
+                  "startSeconds": 141.227511,
+                  "endSeconds": 141.407511
+                },
+                {
+                  "text": "cue",
+                  "startSeconds": 141.487511,
+                  "endSeconds": 141.747511
+                },
+                {
+                  "text": "equals",
+                  "startSeconds": 141.987511,
+                  "endSeconds": 142.307511
+                },
+                {
+                  "text": "pie?",
+                  "startSeconds": 142.407511,
+                  "endSeconds": 142.767511
+                }
+              ]
             }
           ],
-          "holdStartFrame": 4756,
-          "holdEndFrame": 4996
+          "holdStartFrame": 4285,
+          "holdEndFrame": 4525,
+          "sourceFrameRange": [
+            4604,
+            4996
+          ]
         },
         {
           "key": "velocity-reveal",
@@ -284,21 +2145,181 @@
           ],
           "options": [],
           "visual": "physics/velocity.png",
-          "startFrame": 4996,
-          "endFrame": 5391,
+          "startFrame": 4525,
+          "endFrame": 4865,
           "utterances": [
             {
               "id": "velocity.velocity-reveal",
-              "text": "The group velocity is zero at the zone edge. The energy is highest there, while its slope is zero. The largest speed occurs halfway from the zone center to either edge."
+              "text": "The group velocity is zero at the zone edge. The energy is highest there, while its slope is zero. The largest speed occurs halfway from the zone center to either edge.",
+              "startFrame": 4525,
+              "endFrame": 4851,
+              "speechStartSeconds": 150.90835,
+              "speechEndSeconds": 161.46835,
+              "sourceAudioSha256": "ac3c6c70b4c6f861e89cce375a5d4f60274e55d7e595aa9a90cc40fb916ad437",
+              "words": [
+                {
+                  "text": "The",
+                  "startSeconds": 150.90835,
+                  "endSeconds": 150.98835
+                },
+                {
+                  "text": "group",
+                  "startSeconds": 151.04835,
+                  "endSeconds": 151.26835
+                },
+                {
+                  "text": "velocity",
+                  "startSeconds": 151.34835,
+                  "endSeconds": 151.86835
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 152.06835,
+                  "endSeconds": 152.10835
+                },
+                {
+                  "text": "zero",
+                  "startSeconds": 152.20835,
+                  "endSeconds": 152.56835
+                },
+                {
+                  "text": "at",
+                  "startSeconds": 152.72835,
+                  "endSeconds": 152.78835
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 152.82835,
+                  "endSeconds": 152.92835
+                },
+                {
+                  "text": "zone",
+                  "startSeconds": 152.98835,
+                  "endSeconds": 153.22835
+                },
+                {
+                  "text": "edge.",
+                  "startSeconds": 153.32835,
+                  "endSeconds": 153.48835
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 154.02835,
+                  "endSeconds": 154.12835
+                },
+                {
+                  "text": "energy",
+                  "startSeconds": 154.26835,
+                  "endSeconds": 154.58835
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 154.64835,
+                  "endSeconds": 154.70835
+                },
+                {
+                  "text": "highest",
+                  "startSeconds": 154.80835,
+                  "endSeconds": 155.14835
+                },
+                {
+                  "text": "there,",
+                  "startSeconds": 155.26835,
+                  "endSeconds": 155.46835
+                },
+                {
+                  "text": "while",
+                  "startSeconds": 155.78835,
+                  "endSeconds": 155.96835
+                },
+                {
+                  "text": "its",
+                  "startSeconds": 156.02835,
+                  "endSeconds": 156.12835
+                },
+                {
+                  "text": "slope",
+                  "startSeconds": 156.22835,
+                  "endSeconds": 156.54835
+                },
+                {
+                  "text": "is",
+                  "startSeconds": 156.74835,
+                  "endSeconds": 156.80835
+                },
+                {
+                  "text": "zero.",
+                  "startSeconds": 156.86835,
+                  "endSeconds": 157.18835
+                },
+                {
+                  "text": "The",
+                  "startSeconds": 157.68835,
+                  "endSeconds": 157.78835
+                },
+                {
+                  "text": "largest",
+                  "startSeconds": 157.88835,
+                  "endSeconds": 158.28835
+                },
+                {
+                  "text": "speed",
+                  "startSeconds": 158.34835,
+                  "endSeconds": 158.62835
+                },
+                {
+                  "text": "occurs",
+                  "startSeconds": 158.76835,
+                  "endSeconds": 159.06835
+                },
+                {
+                  "text": "halfway",
+                  "startSeconds": 159.16835,
+                  "endSeconds": 159.60835
+                },
+                {
+                  "text": "from",
+                  "startSeconds": 159.68835,
+                  "endSeconds": 159.80835
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 159.86835,
+                  "endSeconds": 159.94835
+                },
+                {
+                  "text": "zone",
+                  "startSeconds": 159.98835,
+                  "endSeconds": 160.20835
+                },
+                {
+                  "text": "center",
+                  "startSeconds": 160.28835,
+                  "endSeconds": 160.50835
+                },
+                {
+                  "text": "to",
+                  "startSeconds": 160.58835,
+                  "endSeconds": 160.66835
+                },
+                {
+                  "text": "either",
+                  "startSeconds": 160.82835,
+                  "endSeconds": 161.06835
+                },
+                {
+                  "text": "edge.",
+                  "startSeconds": 161.28835,
+                  "endSeconds": 161.46835
+                }
+              ]
             }
+          ],
+          "sourceFrameRange": [
+            4996,
+            5391
           ]
         }
-      ],
-      "startFrame": 4136,
-      "endFrame": 5391,
-      "sourceFrameRange": [
-        4136,
-        5391
       ]
     },
     {
@@ -307,6 +2328,12 @@
       "eyebrow": "Python lab",
       "chapter": "Test the model in Python",
       "visual": "physics/width.png",
+      "startFrame": 4865,
+      "endFrame": 5358,
+      "sourceFrameRange": [
+        5391,
+        5935
+      ],
       "beats": [
         {
           "key": "close",
@@ -314,216 +2341,585 @@
           "body": "Change t, compare the eigenvalues, then add second-neighbor hopping.",
           "equations": [],
           "options": [],
-          "startFrame": 5391,
-          "endFrame": 5935,
+          "startFrame": 4865,
+          "endFrame": 5358,
           "utterances": [
             {
               "id": "lab.close",
-              "text": "In the Python lab, build the finite ring Hamiltonian and compare its eigenvalues with the sampled cosine band. Then add second-neighbor hopping and look for a change in the band shape. To infer conductivity, you would also need band filling and scattering."
+              "text": "In the Python lab, build the finite ring Hamiltonian and compare its eigenvalues with the sampled cosine band. Then add second-neighbor hopping and look for a change in the band shape. To infer conductivity, you would also need band filling and scattering.",
+              "startFrame": 4865,
+              "endFrame": 5319,
+              "speechStartSeconds": 162.264178,
+              "speechEndSeconds": 177.144178,
+              "sourceAudioSha256": "0d6bf3dfb0fb95fa8a327248b30a24c7835b69b2813682ea7d11ab57468f9b7b",
+              "words": [
+                {
+                  "text": "In",
+                  "startSeconds": 162.264178,
+                  "endSeconds": 162.304178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 162.364178,
+                  "endSeconds": 162.424178
+                },
+                {
+                  "text": "Python",
+                  "startSeconds": 162.484178,
+                  "endSeconds": 162.864178
+                },
+                {
+                  "text": "lab,",
+                  "startSeconds": 162.944178,
+                  "endSeconds": 163.164178
+                },
+                {
+                  "text": "build",
+                  "startSeconds": 163.524178,
+                  "endSeconds": 163.744178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 163.844178,
+                  "endSeconds": 163.924178
+                },
+                {
+                  "text": "finite",
+                  "startSeconds": 163.984178,
+                  "endSeconds": 164.364178
+                },
+                {
+                  "text": "ring",
+                  "startSeconds": 164.444178,
+                  "endSeconds": 164.604178
+                },
+                {
+                  "text": "Hamiltonian",
+                  "startSeconds": 164.684178,
+                  "endSeconds": 165.384178
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 165.524178,
+                  "endSeconds": 165.584178
+                },
+                {
+                  "text": "compare",
+                  "startSeconds": 165.664178,
+                  "endSeconds": 166.024178
+                },
+                {
+                  "text": "its",
+                  "startSeconds": 166.064178,
+                  "endSeconds": 166.184178
+                },
+                {
+                  "text": "eigenvalues",
+                  "startSeconds": 166.284178,
+                  "endSeconds": 166.884178
+                },
+                {
+                  "text": "with",
+                  "startSeconds": 167.144178,
+                  "endSeconds": 167.244178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 167.304178,
+                  "endSeconds": 167.364178
+                },
+                {
+                  "text": "sampled",
+                  "startSeconds": 167.424178,
+                  "endSeconds": 167.784178
+                },
+                {
+                  "text": "cosine",
+                  "startSeconds": 167.864178,
+                  "endSeconds": 168.264178
+                },
+                {
+                  "text": "band.",
+                  "startSeconds": 168.344178,
+                  "endSeconds": 168.604178
+                },
+                {
+                  "text": "Then",
+                  "startSeconds": 169.104178,
+                  "endSeconds": 169.224178
+                },
+                {
+                  "text": "add",
+                  "startSeconds": 169.444178,
+                  "endSeconds": 169.544178
+                },
+                {
+                  "text": "second-neighbor",
+                  "startSeconds": 169.704178,
+                  "endSeconds": 170.264178
+                },
+                {
+                  "text": "hopping",
+                  "startSeconds": 170.304178,
+                  "endSeconds": 170.644178
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 170.784178,
+                  "endSeconds": 170.864178
+                },
+                {
+                  "text": "look",
+                  "startSeconds": 170.924178,
+                  "endSeconds": 171.064178
+                },
+                {
+                  "text": "for",
+                  "startSeconds": 171.144178,
+                  "endSeconds": 171.264178
+                },
+                {
+                  "text": "a",
+                  "startSeconds": 171.344178,
+                  "endSeconds": 171.364178
+                },
+                {
+                  "text": "change",
+                  "startSeconds": 171.444178,
+                  "endSeconds": 171.744178
+                },
+                {
+                  "text": "in",
+                  "startSeconds": 171.824178,
+                  "endSeconds": 171.864178
+                },
+                {
+                  "text": "the",
+                  "startSeconds": 171.904178,
+                  "endSeconds": 171.984178
+                },
+                {
+                  "text": "band",
+                  "startSeconds": 172.024178,
+                  "endSeconds": 172.224178
+                },
+                {
+                  "text": "shape.",
+                  "startSeconds": 172.324178,
+                  "endSeconds": 172.564178
+                },
+                {
+                  "text": "To",
+                  "startSeconds": 173.004178,
+                  "endSeconds": 173.104178
+                },
+                {
+                  "text": "infer",
+                  "startSeconds": 173.224178,
+                  "endSeconds": 173.484178
+                },
+                {
+                  "text": "conductivity,",
+                  "startSeconds": 173.604178,
+                  "endSeconds": 174.304178
+                },
+                {
+                  "text": "you",
+                  "startSeconds": 174.684178,
+                  "endSeconds": 174.764178
+                },
+                {
+                  "text": "would",
+                  "startSeconds": 174.804178,
+                  "endSeconds": 174.924178
+                },
+                {
+                  "text": "also",
+                  "startSeconds": 175.044178,
+                  "endSeconds": 175.304178
+                },
+                {
+                  "text": "need",
+                  "startSeconds": 175.404178,
+                  "endSeconds": 175.584178
+                },
+                {
+                  "text": "band",
+                  "startSeconds": 175.724178,
+                  "endSeconds": 175.984178
+                },
+                {
+                  "text": "filling",
+                  "startSeconds": 176.044178,
+                  "endSeconds": 176.364178
+                },
+                {
+                  "text": "and",
+                  "startSeconds": 176.484178,
+                  "endSeconds": 176.564178
+                },
+                {
+                  "text": "scattering.",
+                  "startSeconds": 176.644178,
+                  "endSeconds": 177.144178
+                }
+              ]
             }
           ],
-          "holdStartFrame": 5896,
-          "holdEndFrame": 5935
+          "holdStartFrame": 5319,
+          "holdEndFrame": 5358,
+          "sourceFrameRange": [
+            5391,
+            5935
+          ]
         }
-      ],
-      "startFrame": 5391,
-      "endFrame": 5935,
-      "sourceFrameRange": [
-        5391,
-        5935
       ]
     }
   ],
   "cues": [
     {
-      "text": "Start with a periodic chain of identical\nsites and one localized orbital on",
-      "startFrame": 0,
-      "endFrame": 152
+      "startFrame": 2,
+      "endFrame": 165,
+      "text": "Start with a periodic chain of identical sites\nand one localized orbital on each site.",
+      "utteranceId": "orbitals.intro",
+      "startSeconds": 0.082511,
+      "endSeconds": 5.497511
     },
     {
-      "text": "each site. The tight-binding model gives\nthat orbital an on-site energy and",
-      "startFrame": 152,
-      "endFrame": 294
+      "startFrame": 175,
+      "endFrame": 302,
+      "text": "The tight-binding model gives that orbital\nan on-site energy and connects",
+      "utteranceId": "orbitals.intro",
+      "startSeconds": 5.842511,
+      "endSeconds": 10.062511
     },
     {
-      "text": "connects neighboring sites through\nhopping. How does that one atomic level",
-      "startFrame": 294,
-      "endFrame": 425
+      "startFrame": 302,
+      "endFrame": 349,
+      "text": "neighboring sites through hopping.",
+      "utteranceId": "orbitals.intro",
+      "startSeconds": 10.062511,
+      "endSeconds": 11.637511
     },
     {
-      "text": "become a band?",
-      "startFrame": 425,
-      "endFrame": 494
+      "startFrame": 358,
+      "endFrame": 442,
+      "text": "How does that one atomic level become a\nband?",
+      "utteranceId": "orbitals.intro",
+      "startSeconds": 11.942511,
+      "endSeconds": 14.717511
     },
     {
-      "text": "What happens when the hopping t drops to\nzero? Decide what becomes of the",
-      "startFrame": 494,
-      "endFrame": 657
+      "startFrame": 459,
+      "endFrame": 539,
+      "text": "What happens when the hopping t drops to\nzero?",
+      "utteranceId": "orbitals.flat-prompt",
+      "startSeconds": 15.309178,
+      "endSeconds": 17.964178
     },
     {
-      "text": "band.",
-      "startFrame": 657,
-      "endFrame": 726
+      "startFrame": 552,
+      "endFrame": 601,
+      "text": "Decide what becomes of the band.",
+      "utteranceId": "orbitals.flat-prompt",
+      "startSeconds": 18.389178,
+      "endSeconds": 20.024178
     },
     {
-      "text": "The band becomes flat at the on-site\nenergy. Each localized orbital is an",
-      "startFrame": 966,
-      "endFrame": 1118
+      "startFrame": 843,
+      "endFrame": 923,
+      "text": "The band becomes flat at the on-site energy.",
+      "utteranceId": "orbitals.flat-reveal",
+      "startSeconds": 28.096684,
+      "endSeconds": 30.751684
     },
     {
-      "text": "eigenstate. The Bloch combinations are\nalso eigenstates, with that same",
-      "startFrame": 1118,
-      "endFrame": 1239
+      "startFrame": 935,
+      "endFrame": 1009,
+      "text": "Each localized orbital is an eigenstate.",
+      "utteranceId": "orbitals.flat-reveal",
+      "startSeconds": 31.176684,
+      "endSeconds": 33.631684
     },
     {
-      "text": "energy, because the chains of coefficients\nhave no coupling between sites.",
-      "startFrame": 1239,
-      "endFrame": 1370
+      "startFrame": 1020,
+      "endFrame": 1142,
+      "text": "The Bloch combinations are also eigenstates,\nwith that same energy,",
+      "utteranceId": "orbitals.flat-reveal",
+      "startSeconds": 33.996684,
+      "endSeconds": 38.071684
     },
     {
-      "text": "Now allow hopping. A Bloch state has the\nsame weight on each site, with a",
-      "startFrame": 1370,
-      "endFrame": 1544
+      "startFrame": 1148,
+      "endFrame": 1263,
+      "text": "because the chains of coefficients have no\ncoupling between sites.",
+      "utteranceId": "orbitals.flat-reveal",
+      "startSeconds": 38.276684,
+      "endSeconds": 42.091684
     },
     {
-      "text": "phase step q, equal to k times a. On a\nring of N sites, divide the",
-      "startFrame": 1544,
-      "endFrame": 1728
+      "startFrame": 1283,
+      "endFrame": 1317,
+      "text": "Now allow hopping.",
+      "utteranceId": "derive.phase",
+      "startSeconds": 42.772511,
+      "endSeconds": 43.887511
     },
     {
-      "text": "coefficients by the square root of N so\nthat their squared magnitudes sum to",
-      "startFrame": 1728,
-      "endFrame": 1891
+      "startFrame": 1329,
+      "endFrame": 1485,
+      "text": "A Bloch state has the same weight on each\nsite, with a phase step q, equal to",
+      "utteranceId": "derive.phase",
+      "startSeconds": 44.292511,
+      "endSeconds": 49.492511
     },
     {
-      "text": "one.",
-      "startFrame": 1891,
-      "endFrame": 1960
+      "startFrame": 1485,
+      "endFrame": 1518,
+      "text": "k times a.",
+      "utteranceId": "derive.phase",
+      "startSeconds": 49.492511,
+      "endSeconds": 50.587511
     },
     {
-      "text": "Project the Schrödinger equation onto one\nsite. Its two neighboring",
-      "startFrame": 1960,
-      "endFrame": 2081
+      "startFrame": 1534,
+      "endFrame": 1673,
+      "text": "On a ring of N sites, divide the\ncoefficients by the square root of N so",
+      "utteranceId": "derive.phase",
+      "startSeconds": 51.132511,
+      "endSeconds": 55.752511
     },
     {
-      "text": "coefficients bring in phase factors with\nopposite angles. Their sum is twice",
-      "startFrame": 2081,
-      "endFrame": 2223
+      "startFrame": 1673,
+      "endFrame": 1748,
+      "text": "that their squared magnitudes sum to one.",
+      "utteranceId": "derive.phase",
+      "startSeconds": 55.752511,
+      "endSeconds": 58.268345
     },
     {
-      "text": "the cosine of q. With hopping matrix\nelement minus t, the energy is epsilon",
-      "startFrame": 2223,
-      "endFrame": 2386
+      "startFrame": 1764,
+      "endFrame": 1852,
+      "text": "Project the Schrödinger equation onto one\nsite.",
+      "utteranceId": "derive.project",
+      "startSeconds": 58.809178,
+      "endSeconds": 61.744178
     },
     {
-      "text": "zero minus two t cosine q.",
-      "startFrame": 2386,
-      "endFrame": 2464
+      "startFrame": 1863,
+      "endFrame": 1996,
+      "text": "Its two neighboring coefficients bring in\nphase factors with opposite angles.",
+      "utteranceId": "derive.project",
+      "startSeconds": 62.089178,
+      "endSeconds": 66.524178
     },
     {
-      "text": "The notes also write the cosine term with\na plus sign. In that notation, beta",
-      "startFrame": 2464,
-      "endFrame": 2638
+      "startFrame": 2004,
+      "endFrame": 2080,
+      "text": "Their sum is twice the cosine of q.",
+      "utteranceId": "derive.project",
+      "startSeconds": 66.789178,
+      "endSeconds": 69.344178
     },
     {
-      "text": "is the signed matrix element. With beta\nequal to minus t, both forms give the",
-      "startFrame": 2638,
-      "endFrame": 2812
+      "startFrame": 2092,
+      "endFrame": 2263,
+      "text": "With hopping matrix element minus t, the\nenergy is epsilon zero minus two t",
+      "utteranceId": "derive.project",
+      "startSeconds": 69.729178,
+      "endSeconds": 75.429178
     },
     {
-      "text": "same band.",
-      "startFrame": 2812,
-      "endFrame": 2881
+      "startFrame": 2263,
+      "endFrame": 2293,
+      "text": "cosine q.",
+      "utteranceId": "derive.project",
+      "startSeconds": 75.429178,
+      "endSeconds": 76.431678
     },
     {
-      "text": "At q equal to zero, the energy is epsilon\nzero minus two t. At the zone edge,",
-      "startFrame": 2881,
-      "endFrame": 3076
+      "startFrame": 2308,
+      "endFrame": 2396,
+      "text": "The notes also write the cosine term with a\nplus sign.",
+      "utteranceId": "derive.signed",
+      "startSeconds": 76.932511,
+      "endSeconds": 79.867511
     },
     {
-      "text": "where q is plus or minus pi, the energy is\nepsilon zero plus two t. To find",
-      "startFrame": 3076,
-      "endFrame": 3271
+      "startFrame": 2404,
+      "endFrame": 2504,
+      "text": "In that notation, beta is the signed matrix\nelement.",
+      "utteranceId": "derive.signed",
+      "startSeconds": 80.132511,
+      "endSeconds": 83.467511
     },
     {
-      "text": "the width, subtract the bottom energy from\nthe top.",
-      "startFrame": 3271,
-      "endFrame": 3381
+      "startFrame": 2512,
+      "endFrame": 2623,
+      "text": "With beta equal to minus t, both forms give\nthe same band.",
+      "utteranceId": "derive.signed",
+      "startSeconds": 83.732511,
+      "endSeconds": 87.428345
     },
     {
-      "text": "If the hopping doubles while the on-site\nenergy stays fixed, what happens to",
-      "startFrame": 3381,
-      "endFrame": 3533
+      "startFrame": 2639,
+      "endFrame": 2778,
+      "text": "At q equal to zero, the energy is epsilon\nzero minus two t.",
+      "utteranceId": "width.edges",
+      "startSeconds": 87.982511,
+      "endSeconds": 92.597511
     },
     {
-      "text": "the bandwidth?",
-      "startFrame": 3533,
-      "endFrame": 3602
+      "startFrame": 2795,
+      "endFrame": 2942,
+      "text": "At the zone edge, where q is plus or minus\npi, the energy is epsilon zero",
+      "utteranceId": "width.edges",
+      "startSeconds": 93.162511,
+      "endSeconds": 98.077511
     },
     {
-      "text": "The bandwidth is four t, so it doubles.\nDoubling the hopping lowers the",
-      "startFrame": 3842,
-      "endFrame": 3994
+      "startFrame": 2946,
+      "endFrame": 2972,
+      "text": "plus two t.",
+      "utteranceId": "width.edges",
+      "startSeconds": 98.202511,
+      "endSeconds": 99.017511
     },
     {
-      "text": "minimum and raises the maximum. The band\ncenter stays at epsilon zero.",
-      "startFrame": 3994,
-      "endFrame": 4136
+      "startFrame": 2983,
+      "endFrame": 3075,
+      "text": "To find the width, subtract the bottom\nenergy from the top.",
+      "utteranceId": "width.edges",
+      "startSeconds": 99.442511,
+      "endSeconds": 102.505011
     },
     {
-      "text": "A wave packet travels at the group\nvelocity. Take the slope of energy with",
-      "startFrame": 4136,
-      "endFrame": 4299
+      "startFrame": 3092,
+      "endFrame": 3234,
+      "text": "If the hopping doubles while the on-site energy\nstays fixed, what happens to the bandwidth?",
+      "utteranceId": "width.width-prompt",
+      "startSeconds": 103.052511,
+      "endSeconds": 107.795011
     },
     {
-      "text": "respect to k and divide by h bar. The\nchain rule brings down a factor of the",
-      "startFrame": 4299,
-      "endFrame": 4494
+      "startFrame": 3475,
+      "endFrame": 3556,
+      "text": "The bandwidth is four t, so it doubles.",
+      "utteranceId": "width.width-reveal",
+      "startSeconds": 115.830017,
+      "endSeconds": 118.545017
     },
     {
-      "text": "site spacing. Now read the slope on the\nplot.",
-      "startFrame": 4494,
-      "endFrame": 4604
+      "startFrame": 3570,
+      "endFrame": 3671,
+      "text": "Doubling the hopping lowers the minimum and\nraises the maximum.",
+      "utteranceId": "width.width-reveal",
+      "startSeconds": 119.010017,
+      "endSeconds": 122.365017
     },
     {
-      "text": "What is the group velocity at the zone\nedge, where q equals pi?",
-      "startFrame": 4604,
-      "endFrame": 4756
+      "startFrame": 3683,
+      "endFrame": 3758,
+      "text": "The band center stays at epsilon zero.",
+      "utteranceId": "width.width-reveal",
+      "startSeconds": 122.770017,
+      "endSeconds": 125.279184
     },
     {
-      "text": "The group velocity is zero at the zone\nedge. The energy is highest there,",
-      "startFrame": 4996,
-      "endFrame": 5159
+      "startFrame": 3775,
+      "endFrame": 3852,
+      "text": "A wave packet travels at the group velocity.",
+      "utteranceId": "velocity.slope",
+      "startSeconds": 125.849178,
+      "endSeconds": 128.404178
     },
     {
-      "text": "while its slope is zero. The largest speed\noccurs halfway from the zone center",
-      "startFrame": 5159,
-      "endFrame": 5322
+      "startFrame": 3861,
+      "endFrame": 3982,
+      "text": "Take the slope of energy with respect to k\nand divide by h bar.",
+      "utteranceId": "velocity.slope",
+      "startSeconds": 128.689178,
+      "endSeconds": 132.724178
     },
     {
-      "text": "to either edge.",
-      "startFrame": 5322,
-      "endFrame": 5391
+      "startFrame": 3995,
+      "endFrame": 4084,
+      "text": "The chain rule brings down a factor of the\nsite spacing.",
+      "utteranceId": "velocity.slope",
+      "startSeconds": 133.169178,
+      "endSeconds": 136.144178
     },
     {
+      "startFrame": 4096,
+      "endFrame": 4145,
+      "text": "Now read the slope on the plot.",
+      "utteranceId": "velocity.slope",
+      "startSeconds": 136.549178,
+      "endSeconds": 138.164178
+    },
+    {
+      "startFrame": 4162,
+      "endFrame": 4285,
+      "text": "What is the group velocity at the zone edge,\nwhere q equals pi?",
+      "utteranceId": "velocity.velocity-prompt",
+      "startSeconds": 138.742511,
+      "endSeconds": 142.831678
+    },
+    {
+      "startFrame": 4526,
+      "endFrame": 4608,
+      "text": "The group velocity is zero at the zone edge.",
+      "utteranceId": "velocity.velocity-reveal",
+      "startSeconds": 150.86335,
+      "endSeconds": 153.59835
+    },
+    {
+      "startFrame": 4620,
+      "endFrame": 4719,
+      "text": "The energy is highest there, while its slope\nis zero.",
+      "utteranceId": "velocity.velocity-reveal",
+      "startSeconds": 153.98335,
+      "endSeconds": 157.29835
+    },
+    {
+      "startFrame": 4729,
+      "endFrame": 4847,
+      "text": "The largest speed occurs halfway from the\nzone center to either edge.",
+      "utteranceId": "velocity.velocity-reveal",
+      "startSeconds": 157.64335,
+      "endSeconds": 161.57835
+    },
+    {
+      "startFrame": 4867,
+      "endFrame": 4987,
       "text": "In the Python lab, build the finite ring\nHamiltonian and compare its",
-      "startFrame": 5391,
-      "endFrame": 5533
+      "utteranceId": "lab.close",
+      "startSeconds": 162.219178,
+      "endSeconds": 166.239178
     },
     {
-      "text": "eigenvalues with the sampled cosine band.\nThen add second-neighbor hopping and",
-      "startFrame": 5533,
-      "endFrame": 5664
+      "startFrame": 4987,
+      "endFrame": 5061,
+      "text": "eigenvalues with the sampled cosine band.",
+      "utteranceId": "lab.close",
+      "startSeconds": 166.239178,
+      "endSeconds": 168.714178
     },
     {
-      "text": "look for a change in the band shape. To\ninfer conductivity, you would also",
-      "startFrame": 5664,
-      "endFrame": 5827
+      "startFrame": 5072,
+      "endFrame": 5180,
+      "text": "Then add second-neighbor hopping and look\nfor a change in the band shape.",
+      "utteranceId": "lab.close",
+      "startSeconds": 169.059178,
+      "endSeconds": 172.674178
     },
     {
-      "text": "need band filling and scattering.",
-      "startFrame": 5827,
-      "endFrame": 5896
+      "startFrame": 5189,
+      "endFrame": 5318,
+      "text": "To infer conductivity, you would also need\nband filling and scattering.",
+      "utteranceId": "lab.close",
+      "startSeconds": 172.959178,
+      "endSeconds": 177.254178
     }
   ],
   "chapters": [
@@ -531,31 +2927,31 @@
       "id": "orbitals",
       "title": "The Tight-Binding Model",
       "startFrame": 0,
-      "endFrame": 1370
+      "endFrame": 1281
     },
     {
       "id": "derive",
       "title": "Derive the cosine band",
-      "startFrame": 1370,
-      "endFrame": 2881
+      "startFrame": 1281,
+      "endFrame": 2637
     },
     {
       "id": "width",
       "title": "Read the width",
-      "startFrame": 2881,
-      "endFrame": 4136
+      "startFrame": 2637,
+      "endFrame": 3773
     },
     {
       "id": "velocity",
       "title": "Read the velocity",
-      "startFrame": 4136,
-      "endFrame": 5391
+      "startFrame": 3773,
+      "endFrame": 4865
     },
     {
       "id": "lab",
       "title": "Test the model in Python",
-      "startFrame": 5391,
-      "endFrame": 5935
+      "startFrame": 4865,
+      "endFrame": 5358
     }
   ],
   "questions": [
@@ -569,10 +2965,10 @@
       ],
       "answerIndex": 0,
       "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
-      "promptFrame": 494,
-      "holdStartFrame": 726,
-      "holdEndFrame": 966,
-      "revealFrame": 966,
+      "promptFrame": 458,
+      "holdStartFrame": 602,
+      "holdEndFrame": 842,
+      "revealFrame": 842,
       "reviewFrame": 0
     },
     {
@@ -585,11 +2981,11 @@
       ],
       "answerIndex": 1,
       "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
-      "promptFrame": 3381,
-      "holdStartFrame": 3602,
-      "holdEndFrame": 3842,
-      "revealFrame": 3842,
-      "reviewFrame": 2881
+      "promptFrame": 3090,
+      "holdStartFrame": 3234,
+      "holdEndFrame": 3474,
+      "revealFrame": 3474,
+      "reviewFrame": 2637
     },
     {
       "id": "edge-velocity",
@@ -601,16 +2997,95 @@
       ],
       "answerIndex": 2,
       "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
-      "promptFrame": 4604,
-      "holdStartFrame": 4756,
-      "holdEndFrame": 4996,
-      "revealFrame": 4996,
-      "reviewFrame": 4136
+      "promptFrame": 4161,
+      "holdStartFrame": 4285,
+      "holdEndFrame": 4525,
+      "revealFrame": 4525,
+      "reviewFrame": 3773
     }
   ],
-  "totalFrames": 5935,
-  "timingMode": "captioned-visual-reading-intervals",
-  "captionAlignment": "Editorial reading intervals for the on-screen text",
-  "labFrame": 5391,
-  "summaryFrame": 5391
+  "summaryFrame": 4865,
+  "labFrame": 4865,
+  "narrationReview": {
+    "method": "Local Wav2Vec2 CTC, independently screened with local Whisper",
+    "listeningReview": "not performed",
+    "alignmentModelSHA256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+    "whisperRevision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "utterances": [
+      {
+        "id": "orbitals.intro",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "orbitals.flat-prompt",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "orbitals.flat-reveal",
+        "wordErrorRate": 0.0286,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "derive.phase",
+        "wordErrorRate": 0.087,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "derive.project",
+        "wordErrorRate": 0.0698,
+        "lowConfidenceWordCount": 1
+      },
+      {
+        "id": "derive.signed",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "width.edges",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "width.width-prompt",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "width.width-reveal",
+        "wordErrorRate": 0.12,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "velocity.slope",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 1
+      },
+      {
+        "id": "velocity.velocity-prompt",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "velocity.velocity-reveal",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      },
+      {
+        "id": "lab.close",
+        "wordErrorRate": 0.0,
+        "lowConfidenceWordCount": 0
+      }
+    ]
+  },
+  "audio": {
+    "sampleRate": 48000,
+    "channels": 1,
+    "sampleCount": 8572800,
+    "integratedLUFS": -17.01,
+    "truePeakDBTP": -2.0,
+    "sha256": "0e49493d59126f5b8fb792d87ed071e2fdf6571599b1cc30ea1821ea258da591",
+    "speechEQ": ""
+  }
 }

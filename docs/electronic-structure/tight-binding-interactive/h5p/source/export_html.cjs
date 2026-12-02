@@ -10,6 +10,8 @@ async function main() {
   }
   const outputDir = dirname(resolve(output));
   const lecture = JSON.parse(await readFile(join(outputDir, '..', 'assets', 'lecture.json'), 'utf8'));
+  if (!/^[0-9a-f]{12}$/.test(lecture.h5p.assetVersion)) throw new Error('Missing the generated H5P asset version.');
+  const version = '?v=' + lecture.h5p.assetVersion;
   const requireLumi = createRequire(join(resolve(lumiRoot), 'package.json'));
   const {H5PConfig, fsImplementations} = requireLumi('@lumieducation/h5p-server');
   const {default: HtmlExporter} = requireLumi('@lumieducation/h5p-html-exporter/build/HtmlExporter.js');
@@ -59,9 +61,9 @@ async function main() {
       '  <meta charset="utf-8">\n' +
       '  <meta name="viewport" content="width=device-width, initial-scale=1">\n' +
       '  <title>The tight-binding model · Watch &amp; Question</title>\n' +
-      '  <link rel="stylesheet" href="player-runtime.css">\n' +
-      '  <script src="player-runtime.js" defer></script>\n' +
-      '  <script src="player-bridge.js" defer></script>\n' +
+      '  <link rel="stylesheet" href="player-runtime.css' + version + '">\n' +
+      '  <script src="player-runtime.js' + version + '" defer></script>\n' +
+      '  <script src="player-bridge.js' + version + '" defer></script>\n' +
       '</head>\n' +
       '<body>\n' +
       '  <div class="h5p-content" data-content-id="' + contentId + '" data-captions-start-off="' + captionsStartOff + '"></div>\n' +

@@ -17,12 +17,13 @@
     "H5P.MultiChoice-1.16": 27,
     "H5P.Summary-1.10": 32
   },
-  "activitySHA256": "c08e10de152da02c421d9e94ff63daf2f14890f0643a8ca260c3a446db1c820c",
-  "videoURL": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding.mp4",
-  "videoSHA256": "de82ae176faeea239aaf1cae546db85da332bcce65c9d560fb330c01a46e6153",
-  "captionSHA256": "4f61e0d7973e0e97233111be09520784eb9362d71eef880209d5ac2dc5a4fe5f",
-  "timelineSHA256": "422ff032be1b1fea11bfce54423ebd60d2af78ebe83b16c41e14c9d84b476497",
+  "activitySHA256": "a653871e1344c9535d0b252eb53dea04fc6b7df7615f788be8e1c198f83ccebf",
+  "assetVersion": "a8e511b2b33f",
+  "videoURL": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding-jett.mp4",
+  "videoSHA256": "c45b7347a05e9daf1bb96bca1d15fd641fff54c0d32f50746f6696252bf6e9aa",
+  "captionSHA256": "c8af6c0f000a72623089e5faeebe7ac84e7442dcdd3e7e22738976d600e51632",
+  "timelineSHA256": "61c5431a25dc96f628d9e0459bcdddc33b4f49fd5f3616508acc2ff976c33186",
   "fps": 30,
-  "totalFrames": 5935,
-  "summaryFrame": 5391
+  "totalFrames": 5358,
+  "summaryFrame": 4865
 }
