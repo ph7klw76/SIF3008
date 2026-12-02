@@ -23,7 +23,6 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 
 ### Bands and periodic potentials
 
-- [Interactive band folding and density of states](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/) · [Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
 - [Nearly free-electron model](electronic-structure/nearly-free-electron-model.md)
 - [Kronig–Penney model](electronic-structure/kronig-penney-model.md)
 - [Deriving the Kronig–Penney delta-comb model](electronic-structure/kronig-penney-delta-comb-derivation.md)
@@ -31,6 +30,8 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 - [Reciprocal space and density of states](electronic-structure/reciprocal-space-and-density-of-states.md)
 - [Reciprocal-space code walkthrough](electronic-structure/reciprocal-space-code-walkthrough.md)
 - [Band folding](electronic-structure/band-folding.md)
+  - [Interactive band folding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/)
+  - [Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
 - [Band-folding code walkthrough](electronic-structure/band-folding-code-walkthrough.md)
 - [Tight-binding model](electronic-structure/tight-binding-model.md)
 - [Tight-binding Python example](electronic-structure/tight-binding-python-example.md)
