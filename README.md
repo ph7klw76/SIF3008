@@ -53,9 +53,9 @@ How does a metal respond when an electric field switches on, and why do only ele
 
 When the exchange coupling changes sign, which of two spin states has the lower energy? Predict the level ordering, then use the model and Python lab to test it.
 
-[Interactive lesson source](docs/magnetism/exchange-interaction-interactive/index.html) · [Derivations](docs/magnetism/exchange-interaction-interactive/notes.html) · [Download the Python notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
+[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb)
 
-The local preview serves the lesson and browser Python lab under `/SIF3008/docs/magnetism/exchange-interaction-interactive/`. Public deployment is pending.
+[Interactive lesson source](docs/magnetism/exchange-interaction-interactive/index.html) · [Derivations](docs/magnetism/exchange-interaction-interactive/notes.html) · [Download the Python notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
 
 - Use the exchange Hamiltonian to predict the singlet and triplet energies and degeneracies.
 - Explain how a product state with opposite spin projections combines the singlet and one triplet state.
