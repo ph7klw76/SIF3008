@@ -1,0 +1,105 @@
+.watch__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13.5rem, 0.36fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+}
+
+.watch__player {
+  min-width: 0;
+}
+
+.watch__frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #111b2a;
+}
+
+.watch__chapters {
+  display: block;
+}
+
+.watch__chapters h3 {
+  margin: 0 0 0.3rem;
+}
+
+.watch__duration,
+.watch__status {
+  margin: 0.45rem 0;
+  font-size: 0.9rem;
+}
+
+.watch__chapter-list,
+.watch__actions,
+.watch__transcript-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.watch__chapter-list a {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.56rem 0.18rem;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.watch__chapter-list a:hover,
+.watch__chapter-list a:focus-visible {
+  text-decoration: underline;
+}
+
+.watch__time {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+
+.watch__actions {
+  display: flex;
+  gap: 0.2rem 1.2rem;
+  flex-wrap: wrap;
+  margin: 0.75rem 0;
+}
+
+.watch__actions a,
+.watch__transcript summary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+}
+
+.watch__transcript {
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.watch__transcript summary {
+  display: list-item;
+  min-height: auto;
+  padding: 0.6rem 0;
+  cursor: pointer;
+}
+
+.watch__transcript-list {
+  padding-bottom: 0.6rem;
+}
+
+.watch__transcript-list li {
+  display: grid;
+  grid-template-columns: 3.15rem minmax(0, 1fr);
+  gap: 0.5rem;
+  align-items: baseline;
+  margin: 0.55rem 0;
+}
+
+@media (max-width: 51rem) {
+  .watch__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

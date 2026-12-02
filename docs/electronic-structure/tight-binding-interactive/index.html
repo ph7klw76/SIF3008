@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build an electronic band from localized atomic orbitals in this SIF3008 lecture, tight-binding explorer, and browser Python lab.">
+  <title>Tight binding · SIF3008 Condensed Matter Physics</title>
+  <link rel="stylesheet" href="assets/lesson.css">
+  <link rel="stylesheet" href="assets/watch.css">
+  <script type="module" src="assets/watch.js"></script>
+  <script type="module" src="assets/explorer.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../../">SIF3008 <span>Condensed Matter Physics</span></a>
+      <nav aria-label="Lesson">
+        <a href="#watch">Watch &amp; Question</a>
+        <a href="#explore">Model explorer</a>
+        <a href="#lab">Python lab</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <div class="wrap">
+        <p class="eyebrow">Electronic structure and transport</p>
+        <h1>Tight binding</h1>
+        <p class="lead">How does an atomic energy level become a band when an electron can hop between neighboring sites?</p>
+        <p class="prediction">Before you play, predict what happens to the bandwidth when the hopping doubles.</p>
+      </div>
+    </section>
+    <section class="wrap section" id="watch" aria-labelledby="watch-title">
+      <h2 id="watch-title">Watch &amp; Question</h2>
+      <div data-watch-player></div>
+      <noscript><p>Enable JavaScript for the timed questions. You can also <a href="media/tight-binding.mp4">watch the lecture</a>.</p></noscript>
+    </section>
+    <section class="wrap section" id="explore" aria-labelledby="explorer-title">
+      <h2 id="explorer-title">Model explorer</h2>
+      <p>Change the hopping, then look for changes in the band's width and slope. The chain has one orthonormal orbital at each site, uniform spacing and periodic boundaries. Energy is in eV, spacing is in ångströms, and <var>q</var> = <var>ka</var> is dimensionless.</p>
+      <div class="explorer">
+        <form class="controls" aria-label="Tight-binding parameters">
+          <div class="slider">
+            <label for="hopping">Nearest-neighbor hopping <var>t</var></label><output for="hopping" id="hopping-value">1.00 eV</output>
+            <input id="hopping" name="hopping" type="range" min="0" max="2" step=".05" value="1">
+          </div>
+          <div class="slider">
+            <label for="onsite">On-site energy ε<sub>0</sub></label><output for="onsite" id="onsite-value">0.00 eV</output>
+            <input id="onsite" name="onsite" type="range" min="-2" max="2" step=".05" value="0">
+          </div>
+          <div class="slider">
+            <label for="wavevector">Selected wavevector <var>q</var>/π</label><output for="wavevector" id="wavevector-value">0.50</output>
+            <input id="wavevector" name="wavevector" type="range" min="-1" max="1" step=".01" value=".5">
+          </div>
+          <details class="extension">
+            <summary>Change the spacing or add a second hop</summary>
+            <div class="slider">
+              <label for="spacing">Site spacing <var>a</var></label><output for="spacing" id="spacing-value">1.00 Å</output>
+              <input id="spacing" name="spacing" type="range" min=".5" max="5" step=".1" value="1">
+            </div>
+            <div class="slider">
+              <label for="second-hop">Second-neighbor hopping <var>t</var><sub>2</sub></label><output for="second-hop" id="second-hop-value">0.00 eV</output>
+              <input id="second-hop" name="second-hop" type="range" min="-.7" max=".7" step=".05" value="0">
+            </div>
+          </details>
+          <div class="presets">
+            <button type="button" data-preset="atomic">Isolated sites</button>
+            <button type="button" data-preset="double">Double the hopping</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+        <figure class="plot">
+          <canvas id="dispersion" aria-label="Tight-binding energy dispersion across the first Brillouin zone" role="img">The selected energy, velocity and span appear below.</canvas>
+          <figcaption>Energy versus <var>q</var> = <var>ka</var>. The dashed line marks ε<sub>0</sub>.</figcaption>
+          <dl class="readings" aria-live="polite" aria-atomic="true">
+            <div><dt>Bandwidth</dt><dd id="bandwidth">4.00 eV</dd></div>
+            <div><dt>Selected energy</dt><dd id="energy">0.00 eV</dd></div>
+            <div><dt>Group velocity</dt><dd id="velocity">303,853 m/s</dd></div>
+          </dl>
+        </figure>
+      </div>
+      <p>Try a nonzero ε<sub>0</sub> with <var>t</var><sub>2</sub> = 0. Which readouts change? Move the selected wavevector to the zone edge and compare its velocity with the velocity at <var>q</var> = π/2.</p>
+      <details class="reasoning">
+        <summary>Check your reasoning</summary>
+        <p>Changing ε<sub>0</sub> shifts every energy by the same amount. The bandwidth and derivative stay fixed. For nearest-neighbor hopping the velocity is zero at the edge and reaches its greatest magnitude at <var>q</var> = ±π/2.</p>
+      </details>
+    </section>
+    <section class="wrap section" id="lab" aria-labelledby="lab-title">
+      <h2 id="lab-title">Python lab</h2>
+      <p>Diagonalize a finite ring Hamiltonian and compare its eigenvalues with the Bloch dispersion. Then add a second-neighbor hop and test whether the curvature at the zone center can reverse.</p>
+      <div class="actions">
+        <a class="primary" href="python/lab/index.html?path=tight-binding-lab.ipynb">Launch the Python lab</a>
+        <a href="lab/tight-binding-lab.ipynb" download>Download the notebook</a>
+      </div>
+      <p class="muted">First launch downloads the browser kernel. Choose <strong>Python (Pyodide)</strong> if prompted. Download a copy to keep your work.</p>
+    </section>
+    <section class="wrap section notes" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">From localized orbitals to a band</h2>
+      <p>In an orthonormal basis of <var>N</var> sites, a normalized Bloch state's amplitude on site <var>n</var> is exp(<var>iqn</var>)/√<var>N</var>. The amplitude from each nearest neighbor is multiplied by −<var>t</var>. Relative to the amplitude on site <var>n</var>, those terms contribute factors exp(<var>iq</var>) and exp(−<var>iq</var>).</p>
+      <p class="equation"><var>E</var>(<var>q</var>) = ε<sub>0</sub> − 2<var>t</var> cos(<var>q</var>) − 2<var>t</var><sub>2</sub> cos(2<var>q</var>)</p>
+      <p>For nearest-neighbor hopping alone, the bandwidth is 4<var>t</var>. Group velocity is the slope with respect to <var>k</var> divided by ℏ, or (<var>a</var>/ℏ) d<var>E</var>/d<var>q</var> with consistent units. Bandwidth and group velocity describe the single-particle band. Electrical conductivity also depends on band occupation and scattering.</p>
+      <details class="reasoning">
+        <summary>Transfer question about band curvature</summary>
+        <p>Set <var>t</var> = 1 eV and change <var>t</var><sub>2</sub> from 0 to −0.4 eV. Where does the zone-center curvature vanish?</p>
+        <p>The curvature there is 2<var>t</var> + 8<var>t</var><sub>2</sub> in eV. It vanishes at <var>t</var><sub>2</sub> = −0.25 eV. Below that threshold, <var>q</var> = 0 is a local maximum with two neighboring minima.</p>
+      </details>
+      <p><a href="../../../Tight.html">Read the SIF3008 lecture notes</a> · <a href="https://github.com/ph7klw76/SIF3008/tree/main/docs/electronic-structure/tight-binding-interactive">Lesson source</a></p>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="../../../">SIF3008 course homepage</a></div></footer>
+</body>
+</html>

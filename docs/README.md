@@ -34,6 +34,7 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
   - [Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
 - [Band-folding code walkthrough](electronic-structure/band-folding-code-walkthrough.md)
 - [Tight-binding model](electronic-structure/tight-binding-model.md)
+  - [Interactive tight-binding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/) · [Lesson source](https://github.com/ph7klw76/SIF3008/tree/main/docs/electronic-structure/tight-binding-interactive)
 - [Tight-binding Python example](electronic-structure/tight-binding-python-example.md)
 - [Bloch dynamics](electronic-structure/bloch-dynamics.md)
 - [Quantum tunnelling](electronic-structure/quantum-tunnelling.md)

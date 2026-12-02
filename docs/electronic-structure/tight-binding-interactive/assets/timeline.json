@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "title": "The Tight-Binding Model",
+  "course": "SIF3008 · Electronic Structure",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sources": [
+    {
+      "label": "Kai Lin Woon · Tight Binding Model",
+      "url": "https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/tight-binding-model.md",
+      "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "orbitals",
+      "title": "From sites to states",
+      "eyebrow": "The lattice",
+      "chapter": "From sites to states",
+      "visual": "physics/chain.png",
+      "beats": [
+        {
+          "key": "intro",
+          "heading": "How does one atomic level become a band?",
+          "body": "One orbital per site. Identical sites. Nearest-neighbor hopping.",
+          "equations": [],
+          "options": [],
+          "startFrame": 0,
+          "endFrame": 494,
+          "utterances": [
+            {
+              "id": "orbitals.intro",
+              "text": "Start with a periodic chain of identical sites and one localized orbital on each site. The tight-binding model gives that orbital an on-site energy and connects neighboring sites through hopping. How does that one atomic level become a band?"
+            }
+          ]
+        },
+        {
+          "key": "flat-prompt",
+          "heading": "What happens when the hopping t drops to zero?",
+          "body": "Predict before you continue.",
+          "equations": [],
+          "options": [
+            "The band is flat at ε₀.",
+            "Its width stays the same.",
+            "It splits into two bands."
+          ],
+          "startFrame": 494,
+          "endFrame": 966,
+          "utterances": [
+            {
+              "id": "orbitals.flat-prompt",
+              "text": "What happens when the hopping t drops to zero? Decide what becomes of the band.",
+              "tts": "What happens when the hopping tee drops to zero? Decide what becomes of the band."
+            }
+          ],
+          "holdStartFrame": 726,
+          "holdEndFrame": 966
+        },
+        {
+          "key": "flat-reveal",
+          "heading": "Without hopping, every state has the same energy",
+          "body": "The localized site orbitals are eigenstates. Bloch combinations have the same energy.",
+          "equations": [
+            "E = ε₀"
+          ],
+          "options": [],
+          "visual": "physics/flat.png",
+          "startFrame": 966,
+          "endFrame": 1370,
+          "utterances": [
+            {
+              "id": "orbitals.flat-reveal",
+              "text": "The band becomes flat at the on-site energy. Each localized orbital is an eigenstate. The Bloch combinations are also eigenstates, with that same energy, because the chains of coefficients have no coupling between sites."
+            }
+          ]
+        }
+      ],
+      "startFrame": 0,
+      "endFrame": 1370,
+      "sourceFrameRange": [
+        0,
+        1370
+      ]
+    },
+    {
+      "id": "derive",
+      "title": "Derive the cosine band",
+      "eyebrow": "The Bloch phase",
+      "chapter": "Derive the cosine band",
+      "visual": "physics/phases.png",
+      "beats": [
+        {
+          "key": "phase",
+          "heading": "Neighbor coefficients differ by a phase",
+          "body": "Use q = ka and one orthonormal orbital per site on a periodic ring of N sites.",
+          "equations": [
+            "cₘ = exp(i m q) / √N"
+          ],
+          "options": [],
+          "startFrame": 1370,
+          "endFrame": 1960,
+          "utterances": [
+            {
+              "id": "derive.phase",
+              "text": "Now allow hopping. A Bloch state has the same weight on each site, with a phase step q, equal to k times a. On a ring of N sites, divide the coefficients by the square root of N so that their squared magnitudes sum to one.",
+              "tts": "Now allow hopping. A Block state has the same weight on each site, with a phase step cue, equal to kay times ay. On a ring of en sites, divide the coefficients by the square root of en so that their squared magnitudes sum to one."
+            }
+          ]
+        },
+        {
+          "key": "project",
+          "heading": "Project onto one site",
+          "body": "Here t ≥ 0 and each nearest-neighbor matrix element is −t.",
+          "equations": [
+            "E cₘ = ε₀ cₘ − t(cₘ₋₁ + cₘ₊₁)",
+            "E(q) = ε₀ − 2t cos q"
+          ],
+          "options": [],
+          "startFrame": 1960,
+          "endFrame": 2464,
+          "utterances": [
+            {
+              "id": "derive.project",
+              "text": "Project the Schrödinger equation onto one site. Its two neighboring coefficients bring in phase factors with opposite angles. Their sum is twice the cosine of q. With hopping matrix element minus t, the energy is epsilon zero minus two t cosine q.",
+              "tts": "Project the Shroedinger equation onto one site. Its two neighboring coefficients bring in phase factors with opposite angles. Their sum is twice the cosine of cue. With hopping matrix element minus tee, the energy is epsilon zero minus two tee cosine cue."
+            }
+          ]
+        },
+        {
+          "key": "signed",
+          "heading": "Keep the hopping sign explicit",
+          "body": "β is the signed matrix element. The course sets β = −t, with t ≥ 0.",
+          "equations": [
+            "E(q) = ε₀ + 2β cos q"
+          ],
+          "options": [],
+          "visual": "physics/band.png",
+          "startFrame": 2464,
+          "endFrame": 2881,
+          "utterances": [
+            {
+              "id": "derive.signed",
+              "text": "The notes also write the cosine term with a plus sign. In that notation, beta is the signed matrix element. With beta equal to minus t, both forms give the same band.",
+              "tts": "The notes also write the cosine term with a plus sign. In that notation, bayta is the signed matrix element. With bayta equal to minus tee, both forms give the same band."
+            }
+          ]
+        }
+      ],
+      "startFrame": 1370,
+      "endFrame": 2881,
+      "sourceFrameRange": [
+        1370,
+        2881
+      ]
+    },
+    {
+      "id": "width",
+      "title": "Read the width",
+      "eyebrow": "Band edges",
+      "chapter": "Read the width",
+      "visual": "physics/band.png",
+      "beats": [
+        {
+          "key": "edges",
+          "heading": "The band runs from ε₀ − 2t to ε₀ + 2t",
+          "body": "The bottom is at q = 0. The top is at q = ±π, the zone edge.",
+          "equations": [
+            "W = Eₘₐₓ − Eₘᵢₙ"
+          ],
+          "options": [],
+          "startFrame": 2881,
+          "endFrame": 3381,
+          "utterances": [
+            {
+              "id": "width.edges",
+              "text": "At q equal to zero, the energy is epsilon zero minus two t. At the zone edge, where q is plus or minus pi, the energy is epsilon zero plus two t. To find the width, subtract the bottom energy from the top.",
+              "tts": "At cue equal to zero, the energy is epsilon zero minus two tee. At the zone edge, where cue is plus or minus pie, the energy is epsilon zero plus two tee. To find the width, subtract the bottom energy from the top."
+            }
+          ]
+        },
+        {
+          "key": "width-prompt",
+          "heading": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
+          "body": "Predict before you continue.",
+          "equations": [],
+          "options": [
+            "It stays the same.",
+            "It doubles.",
+            "It quadruples."
+          ],
+          "startFrame": 3381,
+          "endFrame": 3842,
+          "utterances": [
+            {
+              "id": "width.width-prompt",
+              "text": "If the hopping doubles while the on-site energy stays fixed, what happens to the bandwidth?"
+            }
+          ],
+          "holdStartFrame": 3602,
+          "holdEndFrame": 3842
+        },
+        {
+          "key": "width-reveal",
+          "heading": "Doubling t doubles the width",
+          "body": "Both edges move away from the same band center, ε₀.",
+          "equations": [
+            "W = 4t"
+          ],
+          "options": [],
+          "visual": "physics/width.mp4",
+          "startFrame": 3842,
+          "endFrame": 4136,
+          "utterances": [
+            {
+              "id": "width.width-reveal",
+              "text": "The bandwidth is four t, so it doubles. Doubling the hopping lowers the minimum and raises the maximum. The band center stays at epsilon zero.",
+              "tts": "The bandwidth is four tee, so it doubles. Doubling the hopping lowers the minimum and raises the maximum. The band center stays at epsilon zero."
+            }
+          ]
+        }
+      ],
+      "startFrame": 2881,
+      "endFrame": 4136,
+      "sourceFrameRange": [
+        2881,
+        4136
+      ]
+    },
+    {
+      "id": "velocity",
+      "title": "Read the velocity",
+      "eyebrow": "Band slope",
+      "chapter": "Read the velocity",
+      "visual": "physics/band.png",
+      "beats": [
+        {
+          "key": "slope",
+          "heading": "Group velocity follows the slope",
+          "body": "Use k for the slope and q = ka to apply the chain rule.",
+          "equations": [
+            "v = (1/ℏ) dE/dk",
+            "v = (2ta/ℏ) sin q"
+          ],
+          "options": [],
+          "startFrame": 4136,
+          "endFrame": 4604,
+          "utterances": [
+            {
+              "id": "velocity.slope",
+              "text": "A wave packet travels at the group velocity. Take the slope of energy with respect to k and divide by h bar. The chain rule brings down a factor of the site spacing. Now read the slope on the plot.",
+              "tts": "A wave packet travels at the group velocity. Take the slope of energy with respect to kay and divide by aitch bar. The chain rule brings down a factor of the site spacing. Now read the slope on the plot."
+            }
+          ]
+        },
+        {
+          "key": "velocity-prompt",
+          "heading": "What is the group velocity at q = π?",
+          "body": "Look at the slope where the curve reaches the zone edge.",
+          "equations": [],
+          "options": [
+            "It is positive.",
+            "It is negative.",
+            "It is zero."
+          ],
+          "startFrame": 4604,
+          "endFrame": 4996,
+          "utterances": [
+            {
+              "id": "velocity.velocity-prompt",
+              "text": "What is the group velocity at the zone edge, where q equals pi?",
+              "tts": "What is the group velocity at the zone edge, where cue equals pie?"
+            }
+          ],
+          "holdStartFrame": 4756,
+          "holdEndFrame": 4996
+        },
+        {
+          "key": "velocity-reveal",
+          "heading": "At the zone edge, the slope vanishes",
+          "body": "The maximum speed occurs halfway from the center to an edge for this model.",
+          "equations": [
+            "v(π) = 0"
+          ],
+          "options": [],
+          "visual": "physics/velocity.png",
+          "startFrame": 4996,
+          "endFrame": 5391,
+          "utterances": [
+            {
+              "id": "velocity.velocity-reveal",
+              "text": "The group velocity is zero at the zone edge. The energy is highest there, while its slope is zero. The largest speed occurs halfway from the zone center to either edge."
+            }
+          ]
+        }
+      ],
+      "startFrame": 4136,
+      "endFrame": 5391,
+      "sourceFrameRange": [
+        4136,
+        5391
+      ]
+    },
+    {
+      "id": "lab",
+      "title": "Test the model in Python",
+      "eyebrow": "Python lab",
+      "chapter": "Test the model in Python",
+      "visual": "physics/width.png",
+      "beats": [
+        {
+          "key": "close",
+          "heading": "Build the ring and diagonalize it",
+          "body": "Change t, compare the eigenvalues, then add second-neighbor hopping.",
+          "equations": [],
+          "options": [],
+          "startFrame": 5391,
+          "endFrame": 5935,
+          "utterances": [
+            {
+              "id": "lab.close",
+              "text": "In the Python lab, build the finite ring Hamiltonian and compare its eigenvalues with the sampled cosine band. Then add second-neighbor hopping and look for a change in the band shape. To infer conductivity, you would also need band filling and scattering."
+            }
+          ],
+          "holdStartFrame": 5896,
+          "holdEndFrame": 5935
+        }
+      ],
+      "startFrame": 5391,
+      "endFrame": 5935,
+      "sourceFrameRange": [
+        5391,
+        5935
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "text": "Start with a periodic chain of identical\nsites and one localized orbital on",
+      "startFrame": 0,
+      "endFrame": 152
+    },
+    {
+      "text": "each site. The tight-binding model gives\nthat orbital an on-site energy and",
+      "startFrame": 152,
+      "endFrame": 294
+    },
+    {
+      "text": "connects neighboring sites through\nhopping. How does that one atomic level",
+      "startFrame": 294,
+      "endFrame": 425
+    },
+    {
+      "text": "become a band?",
+      "startFrame": 425,
+      "endFrame": 494
+    },
+    {
+      "text": "What happens when the hopping t drops to\nzero? Decide what becomes of the",
+      "startFrame": 494,
+      "endFrame": 657
+    },
+    {
+      "text": "band.",
+      "startFrame": 657,
+      "endFrame": 726
+    },
+    {
+      "text": "The band becomes flat at the on-site\nenergy. Each localized orbital is an",
+      "startFrame": 966,
+      "endFrame": 1118
+    },
+    {
+      "text": "eigenstate. The Bloch combinations are\nalso eigenstates, with that same",
+      "startFrame": 1118,
+      "endFrame": 1239
+    },
+    {
+      "text": "energy, because the chains of coefficients\nhave no coupling between sites.",
+      "startFrame": 1239,
+      "endFrame": 1370
+    },
+    {
+      "text": "Now allow hopping. A Bloch state has the\nsame weight on each site, with a",
+      "startFrame": 1370,
+      "endFrame": 1544
+    },
+    {
+      "text": "phase step q, equal to k times a. On a\nring of N sites, divide the",
+      "startFrame": 1544,
+      "endFrame": 1728
+    },
+    {
+      "text": "coefficients by the square root of N so\nthat their squared magnitudes sum to",
+      "startFrame": 1728,
+      "endFrame": 1891
+    },
+    {
+      "text": "one.",
+      "startFrame": 1891,
+      "endFrame": 1960
+    },
+    {
+      "text": "Project the Schrödinger equation onto one\nsite. Its two neighboring",
+      "startFrame": 1960,
+      "endFrame": 2081
+    },
+    {
+      "text": "coefficients bring in phase factors with\nopposite angles. Their sum is twice",
+      "startFrame": 2081,
+      "endFrame": 2223
+    },
+    {
+      "text": "the cosine of q. With hopping matrix\nelement minus t, the energy is epsilon",
+      "startFrame": 2223,
+      "endFrame": 2386
+    },
+    {
+      "text": "zero minus two t cosine q.",
+      "startFrame": 2386,
+      "endFrame": 2464
+    },
+    {
+      "text": "The notes also write the cosine term with\na plus sign. In that notation, beta",
+      "startFrame": 2464,
+      "endFrame": 2638
+    },
+    {
+      "text": "is the signed matrix element. With beta\nequal to minus t, both forms give the",
+      "startFrame": 2638,
+      "endFrame": 2812
+    },
+    {
+      "text": "same band.",
+      "startFrame": 2812,
+      "endFrame": 2881
+    },
+    {
+      "text": "At q equal to zero, the energy is epsilon\nzero minus two t. At the zone edge,",
+      "startFrame": 2881,
+      "endFrame": 3076
+    },
+    {
+      "text": "where q is plus or minus pi, the energy is\nepsilon zero plus two t. To find",
+      "startFrame": 3076,
+      "endFrame": 3271
+    },
+    {
+      "text": "the width, subtract the bottom energy from\nthe top.",
+      "startFrame": 3271,
+      "endFrame": 3381
+    },
+    {
+      "text": "If the hopping doubles while the on-site\nenergy stays fixed, what happens to",
+      "startFrame": 3381,
+      "endFrame": 3533
+    },
+    {
+      "text": "the bandwidth?",
+      "startFrame": 3533,
+      "endFrame": 3602
+    },
+    {
+      "text": "The bandwidth is four t, so it doubles.\nDoubling the hopping lowers the",
+      "startFrame": 3842,
+      "endFrame": 3994
+    },
+    {
+      "text": "minimum and raises the maximum. The band\ncenter stays at epsilon zero.",
+      "startFrame": 3994,
+      "endFrame": 4136
+    },
+    {
+      "text": "A wave packet travels at the group\nvelocity. Take the slope of energy with",
+      "startFrame": 4136,
+      "endFrame": 4299
+    },
+    {
+      "text": "respect to k and divide by h bar. The\nchain rule brings down a factor of the",
+      "startFrame": 4299,
+      "endFrame": 4494
+    },
+    {
+      "text": "site spacing. Now read the slope on the\nplot.",
+      "startFrame": 4494,
+      "endFrame": 4604
+    },
+    {
+      "text": "What is the group velocity at the zone\nedge, where q equals pi?",
+      "startFrame": 4604,
+      "endFrame": 4756
+    },
+    {
+      "text": "The group velocity is zero at the zone\nedge. The energy is highest there,",
+      "startFrame": 4996,
+      "endFrame": 5159
+    },
+    {
+      "text": "while its slope is zero. The largest speed\noccurs halfway from the zone center",
+      "startFrame": 5159,
+      "endFrame": 5322
+    },
+    {
+      "text": "to either edge.",
+      "startFrame": 5322,
+      "endFrame": 5391
+    },
+    {
+      "text": "In the Python lab, build the finite ring\nHamiltonian and compare its",
+      "startFrame": 5391,
+      "endFrame": 5533
+    },
+    {
+      "text": "eigenvalues with the sampled cosine band.\nThen add second-neighbor hopping and",
+      "startFrame": 5533,
+      "endFrame": 5664
+    },
+    {
+      "text": "look for a change in the band shape. To\ninfer conductivity, you would also",
+      "startFrame": 5664,
+      "endFrame": 5827
+    },
+    {
+      "text": "need band filling and scattering.",
+      "startFrame": 5827,
+      "endFrame": 5896
+    }
+  ],
+  "chapters": [
+    {
+      "id": "orbitals",
+      "title": "The Tight-Binding Model",
+      "startFrame": 0,
+      "endFrame": 1370
+    },
+    {
+      "id": "derive",
+      "title": "Derive the cosine band",
+      "startFrame": 1370,
+      "endFrame": 2881
+    },
+    {
+      "id": "width",
+      "title": "Read the width",
+      "startFrame": 2881,
+      "endFrame": 4136
+    },
+    {
+      "id": "velocity",
+      "title": "Read the velocity",
+      "startFrame": 4136,
+      "endFrame": 5391
+    },
+    {
+      "id": "lab",
+      "title": "Test the model in Python",
+      "startFrame": 5391,
+      "endFrame": 5935
+    }
+  ],
+  "questions": [
+    {
+      "id": "flat-band",
+      "prompt": "What happens when the hopping t drops to zero?",
+      "options": [
+        "The band is flat at ε₀.",
+        "Its width stays the same.",
+        "It splits into two bands."
+      ],
+      "answerIndex": 0,
+      "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
+      "promptFrame": 494,
+      "holdStartFrame": 726,
+      "holdEndFrame": 966,
+      "revealFrame": 966,
+      "reviewFrame": 0
+    },
+    {
+      "id": "double-hopping",
+      "prompt": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
+      "options": [
+        "It stays the same.",
+        "It doubles.",
+        "It quadruples."
+      ],
+      "answerIndex": 1,
+      "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
+      "promptFrame": 3381,
+      "holdStartFrame": 3602,
+      "holdEndFrame": 3842,
+      "revealFrame": 3842,
+      "reviewFrame": 2881
+    },
+    {
+      "id": "edge-velocity",
+      "prompt": "What is the group velocity at q = π?",
+      "options": [
+        "It is positive.",
+        "It is negative.",
+        "It is zero."
+      ],
+      "answerIndex": 2,
+      "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
+      "promptFrame": 4604,
+      "holdStartFrame": 4756,
+      "holdEndFrame": 4996,
+      "revealFrame": 4996,
+      "reviewFrame": 4136
+    }
+  ],
+  "totalFrames": 5935,
+  "timingMode": "captioned-visual-reading-intervals",
+  "captionAlignment": "Editorial reading intervals for the on-screen text",
+  "labFrame": 5391,
+  "summaryFrame": 5391
+}

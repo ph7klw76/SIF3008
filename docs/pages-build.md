@@ -4,7 +4,7 @@ title: SIF3008 Pages build
 
 # SIF3008 Pages build
 
-The site uses the repository's Jekyll configuration for the course notes. The band-folding lesson uses YouTube edition `LQZxZXpzkoc` and the Drude lesson uses `tJbWcrcRUUA`. Each lecture shares one timeline across its caption, chapter, and timed H5P assets. The notebooks run in JupyterLite with a Pyodide kernel.
+The site uses Jekyll for the course notes. Pages hosts the tight-binding lecture MP4. The band-folding and Drude lessons use YouTube editions `LQZxZXpzkoc` and `tJbWcrcRUUA`, respectively. Each lecture uses one timeline for its chapters, captions and timed H5P activity. The notebooks run in JupyterLite with a Pyodide kernel.
 
 ## Preview locally
 
@@ -15,8 +15,11 @@ python -m pip install -r requirements-pages-lab.txt
 jekyll build --destination .preview/SIF3008
 python scripts/build_drude_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/drude-interactive/python
 python scripts/build_band_folding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/band-folding-interactive/python
+python scripts/build_tight_binding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/tight-binding-interactive/python
+python scripts/check_tight_binding_model.py
 python scripts/check_drude_pages.py --build .preview/SIF3008
 python scripts/check_band_folding_pages.py --build .preview/SIF3008
+python scripts/check_tight_binding_pages.py --build .preview/SIF3008
 python -m http.server 8765 --bind 127.0.0.1 --directory .preview
 ```
 

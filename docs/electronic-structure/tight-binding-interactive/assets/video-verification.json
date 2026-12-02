@@ -1,0 +1,183 @@
+{
+  "verifiedAt": "2026-12-02T11:25:43+08:00",
+  "edition": "captioned-visual-reading-intervals",
+  "timelineSHA256": "422ff032be1b1fea11bfce54423ebd60d2af78ebe83b16c41e14c9d84b476497",
+  "durationSeconds": 197.83333333333334,
+  "narration": {
+    "status": "unexecuted",
+    "reason": "Local ZONOS3-Mini browser was unavailable."
+  },
+  "chapters": [
+    {
+      "id": "orbitals",
+      "title": "The Tight-Binding Model",
+      "startFrame": 0,
+      "endFrame": 1370
+    },
+    {
+      "id": "derive",
+      "title": "Derive the cosine band",
+      "startFrame": 1370,
+      "endFrame": 2881
+    },
+    {
+      "id": "width",
+      "title": "Read the width",
+      "startFrame": 2881,
+      "endFrame": 4136
+    },
+    {
+      "id": "velocity",
+      "title": "Read the velocity",
+      "startFrame": 4136,
+      "endFrame": 5391
+    },
+    {
+      "id": "lab",
+      "title": "Test the model in Python",
+      "startFrame": 5391,
+      "endFrame": 5935
+    }
+  ],
+  "questions": [
+    {
+      "id": "flat-band",
+      "prompt": "What happens when the hopping t drops to zero?",
+      "options": [
+        "The band is flat at ε₀.",
+        "Its width stays the same.",
+        "It splits into two bands."
+      ],
+      "answerIndex": 0,
+      "feedback": "At t = 0, every site has the same energy ε₀ and there is no coupling between sites.",
+      "promptFrame": 494,
+      "holdStartFrame": 726,
+      "holdEndFrame": 966,
+      "revealFrame": 966,
+      "reviewFrame": 0
+    },
+    {
+      "id": "double-hopping",
+      "prompt": "If t doubles while ε₀ stays fixed, what happens to the bandwidth?",
+      "options": [
+        "It stays the same.",
+        "It doubles.",
+        "It quadruples."
+      ],
+      "answerIndex": 1,
+      "feedback": "The upper and lower edges are ε₀ ± 2t, so the width 4t doubles.",
+      "promptFrame": 3381,
+      "holdStartFrame": 3602,
+      "holdEndFrame": 3842,
+      "revealFrame": 3842,
+      "reviewFrame": 2881
+    },
+    {
+      "id": "edge-velocity",
+      "prompt": "What is the group velocity at q = π?",
+      "options": [
+        "It is positive.",
+        "It is negative.",
+        "It is zero."
+      ],
+      "answerIndex": 2,
+      "feedback": "Group velocity is proportional to dE/dk. The curve has zero slope at q = π.",
+      "promptFrame": 4604,
+      "holdStartFrame": 4756,
+      "holdEndFrame": 4996,
+      "revealFrame": 4996,
+      "reviewFrame": 4136
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kai Lin Woon · Tight Binding Model",
+      "url": "https://github.com/ph7klw76/SIF3008/blob/main/docs/electronic-structure/tight-binding-model.md",
+      "blob": "e3c69138b6f9c822361f8c287e9f7d5654236b7a"
+    }
+  ],
+  "model": {
+    "filename": "tight_binding_model.py",
+    "sha256": "6aea1ab5e682aa5626c1851a5039d83a56d584522a51905abb12158fff4c8eae",
+    "model": "Periodic one-orbital chain with nearest-neighbor matrix elements −t.",
+    "defaultParameters": {
+      "epsilon_ev": 0,
+      "t_ev": 1,
+      "spacing_angstrom": 1
+    },
+    "bandwidth_ev": 4.0,
+    "peak_speed_m_s": 303853.4895757252
+  },
+  "master": {
+    "filename": "tight-binding-model-master.mp4",
+    "bytes": 3528012,
+    "sha256": "5383e5365ab2f2184b4e28eba6e72bb6f4d084d11c114a83c8109ba34d4c65f8",
+    "video": {
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 5935
+    },
+    "captions": {
+      "cues": 38,
+      "embeddedEnglish": "pass",
+      "srt": "pass",
+      "vtt": "pass",
+      "visibleOnPicture": true
+    },
+    "fastStart": "pass",
+    "fullDecode": "pass",
+    "audioTrackCount": 0,
+    "chapterCount": 5
+  },
+  "web": {
+    "filename": "tight-binding-model.mp4",
+    "bytes": 1936548,
+    "sha256": "de82ae176faeea239aaf1cae546db85da332bcce65c9d560fb330c01a46e6153",
+    "video": {
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "frames": 5935
+    },
+    "captions": {
+      "cues": 38,
+      "embeddedEnglish": "pass",
+      "srt": "pass",
+      "vtt": "pass",
+      "visibleOnPicture": true
+    },
+    "fastStart": "pass",
+    "fullDecode": "pass",
+    "audioTrackCount": 0,
+    "chapterCount": 5
+  },
+  "render": {
+    "startFrame": 0,
+    "endFrame": 5934,
+    "frameCount": 5935,
+    "capturedFrames": 374,
+    "staticSpans": 42,
+    "recapturedNonStaticSpans": 0,
+    "timelineSHA256": "422ff032be1b1fea11bfce54423ebd60d2af78ebe83b16c41e14c9d84b476497",
+    "remotion": "4.0.539",
+    "width": 1920,
+    "height": 1080,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "30/1",
+    "nb_frames": "5935"
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {
+          "path": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/media/tight-binding.mp4",
+          "mime": "video/mp4"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "The tight-binding model",
+        "hideStartTitle": false,
+        "shortStartDescription": "Watch the lecture and test three predictions."
+      },
+      "textTracks": {
+        "defaultTrackLabel": "Off",
+        "videoTrack": [
+          {
+            "label": "English",
+            "kind": "captions",
+            "srcLang": "en",
+            "track": {
+              "path": "files/tight-binding-captions.vtt",
+              "mime": "text/vtt"
+            }
+          }
+        ]
+      }
+    },
+    "assets": {
+      "interactions": [
+        {
+          "duration": {
+            "from": 24.2,
+            "to": 32.2
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Set hopping to zero</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>What happens when the hopping t drops to zero?</p>",
+              "answers": [
+                {
+                  "text": "<p>The band is flat at ε₀.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. All sites have energy ε₀ and the hopping term vanishes. Every wavevector has the same energy.</p>"
+                  }
+                },
+                {
+                  "text": "<p>Its width stays the same.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The bandwidth is 4t for this model. Taking t to zero reduces that width to zero.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It splits into two bands.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The model has one orbital per primitive cell, so there is one band. Setting t to zero makes its energies degenerate.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "80aff694-8157-5331-addc-241eecab8664",
+            "metadata": {
+              "title": "Set hopping to zero",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 32.2,
+              "allowOptOut": true,
+              "message": "Continue to compare the energies across the zone.",
+              "seekLabel": "See the flat-band result"
+            },
+            "wrong": {
+              "seekTo": 0.0,
+              "allowOptOut": true,
+              "message": "Revisit what happens when the orbitals are decoupled.",
+              "seekLabel": "Review the isolated-site limit"
+            },
+            "requireCompletion": false
+          }
+        },
+        {
+          "duration": {
+            "from": 120.066667,
+            "to": 128.066667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Double the hopping amplitude</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>If t doubles while ε₀ stays fixed, what happens to the bandwidth?</p>",
+              "answers": [
+                {
+                  "text": "<p>It stays the same.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The fixed on-site energy holds the centre of the band steady. Each edge is 2t from that centre, so the width changes.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It doubles.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. The edges are ε₀ − 2t and ε₀ + 2t. Their separation is 4t and doubles with t.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It quadruples.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Each edge moves linearly with t. The bandwidth follows that same linear dependence.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "a72df57f-6cec-511e-aa98-27051c24f770",
+            "metadata": {
+              "title": "Double the hopping amplitude",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 128.066667,
+              "allowOptOut": true,
+              "message": "Continue to compare the two dispersions.",
+              "seekLabel": "See the new bandwidth"
+            },
+            "wrong": {
+              "seekTo": 96.033333,
+              "allowOptOut": true,
+              "message": "Check how ε₀ and t enter the edge energies.",
+              "seekLabel": "Review the two band edges"
+            },
+            "requireCompletion": false
+          }
+        },
+        {
+          "duration": {
+            "from": 158.533333,
+            "to": 166.533333
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Predict the zone-edge velocity</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>What is the group velocity at q = π?</p>",
+              "answers": [
+                {
+                  "text": "<p>It is positive.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The energy rises as q approaches π from below, but the derivative at π itself vanishes. Group velocity is proportional to that local derivative.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It is negative.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The sign comes from the local slope, which is proportional to sin(q). At q = π that slope vanishes.</p>"
+                  }
+                },
+                {
+                  "text": "<p>It is zero.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. Group velocity is proportional to dE/dk. The dispersion has a horizontal tangent at q = π.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "b589b298-e970-56e4-a6eb-f326acaee8b7",
+            "metadata": {
+              "title": "Predict the zone-edge velocity",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 166.533333,
+              "allowOptOut": true,
+              "message": "Continue to the group velocity at the zone edge.",
+              "seekLabel": "See the stationary band edge"
+            },
+            "wrong": {
+              "seekTo": 137.866667,
+              "allowOptOut": true,
+              "message": "Compare the local slope at the edge with the slope inside the zone.",
+              "seekLabel": "Review group velocity and slope"
+            },
+            "requireCompletion": false
+          }
+        }
+      ],
+      "bookmarks": [
+        {
+          "time": 0.0,
+          "label": "The Tight-Binding Model"
+        },
+        {
+          "time": 45.666667,
+          "label": "Derive the cosine band"
+        },
+        {
+          "time": 96.033333,
+          "label": "Read the width"
+        },
+        {
+          "time": 137.866667,
+          "label": "Read the velocity"
+        },
+        {
+          "time": 179.7,
+          "label": "Test the model in Python"
+        }
+      ],
+      "endscreens": []
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "<p>Select the correct statement in each group. Then continue to the Python lab invitation.</p>",
+          "summaries": [
+            {
+              "summary": [
+                "<p>The on-site energy ε₀ sets the band centre.</p>",
+                "<p>The on-site energy ε₀ equals the bandwidth.</p>",
+                "<p>The band centre is fixed by the lattice spacing alone.</p>"
+              ],
+              "tip": "Compare what moves when you change ε₀ while holding t fixed."
+            },
+            {
+              "summary": [
+                "<p>A stronger hopping amplitude widens the band in proportion to t.</p>",
+                "<p>Increasing t adds a second band to the one-orbital chain.</p>",
+                "<p>Increasing t shifts all energies upward by the same amount.</p>"
+              ],
+              "tip": "Compare the separation of the two band edges as t grows."
+            },
+            {
+              "summary": [
+                "<p>A horizontal band tangent gives zero group velocity at that wavevector.</p>",
+                "<p>Group velocity is proportional to the energy at the wavevector.</p>",
+                "<p>Every Bloch state moves forward whenever hopping is present.</p>"
+              ],
+              "tip": "Group velocity comes from the local derivative with respect to k."
+            }
+          ],
+          "overallFeedback": [],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Try another statement.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "e27722f5-11f3-559e-9366-6a18256ed3c7",
+        "metadata": {
+          "title": "Tight-binding summary",
+          "license": "U"
+        }
+      },
+      "displayAt": 18.133333
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "hasNoAutoPause": false,
+    "showSolutionButton": "off",
+    "retryButton": "on",
+    "showRewind10": true,
+    "showBookmarksmenuOnLoad": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  }
+}
