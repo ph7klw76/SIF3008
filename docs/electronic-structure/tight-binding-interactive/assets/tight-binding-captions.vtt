@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.067
+Start with a periodic chain of identical
+sites and one localized orbital on
+
+00:00:05.067 --> 00:00:09.800
+each site. The tight-binding model gives
+that orbital an on-site energy and
+
+00:00:09.800 --> 00:00:14.167
+connects neighboring sites through
+hopping. How does that one atomic level
+
+00:00:14.167 --> 00:00:16.467
+become a band?
+
+00:00:16.467 --> 00:00:21.900
+What happens when the hopping t drops to
+zero? Decide what becomes of the
+
+00:00:21.900 --> 00:00:24.200
+band.
+
+00:00:32.200 --> 00:00:37.267
+The band becomes flat at the on-site
+energy. Each localized orbital is an
+
+00:00:37.267 --> 00:00:41.300
+eigenstate. The Bloch combinations are
+also eigenstates, with that same
+
+00:00:41.300 --> 00:00:45.667
+energy, because the chains of coefficients
+have no coupling between sites.
+
+00:00:45.667 --> 00:00:51.467
+Now allow hopping. A Bloch state has the
+same weight on each site, with a
+
+00:00:51.467 --> 00:00:57.600
+phase step q, equal to k times a. On a
+ring of N sites, divide the
+
+00:00:57.600 --> 00:01:03.033
+coefficients by the square root of N so
+that their squared magnitudes sum to
+
+00:01:03.033 --> 00:01:05.333
+one.
+
+00:01:05.333 --> 00:01:09.367
+Project the Schrödinger equation onto one
+site. Its two neighboring
+
+00:01:09.367 --> 00:01:14.100
+coefficients bring in phase factors with
+opposite angles. Their sum is twice
+
+00:01:14.100 --> 00:01:19.533
+the cosine of q. With hopping matrix
+element minus t, the energy is epsilon
+
+00:01:19.533 --> 00:01:22.133
+zero minus two t cosine q.
+
+00:01:22.133 --> 00:01:27.933
+The notes also write the cosine term with
+a plus sign. In that notation, beta
+
+00:01:27.933 --> 00:01:33.733
+is the signed matrix element. With beta
+equal to minus t, both forms give the
+
+00:01:33.733 --> 00:01:36.033
+same band.
+
+00:01:36.033 --> 00:01:42.533
+At q equal to zero, the energy is epsilon
+zero minus two t. At the zone edge,
+
+00:01:42.533 --> 00:01:49.033
+where q is plus or minus pi, the energy is
+epsilon zero plus two t. To find
+
+00:01:49.033 --> 00:01:52.700
+the width, subtract the bottom energy from
+the top.
+
+00:01:52.700 --> 00:01:57.767
+If the hopping doubles while the on-site
+energy stays fixed, what happens to
+
+00:01:57.767 --> 00:02:00.067
+the bandwidth?
+
+00:02:08.067 --> 00:02:13.133
+The bandwidth is four t, so it doubles.
+Doubling the hopping lowers the
+
+00:02:13.133 --> 00:02:17.867
+minimum and raises the maximum. The band
+center stays at epsilon zero.
+
+00:02:17.867 --> 00:02:23.300
+A wave packet travels at the group
+velocity. Take the slope of energy with
+
+00:02:23.300 --> 00:02:29.800
+respect to k and divide by h bar. The
+chain rule brings down a factor of the
+
+00:02:29.800 --> 00:02:33.467
+site spacing. Now read the slope on the
+plot.
+
+00:02:33.467 --> 00:02:38.533
+What is the group velocity at the zone
+edge, where q equals pi?
+
+00:02:46.533 --> 00:02:51.967
+The group velocity is zero at the zone
+edge. The energy is highest there,
+
+00:02:51.967 --> 00:02:57.400
+while its slope is zero. The largest speed
+occurs halfway from the zone center
+
+00:02:57.400 --> 00:02:59.700
+to either edge.
+
+00:02:59.700 --> 00:03:04.433
+In the Python lab, build the finite ring
+Hamiltonian and compare its
+
+00:03:04.433 --> 00:03:08.800
+eigenvalues with the sampled cosine band.
+Then add second-neighbor hopping and
+
+00:03:08.800 --> 00:03:14.233
+look for a change in the band shape. To
+infer conductivity, you would also
+
+00:03:14.233 --> 00:03:16.533
+need band filling and scattering.

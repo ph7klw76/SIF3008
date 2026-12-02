@@ -3,6 +3,8 @@ permalink: "/Tight.html"
 ---
 # 1. Tight Binding Model
 
+[Open the interactive tight-binding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/tight-binding-interactive/) for the timed questions, model explorer and browser Python lab. [Lesson source](https://github.com/ph7klw76/SIF3008/tree/main/docs/electronic-structure/tight-binding-interactive)
+
 # Early Band Theory
 
 - **Sommerfeld/Free Electron Model (~1927)**: Electrons treated as essentially free, ignoring detailed ionic potentials (**good for simple metals**).
@@ -48,14 +50,14 @@ Historically, **Bloch (1929)** and **Slater & Koster (1954)** refined these idea
 In a crystal with lattice vectors $\{ R \}$, each site hosts an atomic orbital $\phi(r - R)$. The electron wavefunctions must be Bloch functions:
 
 $$
-\psi_{n,k}(r) = \frac{1}{N} \sum_R e^{i k \cdot R} \phi_n(r - R),
+\psi_{n,k}(r) = \frac{1}{\sqrt{N}} \sum_R e^{i k \cdot R} \phi_n(r - R),
 $$
 
 where:
 
 - $n$ indexes the orbital type (e.g., $s$, $p$, or a combination).
 - $k$ is the crystal wavevector within the first Brillouin zone.
-- $N$ is the total number of lattice sites.
+- $N$ is the total number of lattice sites. The prefactor normalizes the state for orthonormal orbitals.
 
 This **linear combination of atomic orbitals (LCAO)** ensures the periodic Bloch phase factor $e^{i k \cdot R}$. To learn more how Gaussian basis is computationally efficient to construct LCAO, click [here](https://github.com/ph7klw76/Advanced_Computational_Methods/blob/main/docs/quantum-chemistry/electronic-structure/gaussian-basis-sets-and-lcao.md)
 
@@ -116,7 +118,7 @@ $$
 We form a trial **Bloch wavefunction** as a superposition of local orbitals:
 
 $$
-\Psi_{\alpha, k}(r) = \frac{1}{N} \sum_R e^{i k \cdot R} \phi_{\alpha}(r - R).
+\Psi_{\alpha, k}(r) = \frac{1}{\sqrt{N}} \sum_R e^{i k \cdot R} \phi_{\alpha}(r - R).
 $$
 
 We want to solve the **time-independent Schrödinger equation**:
@@ -134,44 +136,42 @@ For clarity, let us do the simplest case:
 
 - **1D chain** with lattice constant $a$.
 - **One orbital** $\phi(r - n a)$ per site.
-- **Nearest-neighbor hopping integral**: $-t$.
+- **Nearest-neighbor hopping integral**: $-t$, where $t \ge 0$ is the hopping magnitude.
 - **On-site energy**: $\varepsilon_0$.
 
 Then:
 
 $$
-\Psi_k(x) = \frac{1}{N} \sum_{n=0}^{N-1} e^{i k n a} \phi(x - n a).
+\Psi_k(x) = \frac{1}{\sqrt{N}} \sum_{n=0}^{N-1} e^{i k n a} \phi(x - n a).
 $$
 
 Projecting $\hat{H}$ on $\langle m | \equiv \langle x | \phi(x - m a)$ and using orthogonality:
 
 $$
-\langle m | \hat{H} | \Psi_k \rangle = E(k) \langle m | \Psi_k \rangle = E(k) \frac{1}{N} e^{i k m a}.
+\langle m | \hat{H} | \Psi_k \rangle = E(k) \langle m | \Psi_k \rangle = E(k) \frac{1}{\sqrt{N}} e^{i k m a}.
 $$
 
-From the **tight-binding integrals**:
-
-![image](https://github.com/user-attachments/assets/a47e1002-b530-41bd-8d1a-4ccbe29bdd0a)
+The two neighboring sites contribute $-t e^{ika}$ and $-t e^{-ika}$ relative to the amplitude on site $m$. Their sum is $-2t\cos(ka)$.
 
 Thus:
 
 $$
-(\varepsilon_0 + 2t \cos(ka)) \frac{1}{N} e^{i k m a} = E(k) \frac{1}{N} e^{i k m a}.
+(\varepsilon_0 - 2t \cos(ka)) \frac{1}{\sqrt{N}} e^{i k m a} = E(k) \frac{1}{\sqrt{N}} e^{i k m a}.
 $$
 
 ### **Final Dispersion Relation:**
 
 $$
-E(k) = \varepsilon_0 + 2t \cos(ka).
+E(k) = \varepsilon_0 - 2t \cos(ka).
 $$
 
-This is the **tight-binding dispersion** for a **1D chain** with **one orbital per site**. To learn more [click here](bloch-dynamics.md)
+This is the **tight-binding dispersion** for a **1D chain** with **one orbital per site**. With a signed hopping matrix element $\beta=-t$, the same result is $E(k)=\varepsilon_0+2\beta\cos(ka)$. [Read the Bloch dynamics notes](bloch-dynamics.md).
 
 ---
 
 ## 4.1.2. Interpretation:
-- If **$t = 0$**, each electron is **localized** at an atomic orbital with energy **$\varepsilon_0$** → No dispersion = No conduction.
-- As **$t$ grows**, the **bandwidth increases**, allowing **electrons to move across sites more easily**.
+- At **$t = 0$**, the sites are uncoupled. The band is flat at **$\varepsilon_0$** and its group velocity vanishes.
+- As **$t$ grows**, the **bandwidth $4t$ increases**. Electrical conductivity also depends on which states are occupied and how electrons scatter.
 
 ---
 
@@ -230,7 +230,7 @@ The **essence remains** that **each band arises from a set of atomic orbitals hy
 ## **Bloch Function in Atomic Basis**
 
 $$
-\psi_{n,k}(r) = \frac{1}{N} \sum_{R, \alpha} c_{n, \alpha}(k) e^{i k \cdot R} \phi_{\alpha}(r - R).
+\psi_{n,k}(r) = \frac{1}{\sqrt{N}} \sum_{R, \alpha} c_{n, \alpha}(k) e^{i k \cdot R} \phi_{\alpha}(r - R).
 $$
 
 ## **Hamiltonian Matrix Elements**
@@ -250,7 +250,7 @@ $$
 ## **Nearest-Neighbor 1D Single-Orbital Result**
 
 $$
-E(k) = \varepsilon_0 + 2t \cos(ka).
+E(k) = \varepsilon_0 - 2t \cos(ka).
 $$
 
 This is the **prototypical tight-binding band dispersion**.

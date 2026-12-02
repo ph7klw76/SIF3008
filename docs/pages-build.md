@@ -4,7 +4,7 @@ title: SIF3008 Pages build
 
 # SIF3008 Pages build
 
-The site uses the repository's Jekyll configuration for the course notes. The Drude lesson uses the verified YouTube edition `tJbWcrcRUUA`. Its video, captions, chapter controls, and timed H5P activity share the same timeline. The Python notebook runs in JupyterLite with a Pyodide kernel.
+The site uses Jekyll for the course notes. The Drude lesson uses YouTube edition `tJbWcrcRUUA`. Pages hosts the tight-binding lecture MP4. Each lecture uses one timeline for its chapters, captions and timed H5P activity. The notebooks run in JupyterLite with a Pyodide kernel.
 
 ## Preview locally
 
@@ -14,7 +14,10 @@ Use Python 3.12 and the [GitHub Pages Jekyll dependencies](https://docs.github.c
 python -m pip install -r requirements-pages-lab.txt
 jekyll build --destination .preview/SIF3008
 python scripts/build_drude_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/drude-interactive/python
+python scripts/build_tight_binding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/tight-binding-interactive/python
+python scripts/check_tight_binding_model.py
 python scripts/check_drude_pages.py --build .preview/SIF3008
+python scripts/check_tight_binding_pages.py --build .preview/SIF3008
 python -m http.server 8765 --bind 127.0.0.1 --directory .preview
 ```
 
