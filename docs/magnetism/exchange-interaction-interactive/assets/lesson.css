@@ -94,6 +94,18 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; line-height
 .mode-switch button { border: 1px solid transparent; border-radius: 7px; background: transparent; color: var(--muted); padding: .55rem .85rem; font-size: .88rem; font-weight: 670; }
 .mode-switch button[aria-pressed="true"] { background: var(--card); color: var(--violet); border-color: var(--line); box-shadow: 0 1px 4px #37274515; }
 .no-script { margin-bottom: 1rem; }
+.watch-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(235px, .37fr); gap: 1rem; align-items: start; }
+.watch-video { min-width: 0; }
+.watch-video iframe { display: block; width: 100%; height: auto; min-height: 205px; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 13px; background: #22203a; }
+.watch-video iframe.has-size { aspect-ratio: auto; min-height: 0; }
+.watch-status { margin-top: .5rem; color: var(--muted); font-size: .86rem; }
+.watch-chapters { padding: 1rem; border: 1px solid var(--line); border-radius: 13px; background: var(--card); }
+.watch-chapters h3 { font-size: 1.55rem; margin-bottom: .55rem; }
+.chapter-list { display: grid; gap: .28rem; }
+.chapter-list button { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: .2rem; align-items: start; border: 1px solid transparent; border-radius: 7px; min-height: 40px; padding: .5rem .6rem; background: #f5f1f9; color: var(--ink); text-align: left; font-size: .83rem; }
+.chapter-list button:hover { border-color: #b7a9d8; }
+.chapter-list button span:first-child { color: var(--violet); font-variant-numeric: tabular-nums; font-weight: 700; }
+.watch-links { display: grid; gap: .55rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--line); font-size: .83rem; }
 .model-panel { display: grid; grid-template-columns: minmax(210px, .85fr) minmax(0, 1.45fr); gap: clamp(1.3rem, 4vw, 3rem); }
 .model-controls h3, .explanation h3 { font-size: 1.6rem; }
 .model-controls > p { margin-top: .5rem; }
@@ -162,7 +174,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; line-height
   .shell { width: calc(100% - 34px); }
   .header-inner { min-height: 68px; }
   .course-link small { display: none; }
-  .hero, .section-heading, .model-panel, .practice-grid, .lab-banner { grid-template-columns: 1fr; }
+  .hero, .section-heading, .watch-layout, .model-panel, .practice-grid, .lab-banner { grid-template-columns: 1fr; }
   .hero h1 { max-width: 8em; }
   .title-break { display: none; }
   .hero { padding-block: 2.1rem 2.8rem; }

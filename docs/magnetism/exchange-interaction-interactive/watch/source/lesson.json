@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "title": "Why Spins Align | Exchange Interaction in Solids",
+  "course": "SIF3008 Condensed Matter Physics",
+  "sourceNote": "https://github.com/ph7klw76/SIF3008/blob/main/docs/magnetism/exchange-interaction.md",
+  "lessonUrl": "https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/",
+  "questions": [
+    {
+      "id": "sign",
+      "scene": "dimer",
+      "answerScene": "dimer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "A spin pair has J = −8 meV. Which multiplet lies lower?",
+      "choices": [
+        "Triplet",
+        "Singlet",
+        "Equal energies"
+      ],
+      "correct": 1,
+      "feedback": [
+        "A negative J gives Eₜ − Eₛ = −J > 0. Recheck which state sits higher.",
+        "Eₛ = −6 meV and Eₜ = +2 meV, so the singlet is lower.",
+        "The levels coincide at J = 0. Evaluate the gap at J = −8 meV."
+      ]
+    },
+    {
+      "id": "wave",
+      "scene": "chain",
+      "answerScene": "chain-answer",
+      "reviewScene": "chain",
+      "holdSeconds": 8,
+      "prompt": "Double a positive J. What happens to the center and edge energies?",
+      "choices": [
+        "Both energies become positive",
+        "Only the edge energy changes",
+        "Both energies stay the same"
+      ],
+      "correct": 1,
+      "feedback": [
+        "At ka = 0 the sine factor vanishes for every J.",
+        "The center stays at zero and the edge energy 4JS doubles.",
+        "At ka = π the sine factor is one. Recheck the edge energy."
+      ]
+    },
+    {
+      "id": "transfer",
+      "scene": "transfer",
+      "answerScene": "transfer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "The triplet is lowest and the singlet is 5 meV higher. What is J?",
+      "choices": [
+        "J = −5 meV",
+        "J = +5 meV",
+        "J = +10 meV"
+      ],
+      "correct": 1,
+      "feedback": [
+        "Negative J puts the singlet lower. Use the observed order to find the sign.",
+        "Positive J makes the triplet lower, and Eₛ − Eₜ = J = 5 meV.",
+        "With J = +10 meV, Eₛ − Eₜ would also be 10 meV."
+      ]
+    }
+  ],
+  "summary": [
+    [
+      "A spin singlet has an antisymmetric spin part and a symmetric spatial part.",
+      "A spin singlet has symmetric spin and spatial parts."
+    ],
+    [
+      "With H = −J s₁ · s₂, positive J lowers the triplet relative to the singlet.",
+      "With that Hamiltonian, positive J lowers the singlet."
+    ],
+    [
+      "The isotropic ferromagnetic chain has zero magnon energy at the zone center.",
+      "The isotropic ferromagnetic chain has its largest magnon energy at the zone center."
+    ]
+  ]
+}

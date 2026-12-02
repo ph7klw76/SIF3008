@@ -1,0 +1,712 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "schemaVersion": 1,
+  "timingMode": "measured-narration",
+  "totalFrames": 7078,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "What selects the ground state?",
+      "startFrame": 0,
+      "endFrame": 436,
+      "utterances": [
+        {
+          "id": "hook-1",
+          "caption": "Two spin states can have different energies even when the Coulomb force does not act directly on spin. How can that happen? We'll follow a pair of electrons, then see how the same coupling lets a spin disturbance travel through a chain.",
+          "startFrame": 9,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": "symmetry",
+      "title": "Exchange symmetry",
+      "startFrame": 436,
+      "endFrame": 1403,
+      "utterances": [
+        {
+          "id": "symmetry-1",
+          "caption": "Exchange both electrons, including their spin labels, and the full wavefunction changes sign. The spin singlet is antisymmetric, so its spatial part is symmetric. A spin triplet is symmetric in spin, so its spatial part is antisymmetric.",
+          "startFrame": 440,
+          "endFrame": 879
+        },
+        {
+          "id": "symmetry-2",
+          "caption": "The antisymmetric spatial combination vanishes when the two coordinates coincide. Because the spatial probabilities differ, the average Coulomb repulsion can differ too. To describe the two spin levels at low energy, we can encode their splitting in one exchange coefficient, J.",
+          "startFrame": 888,
+          "endFrame": 1394
+        }
+      ]
+    },
+    {
+      "id": "dimer",
+      "title": "The Heisenberg spin pair",
+      "startFrame": 1403,
+      "endFrame": 2425,
+      "utterances": [
+        {
+          "id": "dimer-1",
+          "caption": "Count the bond once and write H = −J s₁ · s₂, with spin in units of ℏ. Squaring the total spin shows that the dot product is one quarter in the triplet and minus three quarters in the singlet.",
+          "startFrame": 1407,
+          "endFrame": 1875
+        },
+        {
+          "id": "dimer-2",
+          "caption": "Multiplying by −J gives the two energies. Pause here and choose. If J is minus eight millielectronvolts, which multiplet lies lower?",
+          "startFrame": 1884,
+          "endFrame": 2176
+        }
+      ]
+    },
+    {
+      "id": "dimer-answer",
+      "title": "Dimer answer",
+      "startFrame": 2425,
+      "endFrame": 2991,
+      "utterances": [
+        {
+          "id": "dimer-answer-1",
+          "caption": "The singlet is at −6 meV and the triplet is at +2 meV. At J = 0 all four states coincide. Switch to positive J and the triplet lies lower. If a Hamiltonian counts each bond twice, its coefficient for one ordered pair is half ours.",
+          "startFrame": 2429,
+          "endFrame": 2982
+        }
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "title": "Direct exchange and virtual hopping",
+      "startFrame": 2991,
+      "endFrame": 4014,
+      "utterances": [
+        {
+          "id": "mechanisms-1",
+          "caption": "For two fixed, orthogonal orbitals, the repulsive Coulomb exchange integral K lowers the triplet relative to the singlet by 2K. Matching to the spin Hamiltonian gives positive J when K is positive.",
+          "startFrame": 2995,
+          "endFrame": 3432
+        },
+        {
+          "id": "mechanisms-2",
+          "caption": "A different mechanism operates in a two-site hopping model. The singlet can briefly access double occupation, which costs U. For U much larger than |t|, this lowers its energy by about 4t²/U. The triplet lacks that channel, so the effective J is negative.",
+          "startFrame": 3441,
+          "endFrame": 4005
+        }
+      ]
+    },
+    {
+      "id": "chain",
+      "title": "A spin wave on a ferromagnetic chain",
+      "startFrame": 4014,
+      "endFrame": 4855,
+      "utterances": [
+        {
+          "id": "chain-1",
+          "caption": "On a periodic ferromagnetic chain, lower the spin once at one site. Exchange moves that deviation to either neighbor. Their Bloch phases combine to give ℏω = 4JS sin²(ka/2). Double a positive J. What happens at the zone center and at the zone edge?",
+          "startFrame": 4018,
+          "endFrame": 4606
+        }
+      ]
+    },
+    {
+      "id": "chain-answer",
+      "title": "Chain answer",
+      "startFrame": 4855,
+      "endFrame": 5411,
+      "utterances": [
+        {
+          "id": "chain-answer-1",
+          "caption": "The center stays at zero. At the edge the sine squared is one, so the energy doubles. A finite ring samples this curve at discrete wavevectors. An odd ring misses the exact zone edge. In the Python lab you can test that by going from twelve sites to eleven.",
+          "startFrame": 4859,
+          "endFrame": 5402
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "Infer an exchange coupling",
+      "startFrame": 5411,
+      "endFrame": 6011,
+      "utterances": [
+        {
+          "id": "transfer-1",
+          "caption": "Now work backwards from a spectrum. The model dimer has a triplet ground state. Its singlet sits five millielectronvolts higher. Which value of J reproduces both the ordering and the gap?",
+          "startFrame": 5415,
+          "endFrame": 5762
+        }
+      ]
+    },
+    {
+      "id": "transfer-answer",
+      "title": "Transfer answer",
+      "startFrame": 6011,
+      "endFrame": 6492,
+      "utterances": [
+        {
+          "id": "transfer-answer-1",
+          "caption": "J is positive five millielectronvolts. The singlet-minus-triplet gap is J in this convention. In a solid, several bonds and mechanisms can shape one measured spectrum, and an ordering temperature alone cannot determine all of them.",
+          "startFrame": 6015,
+          "endFrame": 6483
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "title": "Run the Python lab",
+      "startFrame": 6492,
+      "endFrame": 7078,
+      "utterances": [
+        {
+          "id": "lab-1",
+          "caption": "Use the explorer to cross J through zero, then run the notebook. Build the pair Hamiltonian from Pauli matrices, compare the finite ring with the analytic curve, and test where the hopping approximation breaks down.",
+          "startFrame": 6496,
+          "endFrame": 6859
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "hook",
+      "title": "What selects the ground state?",
+      "startFrame": 0
+    },
+    {
+      "id": "symmetry",
+      "title": "Exchange symmetry",
+      "startFrame": 436
+    },
+    {
+      "id": "dimer",
+      "title": "The Heisenberg spin pair",
+      "startFrame": 1403
+    },
+    {
+      "id": "mechanisms",
+      "title": "Direct exchange and virtual hopping",
+      "startFrame": 2991
+    },
+    {
+      "id": "chain",
+      "title": "A spin wave on a ferromagnetic chain",
+      "startFrame": 4014
+    },
+    {
+      "id": "transfer",
+      "title": "Infer an exchange coupling",
+      "startFrame": 5411
+    },
+    {
+      "id": "lab",
+      "title": "Run the Python lab",
+      "startFrame": 6492
+    }
+  ],
+  "questions": [
+    {
+      "id": "sign",
+      "scene": "dimer",
+      "answerScene": "dimer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "A spin pair has J = −8 meV. Which multiplet lies lower?",
+      "choices": [
+        "Triplet",
+        "Singlet",
+        "Equal energies"
+      ],
+      "correct": 1,
+      "feedback": [
+        "A negative J gives Eₜ − Eₛ = −J > 0. Recheck which state sits higher.",
+        "Eₛ = −6 meV and Eₜ = +2 meV, so the singlet is lower.",
+        "The levels coincide at J = 0. Evaluate the gap at J = −8 meV."
+      ],
+      "holdStartFrame": 2185,
+      "holdEndFrame": 2425,
+      "revealFrame": 2425,
+      "reviewFrame": 1403
+    },
+    {
+      "id": "wave",
+      "scene": "chain",
+      "answerScene": "chain-answer",
+      "reviewScene": "chain",
+      "holdSeconds": 8,
+      "prompt": "Double a positive J. What happens to the center and edge energies?",
+      "choices": [
+        "Both energies become positive",
+        "Only the edge energy changes",
+        "Both energies stay the same"
+      ],
+      "correct": 1,
+      "feedback": [
+        "At ka = 0 the sine factor vanishes for every J.",
+        "The center stays at zero and the edge energy 4JS doubles.",
+        "At ka = π the sine factor is one. Recheck the edge energy."
+      ],
+      "holdStartFrame": 4615,
+      "holdEndFrame": 4855,
+      "revealFrame": 4855,
+      "reviewFrame": 4014
+    },
+    {
+      "id": "transfer",
+      "scene": "transfer",
+      "answerScene": "transfer-answer",
+      "reviewScene": "dimer",
+      "holdSeconds": 8,
+      "prompt": "The triplet is lowest and the singlet is 5 meV higher. What is J?",
+      "choices": [
+        "J = −5 meV",
+        "J = +5 meV",
+        "J = +10 meV"
+      ],
+      "correct": 1,
+      "feedback": [
+        "Negative J puts the singlet lower. Use the observed order to find the sign.",
+        "Positive J makes the triplet lower, and Eₛ − Eₜ = J = 5 meV.",
+        "With J = +10 meV, Eₛ − Eₜ would also be 10 meV."
+      ],
+      "holdStartFrame": 5771,
+      "holdEndFrame": 6011,
+      "revealFrame": 6011,
+      "reviewFrame": 1403
+    }
+  ],
+  "captions": [
+    {
+      "id": "hook-1",
+      "text": "Two spin states can have different\nenergies even when the Coulomb force does",
+      "startSeconds": 0.34251133786848076,
+      "endSeconds": 4.262511337868481,
+      "startFrame": 10,
+      "endFrame": 128
+    },
+    {
+      "id": "hook-1",
+      "text": "not act directly on spin.",
+      "startSeconds": 4.262511337868481,
+      "endSeconds": 6.397511337868481,
+      "startFrame": 127,
+      "endFrame": 192
+    },
+    {
+      "id": "hook-1",
+      "text": "How can that happen?",
+      "startSeconds": 6.742511337868481,
+      "endSeconds": 7.717511337868481,
+      "startFrame": 202,
+      "endFrame": 232
+    },
+    {
+      "id": "hook-1",
+      "text": "We'll follow a pair of electrons, then see\nhow the same coupling lets a spin",
+      "startSeconds": 8.002511337868482,
+      "endSeconds": 12.542511337868481,
+      "startFrame": 240,
+      "endFrame": 377
+    },
+    {
+      "id": "hook-1",
+      "text": "disturbance travel through a chain.",
+      "startSeconds": 12.542511337868481,
+      "endSeconds": 14.21751133786848,
+      "startFrame": 376,
+      "endFrame": 427
+    },
+    {
+      "id": "symmetry-1",
+      "text": "Exchange both electrons, including their\nspin labels, and the full",
+      "startSeconds": 14.749178004535146,
+      "endSeconds": 18.189178004535147,
+      "startFrame": 442,
+      "endFrame": 546
+    },
+    {
+      "id": "symmetry-1",
+      "text": "wavefunction changes sign.",
+      "startSeconds": 18.189178004535147,
+      "endSeconds": 19.744178004535147,
+      "startFrame": 545,
+      "endFrame": 593
+    },
+    {
+      "id": "symmetry-1",
+      "text": "The spin singlet is antisymmetric, so its\nspatial part is symmetric.",
+      "startSeconds": 20.229178004535147,
+      "endSeconds": 24.384178004535144,
+      "startFrame": 606,
+      "endFrame": 732
+    },
+    {
+      "id": "symmetry-1",
+      "text": "A spin triplet is symmetric in spin, so\nits spatial part is antisymmetric.",
+      "startSeconds": 24.709178004535147,
+      "endSeconds": 29.244178004535147,
+      "startFrame": 741,
+      "endFrame": 878
+    },
+    {
+      "id": "symmetry-2",
+      "text": "The antisymmetric spatial combination\nvanishes when the two coordinates",
+      "startSeconds": 29.630017006802724,
+      "endSeconds": 33.79001700680272,
+      "startFrame": 888,
+      "endFrame": 1014
+    },
+    {
+      "id": "symmetry-2",
+      "text": "coincide.",
+      "startSeconds": 33.79001700680272,
+      "endSeconds": 34.605017006802726,
+      "startFrame": 1013,
+      "endFrame": 1039
+    },
+    {
+      "id": "symmetry-2",
+      "text": "Because the spatial probabilities differ,\nthe average Coulomb repulsion can",
+      "startSeconds": 34.990017006802724,
+      "endSeconds": 39.11001700680272,
+      "startFrame": 1049,
+      "endFrame": 1174
+    },
+    {
+      "id": "symmetry-2",
+      "text": "differ too.",
+      "startSeconds": 39.11001700680272,
+      "endSeconds": 39.74501700680272,
+      "startFrame": 1173,
+      "endFrame": 1193
+    },
+    {
+      "id": "symmetry-2",
+      "text": "To describe the two spin levels at low\nenergy, we can encode their splitting",
+      "startSeconds": 40.15001700680272,
+      "endSeconds": 44.39001700680272,
+      "startFrame": 1204,
+      "endFrame": 1332
+    },
+    {
+      "id": "symmetry-2",
+      "text": "in one exchange coefficient, J.",
+      "startSeconds": 44.39001700680272,
+      "endSeconds": 46.45251700680272,
+      "startFrame": 1331,
+      "endFrame": 1394
+    },
+    {
+      "id": "dimer-1",
+      "text": "Count the bond once and write H = −J s₁ ·\ns₂, with spin in units of ℏ.",
+      "startSeconds": 46.932511337868476,
+      "endSeconds": 55.20751133786848,
+      "startFrame": 1407,
+      "endFrame": 1657
+    },
+    {
+      "id": "dimer-1",
+      "text": "Squaring the total spin shows that the dot\nproduct is one quarter in the",
+      "startSeconds": 55.69251133786848,
+      "endSeconds": 59.71251133786848,
+      "startFrame": 1670,
+      "endFrame": 1792
+    },
+    {
+      "id": "dimer-1",
+      "text": "triplet and minus three quarters in the\nsinglet.",
+      "startSeconds": 59.71251133786848,
+      "endSeconds": 62.46751133786848,
+      "startFrame": 1791,
+      "endFrame": 1875
+    },
+    {
+      "id": "dimer-2",
+      "text": "Multiplying by −J gives the two energies.",
+      "startSeconds": 62.862511337868476,
+      "endSeconds": 65.93751133786847,
+      "startFrame": 1885,
+      "endFrame": 1979
+    },
+    {
+      "id": "dimer-2",
+      "text": "Pause here and choose.",
+      "startSeconds": 66.22251133786848,
+      "endSeconds": 67.61751133786848,
+      "startFrame": 1986,
+      "endFrame": 2029
+    },
+    {
+      "id": "dimer-2",
+      "text": "If J is minus eight millielectronvolts,\nwhich multiplet lies lower?",
+      "startSeconds": 67.96251133786848,
+      "endSeconds": 72.52501133786848,
+      "startFrame": 2038,
+      "endFrame": 2176
+    },
+    {
+      "id": "dimer-answer-1",
+      "text": "The singlet is at −6 meV and the triplet\nis at +2 meV.",
+      "startSeconds": 80.99917800453515,
+      "endSeconds": 85.97417800453515,
+      "startFrame": 2429,
+      "endFrame": 2580
+    },
+    {
+      "id": "dimer-answer-1",
+      "text": "At J = 0 all four states coincide.",
+      "startSeconds": 86.55917800453516,
+      "endSeconds": 89.67417800453515,
+      "startFrame": 2596,
+      "endFrame": 2691
+    },
+    {
+      "id": "dimer-answer-1",
+      "text": "Switch to positive J and the triplet lies\nlower.",
+      "startSeconds": 90.23917800453515,
+      "endSeconds": 93.21417800453514,
+      "startFrame": 2707,
+      "endFrame": 2797
+    },
+    {
+      "id": "dimer-answer-1",
+      "text": "If a Hamiltonian counts each bond twice,\nits coefficient for one ordered pair",
+      "startSeconds": 93.65917800453515,
+      "endSeconds": 98.33417800453515,
+      "startFrame": 2809,
+      "endFrame": 2951
+    },
+    {
+      "id": "dimer-answer-1",
+      "text": "is half ours.",
+      "startSeconds": 98.39917800453514,
+      "endSeconds": 99.29417800453515,
+      "startFrame": 2951,
+      "endFrame": 2979
+    },
+    {
+      "id": "mechanisms-1",
+      "text": "For two fixed, orthogonal orbitals, the\nrepulsive Coulomb exchange integral K",
+      "startSeconds": 99.8758446712018,
+      "endSeconds": 105.41084467120182,
+      "startFrame": 2996,
+      "endFrame": 3163
+    },
+    {
+      "id": "mechanisms-1",
+      "text": "lowers the triplet relative to the singlet\nby 2K.",
+      "startSeconds": 105.7358446712018,
+      "endSeconds": 109.2508446712018,
+      "startFrame": 3172,
+      "endFrame": 3278
+    },
+    {
+      "id": "mechanisms-1",
+      "text": "Matching to the spin Hamiltonian gives\npositive J when K is positive.",
+      "startSeconds": 109.81584467120182,
+      "endSeconds": 114.39167800453514,
+      "startFrame": 3294,
+      "endFrame": 3432
+    },
+    {
+      "id": "mechanisms-2",
+      "text": "A different mechanism operates in a\ntwo-site hopping model.",
+      "startSeconds": 114.76251133786849,
+      "endSeconds": 118.15751133786848,
+      "startFrame": 3442,
+      "endFrame": 3545
+    },
+    {
+      "id": "mechanisms-2",
+      "text": "The singlet can briefly access double\noccupation, which costs U.",
+      "startSeconds": 118.60251133786848,
+      "endSeconds": 122.79751133786849,
+      "startFrame": 3558,
+      "endFrame": 3684
+    },
+    {
+      "id": "mechanisms-2",
+      "text": "For U much larger than |t|, this lowers\nits energy by about 4t²/U.",
+      "startSeconds": 123.10251133786849,
+      "endSeconds": 129.11751133786848,
+      "startFrame": 3693,
+      "endFrame": 3874
+    },
+    {
+      "id": "mechanisms-2",
+      "text": "The triplet lacks that channel, so the\neffective J is negative.",
+      "startSeconds": 129.36251133786848,
+      "endSeconds": 133.49251700680273,
+      "startFrame": 3880,
+      "endFrame": 4005
+    },
+    {
+      "id": "chain-1",
+      "text": "On a periodic ferromagnetic chain, lower\nthe spin once at one site.",
+      "startSeconds": 134.01584467120182,
+      "endSeconds": 137.9908446712018,
+      "startFrame": 4020,
+      "endFrame": 4140
+    },
+    {
+      "id": "chain-1",
+      "text": "Exchange moves that deviation to either\nneighbor.",
+      "startSeconds": 138.41584467120182,
+      "endSeconds": 140.97084467120183,
+      "startFrame": 4152,
+      "endFrame": 4230
+    },
+    {
+      "id": "chain-1",
+      "text": "Their Bloch phases combine to give ℏω =\n4JS sin²(ka/2).",
+      "startSeconds": 141.3358446712018,
+      "endSeconds": 148.23084467120182,
+      "startFrame": 4240,
+      "endFrame": 4447
+    },
+    {
+      "id": "chain-1",
+      "text": "Double a positive J.",
+      "startSeconds": 148.67584467120182,
+      "endSeconds": 149.9908446712018,
+      "startFrame": 4460,
+      "endFrame": 4500
+    },
+    {
+      "id": "chain-1",
+      "text": "What happens at the zone center and at the\nzone edge?",
+      "startSeconds": 150.4958446712018,
+      "endSeconds": 153.4308446712018,
+      "startFrame": 4514,
+      "endFrame": 4603
+    },
+    {
+      "id": "chain-answer-1",
+      "text": "The center stays at zero.",
+      "startSeconds": 161.9966836734694,
+      "endSeconds": 163.7716836734694,
+      "startFrame": 4859,
+      "endFrame": 4914
+    },
+    {
+      "id": "chain-answer-1",
+      "text": "At the edge the sine squared is one, so\nthe energy doubles.",
+      "startSeconds": 164.2166836734694,
+      "endSeconds": 167.97168367346939,
+      "startFrame": 4926,
+      "endFrame": 5040
+    },
+    {
+      "id": "chain-answer-1",
+      "text": "A finite ring samples this curve at\ndiscrete wavevectors.",
+      "startSeconds": 168.3766836734694,
+      "endSeconds": 171.8916836734694,
+      "startFrame": 5051,
+      "endFrame": 5157
+    },
+    {
+      "id": "chain-answer-1",
+      "text": "An odd ring misses the exact zone edge.",
+      "startSeconds": 172.2966836734694,
+      "endSeconds": 175.23168367346938,
+      "startFrame": 5168,
+      "endFrame": 5257
+    },
+    {
+      "id": "chain-answer-1",
+      "text": "In the Python lab you can test that by\ngoing from twelve sites to eleven.",
+      "startSeconds": 175.5766836734694,
+      "endSeconds": 180.0316836734694,
+      "startFrame": 5267,
+      "endFrame": 5401
+    },
+    {
+      "id": "transfer-1",
+      "text": "Now work backwards from a spectrum.",
+      "startSeconds": 180.59251133786847,
+      "endSeconds": 182.42751133786848,
+      "startFrame": 5417,
+      "endFrame": 5473
+    },
+    {
+      "id": "transfer-1",
+      "text": "The model dimer has a triplet ground\nstate.",
+      "startSeconds": 182.69251133786847,
+      "endSeconds": 184.9475113378685,
+      "startFrame": 5480,
+      "endFrame": 5549
+    },
+    {
+      "id": "transfer-1",
+      "text": "Its singlet sits five millielectronvolts\nhigher.",
+      "startSeconds": 185.15251133786848,
+      "endSeconds": 188.14751133786848,
+      "startFrame": 5554,
+      "endFrame": 5645
+    },
+    {
+      "id": "transfer-1",
+      "text": "Which value of J reproduces both the\nordering and the gap?",
+      "startSeconds": 188.4525113378685,
+      "endSeconds": 192.04834467120182,
+      "startFrame": 5653,
+      "endFrame": 5762
+    },
+    {
+      "id": "transfer-answer-1",
+      "text": "J is positive five millielectronvolts.",
+      "startSeconds": 200.61251133786848,
+      "endSeconds": 203.5075113378685,
+      "startFrame": 6018,
+      "endFrame": 6106
+    },
+    {
+      "id": "transfer-answer-1",
+      "text": "The singlet-minus-triplet gap is J in this\nconvention.",
+      "startSeconds": 203.87251133786847,
+      "endSeconds": 207.30751133786848,
+      "startFrame": 6116,
+      "endFrame": 6220
+    },
+    {
+      "id": "transfer-answer-1",
+      "text": "In a solid, several bonds and mechanisms\ncan shape one measured spectrum, and",
+      "startSeconds": 207.6325113378685,
+      "endSeconds": 212.55251133786848,
+      "startFrame": 6228,
+      "endFrame": 6377
+    },
+    {
+      "id": "transfer-answer-1",
+      "text": "an ordering temperature alone cannot\ndetermine all of them.",
+      "startSeconds": 212.55251133786848,
+      "endSeconds": 216.08251700680273,
+      "startFrame": 6376,
+      "endFrame": 6483
+    },
+    {
+      "id": "lab-1",
+      "text": "Use the explorer to cross J through zero,\nthen run the notebook.",
+      "startSeconds": 216.67584467120182,
+      "endSeconds": 220.3508446712018,
+      "startFrame": 6500,
+      "endFrame": 6611
+    },
+    {
+      "id": "lab-1",
+      "text": "Build the pair Hamiltonian from Pauli\nmatrices, compare the finite ring with",
+      "startSeconds": 220.57584467120182,
+      "endSeconds": 224.79584467120182,
+      "startFrame": 6617,
+      "endFrame": 6744
+    },
+    {
+      "id": "lab-1",
+      "text": "the analytic curve, and test where the\nhopping approximation breaks down.",
+      "startSeconds": 224.79584467120182,
+      "endSeconds": 228.6050113378685,
+      "startFrame": 6743,
+      "endFrame": 6859
+    }
+  ],
+  "summaryFrame": 6868,
+  "labFrame": 6492
+}

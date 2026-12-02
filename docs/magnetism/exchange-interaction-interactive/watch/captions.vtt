@@ -1,0 +1,201 @@
+WEBVTT
+
+00:00:00.343 --> 00:00:04.263
+Two spin states can have different
+energies even when the Coulomb force does
+
+00:00:04.263 --> 00:00:06.398
+not act directly on spin.
+
+00:00:06.743 --> 00:00:07.718
+How can that happen?
+
+00:00:08.003 --> 00:00:12.543
+We'll follow a pair of electrons, then see
+how the same coupling lets a spin
+
+00:00:12.543 --> 00:00:14.218
+disturbance travel through a chain.
+
+00:00:14.749 --> 00:00:18.189
+Exchange both electrons, including their
+spin labels, and the full
+
+00:00:18.189 --> 00:00:19.744
+wavefunction changes sign.
+
+00:00:20.229 --> 00:00:24.384
+The spin singlet is antisymmetric, so its
+spatial part is symmetric.
+
+00:00:24.709 --> 00:00:29.244
+A spin triplet is symmetric in spin, so
+its spatial part is antisymmetric.
+
+00:00:29.630 --> 00:00:33.790
+The antisymmetric spatial combination
+vanishes when the two coordinates
+
+00:00:33.790 --> 00:00:34.605
+coincide.
+
+00:00:34.990 --> 00:00:39.110
+Because the spatial probabilities differ,
+the average Coulomb repulsion can
+
+00:00:39.110 --> 00:00:39.745
+differ too.
+
+00:00:40.150 --> 00:00:44.390
+To describe the two spin levels at low
+energy, we can encode their splitting
+
+00:00:44.390 --> 00:00:46.453
+in one exchange coefficient, J.
+
+00:00:46.933 --> 00:00:55.208
+Count the bond once and write H = −J s₁ ·
+s₂, with spin in units of ℏ.
+
+00:00:55.693 --> 00:00:59.713
+Squaring the total spin shows that the dot
+product is one quarter in the
+
+00:00:59.713 --> 00:01:02.468
+triplet and minus three quarters in the
+singlet.
+
+00:01:02.863 --> 00:01:05.938
+Multiplying by −J gives the two energies.
+
+00:01:06.223 --> 00:01:07.618
+Pause here and choose.
+
+00:01:07.963 --> 00:01:12.525
+If J is minus eight millielectronvolts,
+which multiplet lies lower?
+
+00:01:20.999 --> 00:01:25.974
+The singlet is at −6 meV and the triplet
+is at +2 meV.
+
+00:01:26.559 --> 00:01:29.674
+At J = 0 all four states coincide.
+
+00:01:30.239 --> 00:01:33.214
+Switch to positive J and the triplet lies
+lower.
+
+00:01:33.659 --> 00:01:38.334
+If a Hamiltonian counts each bond twice,
+its coefficient for one ordered pair
+
+00:01:38.399 --> 00:01:39.294
+is half ours.
+
+00:01:39.876 --> 00:01:45.411
+For two fixed, orthogonal orbitals, the
+repulsive Coulomb exchange integral K
+
+00:01:45.736 --> 00:01:49.251
+lowers the triplet relative to the singlet
+by 2K.
+
+00:01:49.816 --> 00:01:54.392
+Matching to the spin Hamiltonian gives
+positive J when K is positive.
+
+00:01:54.763 --> 00:01:58.158
+A different mechanism operates in a
+two-site hopping model.
+
+00:01:58.603 --> 00:02:02.798
+The singlet can briefly access double
+occupation, which costs U.
+
+00:02:03.103 --> 00:02:09.118
+For U much larger than |t|, this lowers
+its energy by about 4t²/U.
+
+00:02:09.363 --> 00:02:13.493
+The triplet lacks that channel, so the
+effective J is negative.
+
+00:02:14.016 --> 00:02:17.991
+On a periodic ferromagnetic chain, lower
+the spin once at one site.
+
+00:02:18.416 --> 00:02:20.971
+Exchange moves that deviation to either
+neighbor.
+
+00:02:21.336 --> 00:02:28.231
+Their Bloch phases combine to give ℏω =
+4JS sin²(ka/2).
+
+00:02:28.676 --> 00:02:29.991
+Double a positive J.
+
+00:02:30.496 --> 00:02:33.431
+What happens at the zone center and at the
+zone edge?
+
+00:02:41.997 --> 00:02:43.772
+The center stays at zero.
+
+00:02:44.217 --> 00:02:47.972
+At the edge the sine squared is one, so
+the energy doubles.
+
+00:02:48.377 --> 00:02:51.892
+A finite ring samples this curve at
+discrete wavevectors.
+
+00:02:52.297 --> 00:02:55.232
+An odd ring misses the exact zone edge.
+
+00:02:55.577 --> 00:03:00.032
+In the Python lab you can test that by
+going from twelve sites to eleven.
+
+00:03:00.593 --> 00:03:02.428
+Now work backwards from a spectrum.
+
+00:03:02.693 --> 00:03:04.948
+The model dimer has a triplet ground
+state.
+
+00:03:05.153 --> 00:03:08.148
+Its singlet sits five millielectronvolts
+higher.
+
+00:03:08.453 --> 00:03:12.048
+Which value of J reproduces both the
+ordering and the gap?
+
+00:03:20.613 --> 00:03:23.508
+J is positive five millielectronvolts.
+
+00:03:23.873 --> 00:03:27.308
+The singlet-minus-triplet gap is J in this
+convention.
+
+00:03:27.633 --> 00:03:32.553
+In a solid, several bonds and mechanisms
+can shape one measured spectrum, and
+
+00:03:32.553 --> 00:03:36.083
+an ordering temperature alone cannot
+determine all of them.
+
+00:03:36.676 --> 00:03:40.351
+Use the explorer to cross J through zero,
+then run the notebook.
+
+00:03:40.576 --> 00:03:44.796
+Build the pair Hamiltonian from Pauli
+matrices, compare the finite ring with
+
+00:03:44.796 --> 00:03:48.605
+the analytic curve, and test where the
+hopping approximation breaks down.
