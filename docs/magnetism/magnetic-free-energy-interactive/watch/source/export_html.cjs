@@ -33,7 +33,7 @@ async function main() {
   const template = (integration, script, styles, contentId) => {
     const scriptHeader = `window.H5PIntegration = ${JSON.stringify({
       ...integration, baseUrl: '.', url: '.', ajax: {setFinished: '', contentUserData: ''},
-      saveFreq: false, libraryUrl: '',
+      postUserStatistics: false, saveFreq: false, libraryUrl: '',
     })};\n`;
     if (String(contentId) === '2') {
       return `<!doctype html>
