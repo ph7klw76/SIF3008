@@ -16,14 +16,18 @@ jekyll build --destination .preview/SIF3008
 python scripts/build_drude_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/drude-interactive/python
 python scripts/build_band_folding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/band-folding-interactive/python
 python scripts/build_tight_binding_lab.py --output-dir .preview/SIF3008/docs/electronic-structure/tight-binding-interactive/python
+python scripts/build_exchange_interaction_lab.py --output-dir .preview/SIF3008/docs/magnetism/exchange-interaction-interactive/python
 python scripts/check_tight_binding_model.py
 python scripts/check_drude_pages.py --build .preview/SIF3008
 python scripts/check_band_folding_pages.py --build .preview/SIF3008
 python scripts/check_tight_binding_pages.py --build .preview/SIF3008
+python scripts/check_exchange_interaction_pages.py --build .preview/SIF3008
 python -m http.server 8765 --bind 127.0.0.1 --directory .preview
 ```
 
 Open `http://127.0.0.1:8765/SIF3008/`. For the first Python run, allow JupyterLite to initialize and select **Python (Pyodide)** if prompted. The first session needs network access. Use the lab's download command to keep your work.
+
+For the exchange-interaction lesson, open `http://127.0.0.1:8765/SIF3008/docs/magnetism/exchange-interaction-interactive/`. You can also open the source HTML directly for the graphs and practice questions. Use the served preview for the browser Python lab.
 
 ## Publish and verify
 

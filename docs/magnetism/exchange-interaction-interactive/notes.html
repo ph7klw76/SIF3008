@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exchange interaction derivations | SIF3008</title>
+  <link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body class="notes-page">
+  <main class="shell notes-shell">
+    <header>
+      <p><a href="./index.html">← Exchange interaction lesson</a></p>
+      <h1>Exchange interaction derivations</h1>
+      <p>Follow the energy splitting from a pair of electrons to spin waves and domain walls. The models use localized spins, with each bond counted once.</p>
+    </header>
+
+    <nav aria-label="Derivations on this page">
+      <ul>
+        <li><a href="#direct">Direct exchange and orbital overlap</a></li>
+        <li><a href="#pair">Spin Hamiltonian and virtual hopping</a></li>
+        <li><a href="#temperature">Ordering temperatures</a></li>
+        <li><a href="#waves">Ferromagnetic spin waves</a></li>
+        <li><a href="#wall">Domain-wall profile and width</a></li>
+        <li><a href="#molecular">Optional H₂⁺ comparison</a></li>
+      </ul>
+    </nav>
+
+    <section id="direct" aria-labelledby="direct-title">
+      <h2 id="direct-title">Direct exchange and orbital overlap</h2>
+      <p>Exchanging the positions and spin labels of two electrons changes the sign of the total wavefunction. In the spin-independent model, an antisymmetric spin singlet therefore pairs with a symmetric spatial state. The three symmetric spin triplet states pair with an antisymmetric spatial state. The two spatial states give different probabilities for finding electrons near one another, so a spin-independent Coulomb interaction can split their energies.</p>
+      <p>Let <var>a</var> and <var>b</var> denote normalized orbitals and let <var>q</var> = |⟨<var>a</var>|<var>b</var>⟩|². Write |<var>ab</var>⟩ for the product with electron 1 in <var>a</var> and electron 2 in <var>b</var>. For distinct linearly independent orbitals, 0 ≤ <var>q</var> &lt; 1, and the normalized spatial combinations are</p>
+      <p class="equation">|ψ<sub>S</sub>⟩ = (|<var>ab</var>⟩ + |<var>ba</var>⟩) / √[2(1 + <var>q</var>)],<br>
+        |ψ<sub>T</sub>⟩ = (|<var>ab</var>⟩ − |<var>ba</var>⟩) / √[2(1 − <var>q</var>)].</p>
+      <p>For a particle-exchange-invariant Hamiltonian Ĥ, set <var>D</var> = ⟨<var>ab</var>|Ĥ|<var>ab</var>⟩ and <var>X</var> = ⟨<var>ab</var>|Ĥ|<var>ba</var>⟩. Exchange symmetry makes the two diagonal elements equal and the off-diagonal element real. Expanding the expectation values gives</p>
+      <p class="equation"><var>E</var><sub>S</sub> = (<var>D</var> + <var>X</var>) / (1 + <var>q</var>),<br>
+        <var>E</var><sub>T</sub> = (<var>D</var> − <var>X</var>) / (1 − <var>q</var>),<br>
+        <var>E</var><sub>T</sub> − <var>E</var><sub>S</sub> = 2(<var>qD</var> − <var>X</var>) / (1 − <var>q</var>²).</p>
+      <p>These are fixed-orbital expectation values. For orthogonal orbitals <var>q</var> = 0, the one-electron contributions to <var>X</var> vanish and the Coulomb exchange integral determines the splitting.</p>
+      <p class="equation"><var>K</var><sub>x</sub> = ⟨<var>ab</var>|<var>e</var>² / (4πε<sub>0</sub><var>r</var><sub>12</sub>)|<var>ba</var>⟩,<br>
+        <var>E</var><sub>T</sub> − <var>E</var><sub>S</sub> = −2<var>K</var><sub>x</sub>.</p>
+      <p>The repulsive Coulomb kernel gives <var>K</var><sub>x</sub> ≥ 0. This contribution favors the triplet. Orthogonality means the overlap integral is zero and still permits nonzero local products of the orbitals, which enter <var>K</var><sub>x</sub>. For nonorthogonal orbitals the normalization and one-electron terms both matter. If the two orbitals become identical, the antisymmetric spatial combination vanishes and the two-state derivation no longer applies.</p>
+    </section>
+
+    <section id="pair" aria-labelledby="pair-title">
+      <h2 id="pair-title">Spin Hamiltonian and virtual hopping</h2>
+      <p>Write <b>s</b><sub><var>i</var></sub> = <b>S</b><sub><var>i</var></sub>/ℏ for dimensionless spin operators. With every bond ⟨<var>ij</var>⟩ appearing once, the isotropic Heisenberg model is</p>
+      <p class="equation">Ĥ = −Σ<sub>⟨<var>ij</var>⟩</sub> <var>J</var><sub><var>ij</var></sub> <b>s</b><sub><var>i</var></sub> · <b>s</b><sub><var>j</var></sub>.</p>
+      <p>For a pair with spin ½ on each site, use 2<b>s</b><sub>1</sub> · <b>s</b><sub>2</sub> = <b>s</b><sub>tot</sub>² − <b>s</b><sub>1</sub>² − <b>s</b><sub>2</sub>². The dot product has eigenvalues +¼ in the triplet and −¾ in the singlet. Thus <var>E</var><sub>T</sub> = −<var>J</var>/4 and <var>E</var><sub>S</sub> = 3<var>J</var>/4 up to a common energy shift. A positive <var>J</var> favors the triplet, and a negative <var>J</var> favors the singlet. In the orthogonal fixed-orbital example, matching the splitting gives <var>J</var> = 2<var>K</var><sub>x</sub>.</p>
+      <p>The chapter also writes a sum over ordered pairs <var>i</var> ≠ <var>j</var>. If (1, 2) and (2, 1) both occur, each with coefficient <var>J</var><sub>ordered</sub>, then the corresponding bond coefficient is <var>J</var> = 2<var>J</var><sub>ordered</sub>. A second common convention puts a plus sign before the bond sum, which reverses the sign of the quoted <var>J</var>. Compare Hamiltonians before comparing numerical couplings.</p>
+      <h3>Why virtual hopping can favor the singlet</h3>
+      <p>Place two electrons on two sites with one orbital per site, hopping energy <var>t</var> and on-site repulsion <var>U</var> &gt; 0. When <var>U</var> ≫ |<var>t</var>|, one electron usually occupies each site. The spin singlet couples to states with double occupation through hopping. A single doubly occupied orbital requires a spin singlet, so the triplets have no such hopping channel. To second order, the singlet is lowered by 4<var>t</var>²/<var>U</var> and the triplets stay at zero in the chosen energy reference.</p>
+      <p class="equation"><var>E</var><sub>T</sub> − <var>E</var><sub>S</sub> = [√(<var>U</var>² + 16<var>t</var>²) − <var>U</var>] / 2 ≈ 4<var>t</var>²/<var>U</var>.</p>
+      <p>This gives <var>J</var> ≈ −4<var>t</var>²/<var>U</var> with the minus-sign convention on this page. The two-site result illustrates a kinetic mechanism. In an oxide, indirect exchange can involve ligand orbitals and additional energy scales. <a href="https://doi.org/10.1103/PhysRevB.37.9753">MacDonald, Girvin and Yoshioka on the Hubbard expansion</a> · <a href="https://doi.org/10.1103/PhysRev.115.2">Anderson on superexchange</a></p>
+    </section>
+
+    <section id="temperature" aria-labelledby="temperature-title">
+      <h2 id="temperature-title">Ordering temperatures</h2>
+      <p>In a uniform nearest-neighbor ferromagnet, replace each neighboring spin by its mean <var>m</var> = ⟨<var>s</var><sub><var>z</var></sub>⟩. The single-site term is −<var>b</var><var>s</var><sub><var>z</var></sub> with <var>b</var> = <var>zJm</var>. Here <var>z</var> is the number of magnetic neighbors and <var>b</var> has units of energy. The zero-field average of <var>s</var><sub><var>z</var></sub>² is <var>S</var>(<var>S</var> + 1)/3, so to linear order in <var>b</var>,</p>
+      <p class="equation"><var>m</var> ≈ <var>S</var>(<var>S</var> + 1)<var>b</var> / (3<var>k</var><sub>B</sub><var>T</var>),<br>
+        <var>k</var><sub>B</sub><var>T</var><sub>C</sub><sup>MF</sup> = <var>zJ S</var>(<var>S</var> + 1)/3.</p>
+      <p>The transition estimate follows when the linear self-consistency factor multiplying <var>m</var> reaches one. For a bipartite antiferromagnet coupled only between its two sublattices, assume equal and opposite sublattice moments. Then this calculation gives <var>k</var><sub>B</sub><var>T</var><sub>N</sub><sup>MF</sup> = <var>z</var>|<var>J</var>|<var>S</var>(<var>S</var> + 1)/3. Both expressions treat fluctuations through an average field.</p>
+      <ul>
+        <li><strong>Iron.</strong> Taking <var>T</var><sub>C</sub> ≈ 1043 K, <var>z</var> = 8 BCC nearest neighbors and the chapter’s trial <var>S</var> = ½ gives <var>J</var> ≈ 45 meV per bond, or 22 meV in the ordered-pair convention. This is the coupling a simplified mean-field model would need to reproduce the temperature. Iron has itinerant electrons, and a band spin splitting and a fitted bond coupling are different observables. <a href="https://doi.org/10.1063/1.1702873">Measurements of the iron Curie transition</a></li>
+        <li><strong>MnO.</strong> Mn²⁺ is high-spin with <var>S</var> = 5/2. Six oxygen neighbors describe its local ion coordination. The magnetic Mn sublattice is FCC, with twelve first Mn neighbors and six second Mn neighbors. A toy model retaining only the six second-neighbor Mn sites would turn the measured <var>T</var><sub>N</sub> ≈ 118 K into |<var>J</var>| ≈ 0.58 meV per bond. In MnO, multiple couplings contribute, including the 180° Mn–O–Mn path to second neighbors. Determining individual couplings requires additional evidence such as neutron scattering. <a href="https://doi.org/10.1088/1742-6596/862/1/012027">Ordering-temperature measurement</a> · <a href="https://doi.org/10.1103/PhysRevLett.116.197204">Magnetic pair-distribution measurement</a></li>
+      </ul>
+    </section>
+
+    <section id="waves" aria-labelledby="waves-title">
+      <h2 id="waves-title">Ferromagnetic spin waves</h2>
+      <p>Take a periodic chain of <var>N</var> ≥ 3 identical spins of length <var>S</var>, spacing <var>a</var> and nearest-neighbor <var>J</var> &gt; 0. Relative to the fully polarized state, |<var>n</var>⟩ is the normalized state with the spin projection lowered by one at site <var>n</var>. Two bonds raise the diagonal energy by <var>JS</var> each, and transverse exchange moves the spin lowering to either neighbor with amplitude −<var>JS</var>. The one-magnon Hamiltonian acts as</p>
+      <p class="equation">(Ĥ − <var>E</var><sub>FM</sub>) |<var>n</var>⟩ = <var>JS</var>(2|<var>n</var>⟩ − |<var>n</var> − 1⟩ − |<var>n</var> + 1⟩).</p>
+      <p>A Fourier state with amplitudes proportional to exp(i<var>kna</var>) is an eigenstate. The two neighbors contribute phases exp(±i<var>ka</var>), giving</p>
+      <p class="equation">ℏω(<var>k</var>) = 2<var>JS</var>[1 − cos(<var>ka</var>)] = 4<var>JS</var> sin²(<var>ka</var>/2),<br>
+        <var>k</var> = 2π<var>m</var> / (<var>Na</var>) for integer <var>m</var>, modulo 2π/<var>a</var>.</p>
+      <p>For |<var>ka</var>| ≪ 1, the energy is approximately <var>JS</var>(<var>ka</var>)². The zero at <var>k</var> = 0 follows from global spin-rotation symmetry, and the infinite-chain zone-edge energy is 4<var>JS</var>. A finite ring samples the zone edge only when <var>N</var> is even. This dispersion is exact in the one-magnon sector of the model and assumes a fully polarized ferromagnetic ground state.</p>
+    </section>
+
+    <section id="wall" aria-labelledby="wall-title">
+      <h2 id="wall-title">Domain-wall profile and width</h2>
+      <p>Consider a one-dimensional, 180° rotation of a unit magnetization between two opposite easy-axis orientations. Let θ be measured from the easy axis, with θ(−∞) = π and θ(+∞) = 0. The model retains exchange stiffness <var>A</var> &gt; 0 in J/m and uniaxial anisotropy <var>K</var><sub>u</sub> &gt; 0 in J/m³. Its local wall energy density is</p>
+      <p class="equation"><var>f</var> = <var>A</var>(dθ/d<var>x</var>)² + <var>K</var><sub>u</sub> sin²θ.</p>
+      <p>Minimizing the energy per unit area ∫<var>f</var> d<var>x</var> yields the first integral <var>A</var>(dθ/d<var>x</var>)² = <var>K</var><sub>u</sub> sin²θ. The integration constant is zero because both energy terms vanish far from the wall. Choosing the negative derivative for this orientation and placing the wall center at <var>x</var> = 0 gives</p>
+      <p class="equation">Δ = √(<var>A</var> / <var>K</var><sub>u</sub>),<br>
+        <var>m</var><sub>z</sub>(<var>x</var>) = tanh(<var>x</var>/Δ), &nbsp; <var>m</var><sub>y</sub>(<var>x</var>) = sech(<var>x</var>/Δ),<br>
+        δ<sub>w</sub> = πΔ.</p>
+      <p>The profile varies over the length Δ. The conventional width δ<sub>w</sub> follows by extrapolating the center slope |dθ/d<var>x</var>| = 1/Δ across an angle π. Increasing <var>A</var> by a factor of four doubles that width when anisotropy is fixed. Increasing <var>K</var><sub>u</sub> by a factor of four halves it. Dipolar energy, geometry, thermal effects and external fields can alter actual walls.</p>
+    </section>
+
+    <section id="molecular" aria-labelledby="molecular-title">
+      <h2 id="molecular-title">Optional H₂⁺ comparison</h2>
+      <p>H₂⁺ has one electron and two protons. Symmetric and antisymmetric combinations of localized <var>1s</var> orbitals here describe bonding and antibonding of a single electron. The off-diagonal Hamiltonian element gives the orbital coupling between the two centers.</p>
+      <p>Freeze the proton positions and use fixed hydrogenic <var>1s</var> orbitals, normalized as (π<var>a</var><sub>0</sub>³)<sup>−1/2</sup> exp(−<var>r</var>/<var>a</var><sub>0</sub>). Let <var>x</var> = <var>R</var>/<var>a</var><sub>0</sub> &gt; 0 for separation <var>R</var>. In Hartrees, with proton repulsion included in the Hamiltonian, the two-orbital matrix elements and overlap are</p>
+      <p class="equation"><var>s</var> = (1 + <var>x</var> + <var>x</var>²/3) exp(−<var>x</var>),<br>
+        <var>H</var><sub>AA</sub> = −½ + (1 + 1/<var>x</var>) exp(−2<var>x</var>),<br>
+        <var>H</var><sub>AB</sub> = −<var>s</var>/2 − (1 + <var>x</var>) exp(−<var>x</var>) + <var>s</var>/<var>x</var>,<br>
+        <var>E</var><sub>±</sub> = (<var>H</var><sub>AA</sub> ± <var>H</var><sub>AB</sub>) / (1 ± <var>s</var>).</p>
+      <p>The generalized eigenvalue problem uses <var>H</var><sub>AA</sub> = <var>H</var><sub>BB</sub> and a nonidentity overlap matrix. As <var>R</var> grows, <var>s</var> and <var>H</var><sub>AB</sub> vanish, so both energies approach the isolated hydrogen value of −½ Hartree. At <var>R</var> = 0 the basis collapses and the proton term diverges. At finite separation the energies are variational estimates in a fixed, two-function basis and omit nuclear motion.</p>
+    </section>
+
+    <footer>
+      <p><a href="./index.html#explore">Return to the model explorer</a> · <a href="https://github.com/ph7klw76/SIF3008/blob/main/docs/magnetism/exchange-interaction.md">Original SIF3008 chapter source</a></p>
+    </footer>
+  </main>
+</body>
+</html>

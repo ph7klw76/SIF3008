@@ -49,6 +49,18 @@ How does a metal respond when an electric field switches on, and why do only ele
 - Predict how doubling electron density changes the Fermi radius, then check your reasoning in the timed video activity.
 - Test the model with live sliders or run the Python notebook and explain where the free-electron picture breaks down.
 
+## Explore exchange interaction
+
+When the exchange coupling changes sign, which of two spin states has the lower energy? Predict the level ordering, then use the model and Python lab to test it.
+
+[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/magnetism/exchange-interaction-interactive/python/lab/index.html?path=exchange-interaction-lab.ipynb)
+
+[Interactive lesson source](docs/magnetism/exchange-interaction-interactive/index.html) · [Derivations](docs/magnetism/exchange-interaction-interactive/notes.html) · [Download the Python notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb)
+
+- Use the exchange Hamiltonian to predict the singlet and triplet energies and degeneracies.
+- Explain how a product state with opposite spin projections combines the singlet and one triplet state.
+- Relate the two-spin result to a spin chain and explain the model’s limits for a solid.
+
 ## Course chapters
 
 | Chapter | Topics |
@@ -97,6 +109,16 @@ The [course index](docs/README.md) includes all notes, [questions and answers](d
 | [Python lab](docs/electronic-structure/drude-interactive/lab/drude-lab.ipynb) | Electron transport and Fermi-gas calculations |
 | [Verification](docs/electronic-structure/drude-interactive/verification.json) | Playback, quiz, and model checks for this lecture edition |
 | [Pages workflow](.github/workflows/pages.yml) | Check, publish, and verify the course site |
+
+## Exchange-interaction lesson source map
+
+| Location | Purpose |
+| --- | --- |
+| [Exchange notes](docs/magnetism/exchange-interaction.md) | Two-electron exchange, Heisenberg coupling, and magnetic materials |
+| [Interactive lesson](docs/magnetism/exchange-interaction-interactive/index.html) | Predictions, model explorer, practice feedback, and lab launch |
+| [Companion derivations](docs/magnetism/exchange-interaction-interactive/notes.html) | Exchange integrals, sign conventions, ordering estimates, spin waves, and domain walls |
+| [Canonical Python model](docs/magnetism/exchange-interaction-interactive/lab/exchange_model.py) and [notebook](docs/magnetism/exchange-interaction-interactive/lab/exchange-interaction-lab.ipynb) | Spin spectra, spin waves, and independent numerical checks |
+| [Build the browser lab](scripts/build_exchange_interaction_lab.py) and [check Pages output](scripts/check_exchange_interaction_pages.py) | JupyterLite packaging and route verification |
 
 ## Build and run
 

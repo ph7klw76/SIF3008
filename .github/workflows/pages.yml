@@ -31,10 +31,12 @@ jobs:
       - run: python scripts/build_drude_lab.py --output-dir _pages/docs/electronic-structure/drude-interactive/python
       - run: python scripts/build_band_folding_lab.py --output-dir _pages/docs/electronic-structure/band-folding-interactive/python
       - run: python scripts/build_tight_binding_lab.py --output-dir _pages/docs/electronic-structure/tight-binding-interactive/python
+      - run: python scripts/build_exchange_interaction_lab.py --output-dir _pages/docs/magnetism/exchange-interaction-interactive/python
       - run: python scripts/check_tight_binding_model.py
       - run: python scripts/check_drude_pages.py --build _pages
       - run: python scripts/check_band_folding_pages.py --build _pages
       - run: python scripts/check_tight_binding_pages.py --build _pages
+      - run: python scripts/check_exchange_interaction_pages.py --build _pages
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
@@ -77,3 +79,4 @@ jobs:
           python scripts/check_drude_pages.py --site-url "$COURSE_URL"
           python scripts/check_band_folding_pages.py --site-url "$COURSE_URL"
           python scripts/check_tight_binding_pages.py --site-url "$COURSE_URL"
+          python scripts/check_exchange_interaction_pages.py --site-url "$COURSE_URL"

@@ -3,6 +3,8 @@ permalink: "/exchange_interaction.html"
 ---
 # Exchange Interaction Energy and Its Integral in Magnetism in Solids
 
+<a href="{{ '/docs/magnetism/exchange-interaction-interactive/' | relative_url }}">Explore the exchange-interaction lesson</a> for predictions, the model explorer, and the Python lab.
+
 ## Introduction
 Magnetism in solids arises from the collective behavior of electron spins and their interactions. At the heart of this phenomenon is the exchange interaction energy, a quantum mechanical effect that governs the alignment of electron spins in materials. This blog delves into the detailed principles and mathematical derivations of exchange interaction energy, providing realistic examples and calculations involving real ferromagnetic and paramagnetic materials.
 
