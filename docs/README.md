@@ -25,6 +25,7 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 
 - [Nearly free-electron model](electronic-structure/nearly-free-electron-model.md)
 - [Kronig–Penney model](electronic-structure/kronig-penney-model.md)
+  - [Watch & Question, model explorer and Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/) · [Lesson source](electronic-structure/kronig-penney-interactive/index.html)
 - [Deriving the Kronig–Penney delta-comb model](electronic-structure/kronig-penney-delta-comb-derivation.md)
 - [Effective mass](electronic-structure/effective-mass.md)
 - [Reciprocal space and density of states](electronic-structure/reciprocal-space-and-density-of-states.md)

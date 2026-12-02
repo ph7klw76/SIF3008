@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "video": {
+    "kind": "mp4",
+    "url": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/media/kronig-penney.mp4",
+    "path": "media/kronig-penney.mp4",
+    "fps": 30,
+    "renderedFrames": 8001,
+    "renderedSeconds": 266.7,
+    "renderedSha256": "bc4a5a4e7c47a08ca396a046d87d14cb4afd748d09826891c3fff57a30b64f5f"
+  },
+  "h5p": {
+    "player": "h5p/player.html",
+    "download": "h5p/kronig-penney-interactive-video.h5p"
+  },
+  "chapters": [
+    {
+      "id": "intro",
+      "title": "What opens a gap?",
+      "startFrame": 0,
+      "endFrame": 860
+    },
+    {
+      "id": "limit",
+      "title": "The delta-comb limit",
+      "startFrame": 860,
+      "endFrame": 1942
+    },
+    {
+      "id": "bloch",
+      "title": "Matching and Bloch phase",
+      "startFrame": 1942,
+      "endFrame": 3457
+    },
+    {
+      "id": "criterion",
+      "title": "The discriminant test",
+      "startFrame": 3457,
+      "endFrame": 4853
+    },
+    {
+      "id": "dispersion",
+      "title": "A worked band-gap calculation",
+      "startFrame": 4853,
+      "endFrame": 6434
+    },
+    {
+      "id": "transfer",
+      "title": "Predicting what changes",
+      "startFrame": 6434,
+      "endFrame": 7487
+    },
+    {
+      "id": "recap",
+      "title": "Python transfer problem",
+      "startFrame": 7487,
+      "endFrame": 8001
+    }
+  ],
+  "questions": [
+    {
+      "id": "folding",
+      "text": "Does folding a free-electron parabola open a gap?",
+      "options": [
+        "Yes. A gap opens at the zone edge.",
+        "No. The folded branches still touch."
+      ],
+      "correct": 1,
+      "holdSeconds": 8,
+      "feedback": "Folding relabels wavevectors. The free branches retain the same energy at the zone edge.",
+      "reviewScene": "intro",
+      "questionFrame": 620,
+      "revealFrame": 860,
+      "reviewFrame": 0
+    },
+    {
+      "id": "raise-p",
+      "text": "Which edge moves as P rises from 2 to 10?",
+      "options": [
+        "The lower edge",
+        "The upper edge",
+        "Both edges"
+      ],
+      "correct": 1,
+      "holdSeconds": 8,
+      "feedback": "The upper edge rises. A state with nodes at the spikes leaves the lower edge at x = π.",
+      "reviewScene": "bloch",
+      "questionFrame": 6194,
+      "revealFrame": 6434,
+      "reviewFrame": 1942
+    }
+  ]
+}
