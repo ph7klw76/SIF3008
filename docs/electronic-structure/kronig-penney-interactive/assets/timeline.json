@@ -1,0 +1,4032 @@
+{
+  "status": "measured",
+  "timingMode": "original",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 8001,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "Kronig–Penney Model",
+      "startFrame": 0,
+      "endFrame": 860,
+      "beats": [
+        {
+          "startFrame": 620,
+          "endFrame": 860,
+          "text": "Does folding a free-electron parabola open a gap?",
+          "kind": "question",
+          "options": [
+            "Yes. A gap opens at the zone edge.",
+            "No. The folded branches still touch."
+          ]
+        }
+      ],
+      "eyebrow": "SIF3008 · Solid State Physics"
+    },
+    {
+      "id": "limit",
+      "title": "From rectangles to delta barriers",
+      "startFrame": 860,
+      "endFrame": 1942,
+      "beats": [
+        {
+          "startFrame": 880,
+          "endFrame": 1111,
+          "text": "Folding leaves the crossing intact.",
+          "kind": "answer"
+        }
+      ]
+    },
+    {
+      "id": "bloch",
+      "title": "Propagate one unit cell",
+      "startFrame": 1942,
+      "endFrame": 3457,
+      "beats": []
+    },
+    {
+      "id": "criterion",
+      "title": "Which energies are allowed?",
+      "startFrame": 3457,
+      "endFrame": 4853,
+      "beats": [
+        {
+          "startFrame": 4435,
+          "endFrame": 4829,
+          "text": "At fixed k, solve F(E) − cos(ka) = 0.",
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "dispersion",
+      "title": "Read the first band gap",
+      "startFrame": 4853,
+      "endFrame": 5825,
+      "beats": []
+    },
+    {
+      "id": "predict",
+      "title": "Change the barrier strength",
+      "startFrame": 5825,
+      "endFrame": 6434,
+      "beats": [
+        {
+          "startFrame": 6194,
+          "endFrame": 6434,
+          "text": "Which edge moves as P rises from 2 to 10?",
+          "kind": "question",
+          "options": [
+            "The lower edge",
+            "The upper edge",
+            "Both edges"
+          ]
+        }
+      ],
+      "visual": "dispersion.png"
+    },
+    {
+      "id": "transfer",
+      "title": "The lower edge stays fixed",
+      "startFrame": 6434,
+      "endFrame": 7487,
+      "beats": [
+        {
+          "startFrame": 6864,
+          "endFrame": 7463,
+          "text": "At fixed a, the first gap grows from 1.005 to 2.789 eV.",
+          "kind": "answer"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "title": "Rebuild the calculation",
+      "startFrame": 7487,
+      "endFrame": 8001,
+      "beats": []
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What opens a gap?",
+      "frame": 0
+    },
+    {
+      "title": "The delta-comb limit",
+      "frame": 860
+    },
+    {
+      "title": "Matching and Bloch phase",
+      "frame": 1942
+    },
+    {
+      "title": "The discriminant test",
+      "frame": 3457
+    },
+    {
+      "title": "A worked band-gap calculation",
+      "frame": 4853
+    },
+    {
+      "title": "Predicting what changes",
+      "frame": 6434
+    },
+    {
+      "title": "Python transfer problem",
+      "frame": 7487
+    }
+  ],
+  "questions": [
+    {
+      "id": "folding",
+      "text": "Does folding a free-electron parabola open a gap?",
+      "options": [
+        "Yes. A gap opens at the zone edge.",
+        "No. The folded branches still touch."
+      ],
+      "correct": 1,
+      "holdSeconds": 8,
+      "feedback": "Folding relabels wavevectors. The free branches retain the same energy at the zone edge.",
+      "reviewScene": "intro",
+      "questionFrame": 620,
+      "revealFrame": 860,
+      "reviewFrame": 0
+    },
+    {
+      "id": "raise-p",
+      "text": "Which edge moves as P rises from 2 to 10?",
+      "options": [
+        "The lower edge",
+        "The upper edge",
+        "Both edges"
+      ],
+      "correct": 1,
+      "holdSeconds": 8,
+      "feedback": "The upper edge rises. A state with nodes at the spikes leaves the lower edge at x = π.",
+      "reviewScene": "bloch",
+      "questionFrame": 6194,
+      "revealFrame": 6434,
+      "reviewFrame": 1942
+    }
+  ],
+  "utterances": [
+    {
+      "id": "intro-01",
+      "text": "A free electron can have any positive energy. In a repeating array of barriers, entire energy intervals become inaccessible. We’ll use the Kronig–Penney model to calculate the first gap.",
+      "startFrame": 20,
+      "endFrame": 374,
+      "words": [
+        {
+          "text": "A",
+          "startFrame": 24,
+          "endFrame": 24
+        },
+        {
+          "text": "free",
+          "startFrame": 27,
+          "endFrame": 33
+        },
+        {
+          "text": "electron",
+          "startFrame": 34,
+          "endFrame": 49
+        },
+        {
+          "text": "can",
+          "startFrame": 52,
+          "endFrame": 55
+        },
+        {
+          "text": "have",
+          "startFrame": 57,
+          "endFrame": 61
+        },
+        {
+          "text": "any",
+          "startFrame": 67,
+          "endFrame": 70
+        },
+        {
+          "text": "positive",
+          "startFrame": 73,
+          "endFrame": 87
+        },
+        {
+          "text": "energy.",
+          "startFrame": 88,
+          "endFrame": 98
+        },
+        {
+          "text": "In",
+          "startFrame": 108,
+          "endFrame": 109
+        },
+        {
+          "text": "a",
+          "startFrame": 111,
+          "endFrame": 112
+        },
+        {
+          "text": "repeating",
+          "startFrame": 114,
+          "endFrame": 126
+        },
+        {
+          "text": "array",
+          "startFrame": 128,
+          "endFrame": 135
+        },
+        {
+          "text": "of",
+          "startFrame": 136,
+          "endFrame": 138
+        },
+        {
+          "text": "barriers,",
+          "startFrame": 141,
+          "endFrame": 155
+        },
+        {
+          "text": "entire",
+          "startFrame": 167,
+          "endFrame": 181
+        },
+        {
+          "text": "energy",
+          "startFrame": 187,
+          "endFrame": 196
+        },
+        {
+          "text": "intervals",
+          "startFrame": 199,
+          "endFrame": 210
+        },
+        {
+          "text": "become",
+          "startFrame": 212,
+          "endFrame": 221
+        },
+        {
+          "text": "inaccessible.",
+          "startFrame": 226,
+          "endFrame": 245
+        },
+        {
+          "text": "We'll",
+          "startFrame": 259,
+          "endFrame": 264
+        },
+        {
+          "text": "use",
+          "startFrame": 268,
+          "endFrame": 271
+        },
+        {
+          "text": "the",
+          "startFrame": 273,
+          "endFrame": 276
+        },
+        {
+          "text": "Kroh-nig",
+          "startFrame": 278,
+          "endFrame": 294
+        },
+        {
+          "text": "Penny",
+          "startFrame": 297,
+          "endFrame": 304
+        },
+        {
+          "text": "model",
+          "startFrame": 306,
+          "endFrame": 314
+        },
+        {
+          "text": "to",
+          "startFrame": 323,
+          "endFrame": 325
+        },
+        {
+          "text": "calculate",
+          "startFrame": 328,
+          "endFrame": 343
+        },
+        {
+          "text": "the",
+          "startFrame": 345,
+          "endFrame": 346
+        },
+        {
+          "text": "first",
+          "startFrame": 350,
+          "endFrame": 358
+        },
+        {
+          "text": "gap.",
+          "startFrame": 361,
+          "endFrame": 368
+        }
+      ]
+    },
+    {
+      "id": "intro-02",
+      "text": "Before we add any barriers, suppose we just fold the free electron parabola into the first Brillouin zone. Does folding alone open a gap?",
+      "startFrame": 384,
+      "endFrame": 610,
+      "words": [
+        {
+          "text": "Before",
+          "startFrame": 386,
+          "endFrame": 394
+        },
+        {
+          "text": "we",
+          "startFrame": 395,
+          "endFrame": 397
+        },
+        {
+          "text": "add",
+          "startFrame": 400,
+          "endFrame": 403
+        },
+        {
+          "text": "any",
+          "startFrame": 407,
+          "endFrame": 410
+        },
+        {
+          "text": "barriers,",
+          "startFrame": 413,
+          "endFrame": 425
+        },
+        {
+          "text": "suppose",
+          "startFrame": 434,
+          "endFrame": 443
+        },
+        {
+          "text": "we",
+          "startFrame": 444,
+          "endFrame": 446
+        },
+        {
+          "text": "just",
+          "startFrame": 448,
+          "endFrame": 452
+        },
+        {
+          "text": "fold",
+          "startFrame": 454,
+          "endFrame": 461
+        },
+        {
+          "text": "the",
+          "startFrame": 463,
+          "endFrame": 465
+        },
+        {
+          "text": "free",
+          "startFrame": 466,
+          "endFrame": 471
+        },
+        {
+          "text": "electron",
+          "startFrame": 473,
+          "endFrame": 484
+        },
+        {
+          "text": "parabola",
+          "startFrame": 486,
+          "endFrame": 499
+        },
+        {
+          "text": "into",
+          "startFrame": 502,
+          "endFrame": 507
+        },
+        {
+          "text": "the",
+          "startFrame": 509,
+          "endFrame": 510
+        },
+        {
+          "text": "first",
+          "startFrame": 513,
+          "endFrame": 520
+        },
+        {
+          "text": "Brillouin",
+          "startFrame": 524,
+          "endFrame": 534
+        },
+        {
+          "text": "zone.",
+          "startFrame": 536,
+          "endFrame": 543
+        },
+        {
+          "text": "Does",
+          "startFrame": 557,
+          "endFrame": 562
+        },
+        {
+          "text": "folding",
+          "startFrame": 565,
+          "endFrame": 575
+        },
+        {
+          "text": "alone",
+          "startFrame": 578,
+          "endFrame": 587
+        },
+        {
+          "text": "open",
+          "startFrame": 593,
+          "endFrame": 597
+        },
+        {
+          "text": "a",
+          "startFrame": 600,
+          "endFrame": 600
+        },
+        {
+          "text": "gap?",
+          "startFrame": 602,
+          "endFrame": 608
+        }
+      ]
+    },
+    {
+      "id": "limit-01",
+      "text": "Folding only relabels wavevectors. The branches still touch. To change their energies, we now change the potential.",
+      "startFrame": 880,
+      "endFrame": 1111,
+      "words": [
+        {
+          "text": "Folding",
+          "startFrame": 882,
+          "endFrame": 892
+        },
+        {
+          "text": "only",
+          "startFrame": 897,
+          "endFrame": 902
+        },
+        {
+          "text": "relabels",
+          "startFrame": 905,
+          "endFrame": 922
+        },
+        {
+          "text": "wavevectors.",
+          "startFrame": 925,
+          "endFrame": 943
+        },
+        {
+          "text": "The",
+          "startFrame": 960,
+          "endFrame": 962
+        },
+        {
+          "text": "branches",
+          "startFrame": 964,
+          "endFrame": 977
+        },
+        {
+          "text": "still",
+          "startFrame": 979,
+          "endFrame": 987
+        },
+        {
+          "text": "touch.",
+          "startFrame": 989,
+          "endFrame": 997
+        },
+        {
+          "text": "To",
+          "startFrame": 1015,
+          "endFrame": 1018
+        },
+        {
+          "text": "change",
+          "startFrame": 1021,
+          "endFrame": 1030
+        },
+        {
+          "text": "their",
+          "startFrame": 1033,
+          "endFrame": 1038
+        },
+        {
+          "text": "energies,",
+          "startFrame": 1041,
+          "endFrame": 1054
+        },
+        {
+          "text": "we",
+          "startFrame": 1064,
+          "endFrame": 1066
+        },
+        {
+          "text": "now",
+          "startFrame": 1069,
+          "endFrame": 1074
+        },
+        {
+          "text": "change",
+          "startFrame": 1078,
+          "endFrame": 1087
+        },
+        {
+          "text": "the",
+          "startFrame": 1090,
+          "endFrame": 1092
+        },
+        {
+          "text": "potential.",
+          "startFrame": 1093,
+          "endFrame": 1107
+        }
+      ]
+    },
+    {
+      "id": "limit-02",
+      "text": "Start with identical rectangular barriers separated by a period a. Shrink their width while increasing their height, keeping the area U fixed. The limit is a comb of delta barriers. U has units of energy times length.",
+      "startFrame": 1121,
+      "endFrame": 1552,
+      "words": [
+        {
+          "text": "Start",
+          "startFrame": 1125,
+          "endFrame": 1132
+        },
+        {
+          "text": "with",
+          "startFrame": 1134,
+          "endFrame": 1138
+        },
+        {
+          "text": "identical",
+          "startFrame": 1140,
+          "endFrame": 1156
+        },
+        {
+          "text": "rectangular",
+          "startFrame": 1159,
+          "endFrame": 1177
+        },
+        {
+          "text": "barriers",
+          "startFrame": 1179,
+          "endFrame": 1191
+        },
+        {
+          "text": "separated",
+          "startFrame": 1194,
+          "endFrame": 1208
+        },
+        {
+          "text": "by",
+          "startFrame": 1210,
+          "endFrame": 1214
+        },
+        {
+          "text": "a",
+          "startFrame": 1217,
+          "endFrame": 1218
+        },
+        {
+          "text": "period",
+          "startFrame": 1221,
+          "endFrame": 1231
+        },
+        {
+          "text": "ay.",
+          "startFrame": 1239,
+          "endFrame": 1241
+        },
+        {
+          "text": "Shrink",
+          "startFrame": 1262,
+          "endFrame": 1269
+        },
+        {
+          "text": "their",
+          "startFrame": 1272,
+          "endFrame": 1276
+        },
+        {
+          "text": "width",
+          "startFrame": 1279,
+          "endFrame": 1287
+        },
+        {
+          "text": "while",
+          "startFrame": 1298,
+          "endFrame": 1303
+        },
+        {
+          "text": "increasing",
+          "startFrame": 1305,
+          "endFrame": 1320
+        },
+        {
+          "text": "their",
+          "startFrame": 1321,
+          "endFrame": 1326
+        },
+        {
+          "text": "height,",
+          "startFrame": 1328,
+          "endFrame": 1335
+        },
+        {
+          "text": "keeping",
+          "startFrame": 1348,
+          "endFrame": 1357
+        },
+        {
+          "text": "the",
+          "startFrame": 1359,
+          "endFrame": 1362
+        },
+        {
+          "text": "area",
+          "startFrame": 1366,
+          "endFrame": 1374
+        },
+        {
+          "text": "you",
+          "startFrame": 1377,
+          "endFrame": 1380
+        },
+        {
+          "text": "fixed.",
+          "startFrame": 1383,
+          "endFrame": 1393
+        },
+        {
+          "text": "The",
+          "startFrame": 1407,
+          "endFrame": 1409
+        },
+        {
+          "text": "limit",
+          "startFrame": 1411,
+          "endFrame": 1419
+        },
+        {
+          "text": "is",
+          "startFrame": 1423,
+          "endFrame": 1425
+        },
+        {
+          "text": "a",
+          "startFrame": 1427,
+          "endFrame": 1428
+        },
+        {
+          "text": "comb",
+          "startFrame": 1430,
+          "endFrame": 1438
+        },
+        {
+          "text": "of",
+          "startFrame": 1440,
+          "endFrame": 1441
+        },
+        {
+          "text": "delta",
+          "startFrame": 1444,
+          "endFrame": 1454
+        },
+        {
+          "text": "barriers.",
+          "startFrame": 1455,
+          "endFrame": 1468
+        },
+        {
+          "text": "You",
+          "startFrame": 1493,
+          "endFrame": 1497
+        },
+        {
+          "text": "has",
+          "startFrame": 1500,
+          "endFrame": 1504
+        },
+        {
+          "text": "units",
+          "startFrame": 1510,
+          "endFrame": 1516
+        },
+        {
+          "text": "of",
+          "startFrame": 1518,
+          "endFrame": 1519
+        },
+        {
+          "text": "energy",
+          "startFrame": 1521,
+          "endFrame": 1530
+        },
+        {
+          "text": "times",
+          "startFrame": 1532,
+          "endFrame": 1542
+        },
+        {
+          "text": "length.",
+          "startFrame": 1543,
+          "endFrame": 1551
+        }
+      ]
+    },
+    {
+      "id": "limit-03",
+      "text": "We describe their strength with the dimensionless number P, equal to m U a divided by ℏ squared. Between barriers, the electron moves as a free particle.",
+      "startFrame": 1562,
+      "endFrame": 1918,
+      "words": [
+        {
+          "text": "We",
+          "startFrame": 1565,
+          "endFrame": 1568
+        },
+        {
+          "text": "describe",
+          "startFrame": 1570,
+          "endFrame": 1581
+        },
+        {
+          "text": "their",
+          "startFrame": 1583,
+          "endFrame": 1587
+        },
+        {
+          "text": "strength",
+          "startFrame": 1588,
+          "endFrame": 1598
+        },
+        {
+          "text": "with",
+          "startFrame": 1600,
+          "endFrame": 1604
+        },
+        {
+          "text": "the",
+          "startFrame": 1605,
+          "endFrame": 1607
+        },
+        {
+          "text": "dimensionless",
+          "startFrame": 1609,
+          "endFrame": 1626
+        },
+        {
+          "text": "number",
+          "startFrame": 1629,
+          "endFrame": 1636
+        },
+        {
+          "text": "pee,",
+          "startFrame": 1639,
+          "endFrame": 1646
+        },
+        {
+          "text": "equal",
+          "startFrame": 1660,
+          "endFrame": 1667
+        },
+        {
+          "text": "to",
+          "startFrame": 1669,
+          "endFrame": 1672
+        },
+        {
+          "text": "em",
+          "startFrame": 1678,
+          "endFrame": 1688
+        },
+        {
+          "text": "times",
+          "startFrame": 1693,
+          "endFrame": 1705
+        },
+        {
+          "text": "you",
+          "startFrame": 1709,
+          "endFrame": 1713
+        },
+        {
+          "text": "times",
+          "startFrame": 1717,
+          "endFrame": 1726
+        },
+        {
+          "text": "ay,",
+          "startFrame": 1734,
+          "endFrame": 1738
+        },
+        {
+          "text": "divided",
+          "startFrame": 1747,
+          "endFrame": 1759
+        },
+        {
+          "text": "by",
+          "startFrame": 1762,
+          "endFrame": 1765
+        },
+        {
+          "text": "h",
+          "startFrame": 1776,
+          "endFrame": 1777
+        },
+        {
+          "text": "bar",
+          "startFrame": 1779,
+          "endFrame": 1785
+        },
+        {
+          "text": "squared.",
+          "startFrame": 1788,
+          "endFrame": 1800
+        },
+        {
+          "text": "Between",
+          "startFrame": 1812,
+          "endFrame": 1822
+        },
+        {
+          "text": "barriers,",
+          "startFrame": 1825,
+          "endFrame": 1839
+        },
+        {
+          "text": "the",
+          "startFrame": 1851,
+          "endFrame": 1854
+        },
+        {
+          "text": "electron",
+          "startFrame": 1855,
+          "endFrame": 1870
+        },
+        {
+          "text": "moves",
+          "startFrame": 1873,
+          "endFrame": 1881
+        },
+        {
+          "text": "as",
+          "startFrame": 1886,
+          "endFrame": 1888
+        },
+        {
+          "text": "a",
+          "startFrame": 1890,
+          "endFrame": 1891
+        },
+        {
+          "text": "free",
+          "startFrame": 1893,
+          "endFrame": 1899
+        },
+        {
+          "text": "particle.",
+          "startFrame": 1902,
+          "endFrame": 1914
+        }
+      ]
+    },
+    {
+      "id": "bloch-01",
+      "text": "Start just to the right of one spike. Propagate the wavefunction freely across the cell, then apply the jump at the next spike. The wavefunction stays continuous. Its slope changes by two m U over ℏ squared times the wavefunction at the spike.",
+      "startFrame": 1962,
+      "endFrame": 2461,
+      "words": [
+        {
+          "text": "Start",
+          "startFrame": 1966,
+          "endFrame": 1973
+        },
+        {
+          "text": "just",
+          "startFrame": 1978,
+          "endFrame": 1984
+        },
+        {
+          "text": "to",
+          "startFrame": 1986,
+          "endFrame": 1987
+        },
+        {
+          "text": "the",
+          "startFrame": 1989,
+          "endFrame": 1991
+        },
+        {
+          "text": "right",
+          "startFrame": 1993,
+          "endFrame": 1999
+        },
+        {
+          "text": "of",
+          "startFrame": 2003,
+          "endFrame": 2004
+        },
+        {
+          "text": "one",
+          "startFrame": 2011,
+          "endFrame": 2014
+        },
+        {
+          "text": "spike.",
+          "startFrame": 2017,
+          "endFrame": 2026
+        },
+        {
+          "text": "Propagate",
+          "startFrame": 2047,
+          "endFrame": 2062
+        },
+        {
+          "text": "the",
+          "startFrame": 2064,
+          "endFrame": 2066
+        },
+        {
+          "text": "wave",
+          "startFrame": 2068,
+          "endFrame": 2073
+        },
+        {
+          "text": "function",
+          "startFrame": 2075,
+          "endFrame": 2085
+        },
+        {
+          "text": "freely",
+          "startFrame": 2089,
+          "endFrame": 2100
+        },
+        {
+          "text": "across",
+          "startFrame": 2104,
+          "endFrame": 2114
+        },
+        {
+          "text": "the",
+          "startFrame": 2116,
+          "endFrame": 2118
+        },
+        {
+          "text": "cell,",
+          "startFrame": 2120,
+          "endFrame": 2127
+        },
+        {
+          "text": "then",
+          "startFrame": 2138,
+          "endFrame": 2142
+        },
+        {
+          "text": "apply",
+          "startFrame": 2148,
+          "endFrame": 2155
+        },
+        {
+          "text": "the",
+          "startFrame": 2158,
+          "endFrame": 2160
+        },
+        {
+          "text": "jump",
+          "startFrame": 2163,
+          "endFrame": 2170
+        },
+        {
+          "text": "at",
+          "startFrame": 2175,
+          "endFrame": 2176
+        },
+        {
+          "text": "the",
+          "startFrame": 2178,
+          "endFrame": 2180
+        },
+        {
+          "text": "next",
+          "startFrame": 2182,
+          "endFrame": 2187
+        },
+        {
+          "text": "spike.",
+          "startFrame": 2190,
+          "endFrame": 2200
+        },
+        {
+          "text": "The",
+          "startFrame": 2215,
+          "endFrame": 2218
+        },
+        {
+          "text": "wave",
+          "startFrame": 2220,
+          "endFrame": 2226
+        },
+        {
+          "text": "function",
+          "startFrame": 2228,
+          "endFrame": 2238
+        },
+        {
+          "text": "stays",
+          "startFrame": 2242,
+          "endFrame": 2251
+        },
+        {
+          "text": "continuous.",
+          "startFrame": 2254,
+          "endFrame": 2273
+        },
+        {
+          "text": "Its",
+          "startFrame": 2289,
+          "endFrame": 2292
+        },
+        {
+          "text": "slope",
+          "startFrame": 2294,
+          "endFrame": 2302
+        },
+        {
+          "text": "changes",
+          "startFrame": 2305,
+          "endFrame": 2317
+        },
+        {
+          "text": "by",
+          "startFrame": 2320,
+          "endFrame": 2323
+        },
+        {
+          "text": "two",
+          "startFrame": 2327,
+          "endFrame": 2332
+        },
+        {
+          "text": "em",
+          "startFrame": 2335,
+          "endFrame": 2337
+        },
+        {
+          "text": "you",
+          "startFrame": 2340,
+          "endFrame": 2344
+        },
+        {
+          "text": "over",
+          "startFrame": 2351,
+          "endFrame": 2356
+        },
+        {
+          "text": "h",
+          "startFrame": 2367,
+          "endFrame": 2368
+        },
+        {
+          "text": "bar",
+          "startFrame": 2371,
+          "endFrame": 2377
+        },
+        {
+          "text": "squared",
+          "startFrame": 2381,
+          "endFrame": 2391
+        },
+        {
+          "text": "times",
+          "startFrame": 2395,
+          "endFrame": 2405
+        },
+        {
+          "text": "the",
+          "startFrame": 2407,
+          "endFrame": 2410
+        },
+        {
+          "text": "wave",
+          "startFrame": 2412,
+          "endFrame": 2418
+        },
+        {
+          "text": "function",
+          "startFrame": 2420,
+          "endFrame": 2430
+        },
+        {
+          "text": "at",
+          "startFrame": 2437,
+          "endFrame": 2439
+        },
+        {
+          "text": "the",
+          "startFrame": 2440,
+          "endFrame": 2443
+        },
+        {
+          "text": "spike.",
+          "startFrame": 2445,
+          "endFrame": 2455
+        }
+      ]
+    },
+    {
+      "id": "bloch-02",
+      "text": "Track the wavefunction and its slope multiplied by the lattice period. The scaled slope jumps by twice the dimensionless barrier strength times the wavefunction. Bloch's theorem says both components acquire the same phase between equivalent points in adjacent cells.",
+      "startFrame": 2471,
+      "endFrame": 2953,
+      "words": [
+        {
+          "text": "Track",
+          "startFrame": 2475,
+          "endFrame": 2481
+        },
+        {
+          "text": "the",
+          "startFrame": 2484,
+          "endFrame": 2485
+        },
+        {
+          "text": "wave",
+          "startFrame": 2487,
+          "endFrame": 2492
+        },
+        {
+          "text": "function",
+          "startFrame": 2494,
+          "endFrame": 2504
+        },
+        {
+          "text": "and",
+          "startFrame": 2508,
+          "endFrame": 2510
+        },
+        {
+          "text": "its",
+          "startFrame": 2512,
+          "endFrame": 2515
+        },
+        {
+          "text": "slope",
+          "startFrame": 2517,
+          "endFrame": 2526
+        },
+        {
+          "text": "multiplied",
+          "startFrame": 2530,
+          "endFrame": 2546
+        },
+        {
+          "text": "by",
+          "startFrame": 2548,
+          "endFrame": 2551
+        },
+        {
+          "text": "the",
+          "startFrame": 2553,
+          "endFrame": 2555
+        },
+        {
+          "text": "lattice",
+          "startFrame": 2557,
+          "endFrame": 2567
+        },
+        {
+          "text": "period.",
+          "startFrame": 2569,
+          "endFrame": 2580
+        },
+        {
+          "text": "The",
+          "startFrame": 2596,
+          "endFrame": 2599
+        },
+        {
+          "text": "scaled",
+          "startFrame": 2601,
+          "endFrame": 2612
+        },
+        {
+          "text": "slope",
+          "startFrame": 2615,
+          "endFrame": 2623
+        },
+        {
+          "text": "jumps",
+          "startFrame": 2627,
+          "endFrame": 2635
+        },
+        {
+          "text": "by",
+          "startFrame": 2637,
+          "endFrame": 2640
+        },
+        {
+          "text": "twice",
+          "startFrame": 2644,
+          "endFrame": 2654
+        },
+        {
+          "text": "the",
+          "startFrame": 2657,
+          "endFrame": 2659
+        },
+        {
+          "text": "dimensionless",
+          "startFrame": 2661,
+          "endFrame": 2680
+        },
+        {
+          "text": "barrier",
+          "startFrame": 2682,
+          "endFrame": 2692
+        },
+        {
+          "text": "strength",
+          "startFrame": 2695,
+          "endFrame": 2705
+        },
+        {
+          "text": "times",
+          "startFrame": 2716,
+          "endFrame": 2726
+        },
+        {
+          "text": "the",
+          "startFrame": 2728,
+          "endFrame": 2731
+        },
+        {
+          "text": "wave",
+          "startFrame": 2733,
+          "endFrame": 2738
+        },
+        {
+          "text": "function.",
+          "startFrame": 2740,
+          "endFrame": 2751
+        },
+        {
+          "text": "Block's",
+          "startFrame": 2769,
+          "endFrame": 2780
+        },
+        {
+          "text": "theorem",
+          "startFrame": 2782,
+          "endFrame": 2790
+        },
+        {
+          "text": "says",
+          "startFrame": 2793,
+          "endFrame": 2799
+        },
+        {
+          "text": "both",
+          "startFrame": 2805,
+          "endFrame": 2812
+        },
+        {
+          "text": "components",
+          "startFrame": 2815,
+          "endFrame": 2831
+        },
+        {
+          "text": "acquire",
+          "startFrame": 2835,
+          "endFrame": 2847
+        },
+        {
+          "text": "the",
+          "startFrame": 2849,
+          "endFrame": 2851
+        },
+        {
+          "text": "same",
+          "startFrame": 2854,
+          "endFrame": 2860
+        },
+        {
+          "text": "phase",
+          "startFrame": 2864,
+          "endFrame": 2872
+        },
+        {
+          "text": "between",
+          "startFrame": 2875,
+          "endFrame": 2884
+        },
+        {
+          "text": "equivalent",
+          "startFrame": 2887,
+          "endFrame": 2902
+        },
+        {
+          "text": "points",
+          "startFrame": 2904,
+          "endFrame": 2913
+        },
+        {
+          "text": "in",
+          "startFrame": 2917,
+          "endFrame": 2919
+        },
+        {
+          "text": "adjacent",
+          "startFrame": 2921,
+          "endFrame": 2934
+        },
+        {
+          "text": "cells.",
+          "startFrame": 2937,
+          "endFrame": 2947
+        }
+      ]
+    },
+    {
+      "id": "bloch-03",
+      "text": "The cell matrix has determinant one, so its two eigenvalues are reciprocal. Add the two Bloch factors and divide by two. That sets the cosine of the Bloch phase equal to half the trace of the cell matrix. The phase angle is the wavevector times the lattice period.",
+      "startFrame": 2963,
+      "endFrame": 3433,
+      "words": [
+        {
+          "text": "The",
+          "startFrame": 2965,
+          "endFrame": 2968
+        },
+        {
+          "text": "cell",
+          "startFrame": 2969,
+          "endFrame": 2974
+        },
+        {
+          "text": "matrix",
+          "startFrame": 2975,
+          "endFrame": 2985
+        },
+        {
+          "text": "has",
+          "startFrame": 2988,
+          "endFrame": 2992
+        },
+        {
+          "text": "determinant",
+          "startFrame": 2994,
+          "endFrame": 3009
+        },
+        {
+          "text": "one,",
+          "startFrame": 3016,
+          "endFrame": 3019
+        },
+        {
+          "text": "so",
+          "startFrame": 3029,
+          "endFrame": 3031
+        },
+        {
+          "text": "its",
+          "startFrame": 3034,
+          "endFrame": 3037
+        },
+        {
+          "text": "two",
+          "startFrame": 3038,
+          "endFrame": 3043
+        },
+        {
+          "text": "eigenvalues",
+          "startFrame": 3046,
+          "endFrame": 3065
+        },
+        {
+          "text": "are",
+          "startFrame": 3068,
+          "endFrame": 3071
+        },
+        {
+          "text": "reciprocal.",
+          "startFrame": 3073,
+          "endFrame": 3089
+        },
+        {
+          "text": "Add",
+          "startFrame": 3103,
+          "endFrame": 3107
+        },
+        {
+          "text": "the",
+          "startFrame": 3109,
+          "endFrame": 3112
+        },
+        {
+          "text": "two",
+          "startFrame": 3113,
+          "endFrame": 3118
+        },
+        {
+          "text": "Block",
+          "startFrame": 3122,
+          "endFrame": 3130
+        },
+        {
+          "text": "factors",
+          "startFrame": 3132,
+          "endFrame": 3144
+        },
+        {
+          "text": "and",
+          "startFrame": 3149,
+          "endFrame": 3151
+        },
+        {
+          "text": "divide",
+          "startFrame": 3152,
+          "endFrame": 3163
+        },
+        {
+          "text": "by",
+          "startFrame": 3165,
+          "endFrame": 3168
+        },
+        {
+          "text": "two.",
+          "startFrame": 3172,
+          "endFrame": 3176
+        },
+        {
+          "text": "That",
+          "startFrame": 3197,
+          "endFrame": 3202
+        },
+        {
+          "text": "sets",
+          "startFrame": 3204,
+          "endFrame": 3210
+        },
+        {
+          "text": "the",
+          "startFrame": 3212,
+          "endFrame": 3215
+        },
+        {
+          "text": "cosine",
+          "startFrame": 3217,
+          "endFrame": 3230
+        },
+        {
+          "text": "of",
+          "startFrame": 3232,
+          "endFrame": 3233
+        },
+        {
+          "text": "the",
+          "startFrame": 3235,
+          "endFrame": 3236
+        },
+        {
+          "text": "Block",
+          "startFrame": 3238,
+          "endFrame": 3244
+        },
+        {
+          "text": "phase",
+          "startFrame": 3247,
+          "endFrame": 3255
+        },
+        {
+          "text": "equal",
+          "startFrame": 3262,
+          "endFrame": 3268
+        },
+        {
+          "text": "to",
+          "startFrame": 3270,
+          "endFrame": 3272
+        },
+        {
+          "text": "half",
+          "startFrame": 3275,
+          "endFrame": 3282
+        },
+        {
+          "text": "the",
+          "startFrame": 3284,
+          "endFrame": 3287
+        },
+        {
+          "text": "trace",
+          "startFrame": 3289,
+          "endFrame": 3296
+        },
+        {
+          "text": "of",
+          "startFrame": 3299,
+          "endFrame": 3300
+        },
+        {
+          "text": "the",
+          "startFrame": 3302,
+          "endFrame": 3304
+        },
+        {
+          "text": "cell",
+          "startFrame": 3306,
+          "endFrame": 3311
+        },
+        {
+          "text": "matrix.",
+          "startFrame": 3312,
+          "endFrame": 3322
+        },
+        {
+          "text": "The",
+          "startFrame": 3338,
+          "endFrame": 3340
+        },
+        {
+          "text": "phase",
+          "startFrame": 3343,
+          "endFrame": 3350
+        },
+        {
+          "text": "angle",
+          "startFrame": 3353,
+          "endFrame": 3361
+        },
+        {
+          "text": "is",
+          "startFrame": 3365,
+          "endFrame": 3367
+        },
+        {
+          "text": "the",
+          "startFrame": 3369,
+          "endFrame": 3371
+        },
+        {
+          "text": "wave",
+          "startFrame": 3374,
+          "endFrame": 3380
+        },
+        {
+          "text": "vector",
+          "startFrame": 3382,
+          "endFrame": 3391
+        },
+        {
+          "text": "times",
+          "startFrame": 3394,
+          "endFrame": 3403
+        },
+        {
+          "text": "the",
+          "startFrame": 3404,
+          "endFrame": 3407
+        },
+        {
+          "text": "lattice",
+          "startFrame": 3409,
+          "endFrame": 3418
+        },
+        {
+          "text": "period.",
+          "startFrame": 3420,
+          "endFrame": 3430
+        }
+      ]
+    },
+    {
+      "id": "criterion-01",
+      "text": "Call half the trace the discriminant. Set x equal to the free wave number times the lattice period. The discriminant is cosine x plus the barrier strength times sine x over x. At zero, the sine ratio tends to one.",
+      "startFrame": 3477,
+      "endFrame": 3945,
+      "words": [
+        {
+          "text": "Call",
+          "startFrame": 3479,
+          "endFrame": 3487
+        },
+        {
+          "text": "half",
+          "startFrame": 3490,
+          "endFrame": 3496
+        },
+        {
+          "text": "the",
+          "startFrame": 3499,
+          "endFrame": 3502
+        },
+        {
+          "text": "trace",
+          "startFrame": 3504,
+          "endFrame": 3513
+        },
+        {
+          "text": "the",
+          "startFrame": 3518,
+          "endFrame": 3521
+        },
+        {
+          "text": "discriminant.",
+          "startFrame": 3523,
+          "endFrame": 3539
+        },
+        {
+          "text": "Set",
+          "startFrame": 3556,
+          "endFrame": 3562
+        },
+        {
+          "text": "x",
+          "startFrame": 3570,
+          "endFrame": 3571
+        },
+        {
+          "text": "equal",
+          "startFrame": 3578,
+          "endFrame": 3585
+        },
+        {
+          "text": "to",
+          "startFrame": 3587,
+          "endFrame": 3590
+        },
+        {
+          "text": "the",
+          "startFrame": 3591,
+          "endFrame": 3593
+        },
+        {
+          "text": "free",
+          "startFrame": 3596,
+          "endFrame": 3602
+        },
+        {
+          "text": "wave",
+          "startFrame": 3604,
+          "endFrame": 3610
+        },
+        {
+          "text": "number",
+          "startFrame": 3614,
+          "endFrame": 3622
+        },
+        {
+          "text": "times",
+          "startFrame": 3631,
+          "endFrame": 3641
+        },
+        {
+          "text": "the",
+          "startFrame": 3644,
+          "endFrame": 3646
+        },
+        {
+          "text": "lattice",
+          "startFrame": 3649,
+          "endFrame": 3658
+        },
+        {
+          "text": "period.",
+          "startFrame": 3660,
+          "endFrame": 3670
+        },
+        {
+          "text": "The",
+          "startFrame": 3686,
+          "endFrame": 3688
+        },
+        {
+          "text": "discriminant",
+          "startFrame": 3690,
+          "endFrame": 3705
+        },
+        {
+          "text": "is",
+          "startFrame": 3708,
+          "endFrame": 3710
+        },
+        {
+          "text": "cosine",
+          "startFrame": 3712,
+          "endFrame": 3725
+        },
+        {
+          "text": "x",
+          "startFrame": 3733,
+          "endFrame": 3733
+        },
+        {
+          "text": "plus",
+          "startFrame": 3739,
+          "endFrame": 3747
+        },
+        {
+          "text": "the",
+          "startFrame": 3750,
+          "endFrame": 3752
+        },
+        {
+          "text": "barrier",
+          "startFrame": 3755,
+          "endFrame": 3765
+        },
+        {
+          "text": "strength",
+          "startFrame": 3767,
+          "endFrame": 3778
+        },
+        {
+          "text": "times",
+          "startFrame": 3790,
+          "endFrame": 3799
+        },
+        {
+          "text": "sine",
+          "startFrame": 3802,
+          "endFrame": 3809
+        },
+        {
+          "text": "x",
+          "startFrame": 3813,
+          "endFrame": 3814
+        },
+        {
+          "text": "over",
+          "startFrame": 3822,
+          "endFrame": 3828
+        },
+        {
+          "text": "x.",
+          "startFrame": 3833,
+          "endFrame": 3834
+        },
+        {
+          "text": "At",
+          "startFrame": 3859,
+          "endFrame": 3860
+        },
+        {
+          "text": "zero,",
+          "startFrame": 3864,
+          "endFrame": 3875
+        },
+        {
+          "text": "the",
+          "startFrame": 3886,
+          "endFrame": 3888
+        },
+        {
+          "text": "sine",
+          "startFrame": 3891,
+          "endFrame": 3899
+        },
+        {
+          "text": "ratio",
+          "startFrame": 3901,
+          "endFrame": 3911
+        },
+        {
+          "text": "tends",
+          "startFrame": 3916,
+          "endFrame": 3923
+        },
+        {
+          "text": "to",
+          "startFrame": 3926,
+          "endFrame": 3929
+        },
+        {
+          "text": "one.",
+          "startFrame": 3937,
+          "endFrame": 3940
+        }
+      ]
+    },
+    {
+      "id": "criterion-02",
+      "text": "A real Bloch wavevector exists wherever F lies between minus one and plus one. Project these intervals onto the energy axis to read off the bands. Where the curve lies outside those bounds, there is no propagating Bloch state.",
+      "startFrame": 3955,
+      "endFrame": 4425,
+      "words": [
+        {
+          "text": "A",
+          "startFrame": 3958,
+          "endFrame": 3959
+        },
+        {
+          "text": "real",
+          "startFrame": 3962,
+          "endFrame": 3968
+        },
+        {
+          "text": "Block",
+          "startFrame": 3973,
+          "endFrame": 3982
+        },
+        {
+          "text": "wave",
+          "startFrame": 3985,
+          "endFrame": 3991
+        },
+        {
+          "text": "vector",
+          "startFrame": 3993,
+          "endFrame": 4003
+        },
+        {
+          "text": "exists",
+          "startFrame": 4007,
+          "endFrame": 4020
+        },
+        {
+          "text": "wherever",
+          "startFrame": 4029,
+          "endFrame": 4045
+        },
+        {
+          "text": "eff",
+          "startFrame": 4051,
+          "endFrame": 4054
+        },
+        {
+          "text": "lies",
+          "startFrame": 4060,
+          "endFrame": 4069
+        },
+        {
+          "text": "between",
+          "startFrame": 4072,
+          "endFrame": 4081
+        },
+        {
+          "text": "minus",
+          "startFrame": 4084,
+          "endFrame": 4093
+        },
+        {
+          "text": "one",
+          "startFrame": 4099,
+          "endFrame": 4102
+        },
+        {
+          "text": "and",
+          "startFrame": 4106,
+          "endFrame": 4108
+        },
+        {
+          "text": "plus",
+          "startFrame": 4111,
+          "endFrame": 4118
+        },
+        {
+          "text": "one.",
+          "startFrame": 4123,
+          "endFrame": 4126
+        },
+        {
+          "text": "Project",
+          "startFrame": 4139,
+          "endFrame": 4149
+        },
+        {
+          "text": "these",
+          "startFrame": 4152,
+          "endFrame": 4157
+        },
+        {
+          "text": "intervals",
+          "startFrame": 4160,
+          "endFrame": 4173
+        },
+        {
+          "text": "onto",
+          "startFrame": 4178,
+          "endFrame": 4183
+        },
+        {
+          "text": "the",
+          "startFrame": 4185,
+          "endFrame": 4188
+        },
+        {
+          "text": "energy",
+          "startFrame": 4192,
+          "endFrame": 4201
+        },
+        {
+          "text": "axis",
+          "startFrame": 4205,
+          "endFrame": 4215
+        },
+        {
+          "text": "to",
+          "startFrame": 4223,
+          "endFrame": 4226
+        },
+        {
+          "text": "read",
+          "startFrame": 4230,
+          "endFrame": 4235
+        },
+        {
+          "text": "off",
+          "startFrame": 4241,
+          "endFrame": 4245
+        },
+        {
+          "text": "the",
+          "startFrame": 4247,
+          "endFrame": 4250
+        },
+        {
+          "text": "bands.",
+          "startFrame": 4252,
+          "endFrame": 4262
+        },
+        {
+          "text": "Where",
+          "startFrame": 4280,
+          "endFrame": 4285
+        },
+        {
+          "text": "the",
+          "startFrame": 4287,
+          "endFrame": 4289
+        },
+        {
+          "text": "curve",
+          "startFrame": 4291,
+          "endFrame": 4300
+        },
+        {
+          "text": "lies",
+          "startFrame": 4303,
+          "endFrame": 4310
+        },
+        {
+          "text": "outside",
+          "startFrame": 4316,
+          "endFrame": 4328
+        },
+        {
+          "text": "those",
+          "startFrame": 4330,
+          "endFrame": 4337
+        },
+        {
+          "text": "bounds,",
+          "startFrame": 4339,
+          "endFrame": 4349
+        },
+        {
+          "text": "there",
+          "startFrame": 4360,
+          "endFrame": 4364
+        },
+        {
+          "text": "is",
+          "startFrame": 4367,
+          "endFrame": 4369
+        },
+        {
+          "text": "no",
+          "startFrame": 4373,
+          "endFrame": 4377
+        },
+        {
+          "text": "propagating",
+          "startFrame": 4382,
+          "endFrame": 4399
+        },
+        {
+          "text": "Block",
+          "startFrame": 4402,
+          "endFrame": 4409
+        },
+        {
+          "text": "state.",
+          "startFrame": 4411,
+          "endFrame": 4420
+        }
+      ]
+    },
+    {
+      "id": "criterion-03",
+      "text": "For one specific wavevector, draw the horizontal line at the cosine of its Bloch phase. Solve for each intersection by finding a zero of the residual. For the band edges, use the lines at plus and minus one.",
+      "startFrame": 4435,
+      "endFrame": 4829,
+      "words": [
+        {
+          "text": "For",
+          "startFrame": 4437,
+          "endFrame": 4440
+        },
+        {
+          "text": "one",
+          "startFrame": 4445,
+          "endFrame": 4448
+        },
+        {
+          "text": "specific",
+          "startFrame": 4451,
+          "endFrame": 4464
+        },
+        {
+          "text": "wave",
+          "startFrame": 4467,
+          "endFrame": 4474
+        },
+        {
+          "text": "vector,",
+          "startFrame": 4475,
+          "endFrame": 4484
+        },
+        {
+          "text": "draw",
+          "startFrame": 4493,
+          "endFrame": 4499
+        },
+        {
+          "text": "the",
+          "startFrame": 4502,
+          "endFrame": 4503
+        },
+        {
+          "text": "horizontal",
+          "startFrame": 4505,
+          "endFrame": 4521
+        },
+        {
+          "text": "line",
+          "startFrame": 4524,
+          "endFrame": 4532
+        },
+        {
+          "text": "at",
+          "startFrame": 4536,
+          "endFrame": 4537
+        },
+        {
+          "text": "the",
+          "startFrame": 4539,
+          "endFrame": 4541
+        },
+        {
+          "text": "cosine",
+          "startFrame": 4544,
+          "endFrame": 4559
+        },
+        {
+          "text": "of",
+          "startFrame": 4562,
+          "endFrame": 4563
+        },
+        {
+          "text": "its",
+          "startFrame": 4565,
+          "endFrame": 4568
+        },
+        {
+          "text": "Block",
+          "startFrame": 4570,
+          "endFrame": 4577
+        },
+        {
+          "text": "phase.",
+          "startFrame": 4580,
+          "endFrame": 4589
+        },
+        {
+          "text": "Solve",
+          "startFrame": 4605,
+          "endFrame": 4613
+        },
+        {
+          "text": "for",
+          "startFrame": 4614,
+          "endFrame": 4617
+        },
+        {
+          "text": "each",
+          "startFrame": 4622,
+          "endFrame": 4626
+        },
+        {
+          "text": "intersection",
+          "startFrame": 4629,
+          "endFrame": 4646
+        },
+        {
+          "text": "by",
+          "startFrame": 4649,
+          "endFrame": 4652
+        },
+        {
+          "text": "finding",
+          "startFrame": 4655,
+          "endFrame": 4665
+        },
+        {
+          "text": "a",
+          "startFrame": 4670,
+          "endFrame": 4670
+        },
+        {
+          "text": "zero",
+          "startFrame": 4674,
+          "endFrame": 4684
+        },
+        {
+          "text": "of",
+          "startFrame": 4688,
+          "endFrame": 4690
+        },
+        {
+          "text": "the",
+          "startFrame": 4691,
+          "endFrame": 4694
+        },
+        {
+          "text": "residual.",
+          "startFrame": 4695,
+          "endFrame": 4709
+        },
+        {
+          "text": "For",
+          "startFrame": 4722,
+          "endFrame": 4725
+        },
+        {
+          "text": "the",
+          "startFrame": 4727,
+          "endFrame": 4729
+        },
+        {
+          "text": "band",
+          "startFrame": 4730,
+          "endFrame": 4737
+        },
+        {
+          "text": "edges,",
+          "startFrame": 4743,
+          "endFrame": 4751
+        },
+        {
+          "text": "use",
+          "startFrame": 4763,
+          "endFrame": 4767
+        },
+        {
+          "text": "the",
+          "startFrame": 4769,
+          "endFrame": 4770
+        },
+        {
+          "text": "lines",
+          "startFrame": 4772,
+          "endFrame": 4780
+        },
+        {
+          "text": "at",
+          "startFrame": 4784,
+          "endFrame": 4785
+        },
+        {
+          "text": "plus",
+          "startFrame": 4789,
+          "endFrame": 4797
+        },
+        {
+          "text": "and",
+          "startFrame": 4803,
+          "endFrame": 4806
+        },
+        {
+          "text": "minus",
+          "startFrame": 4807,
+          "endFrame": 4816
+        },
+        {
+          "text": "one.",
+          "startFrame": 4821,
+          "endFrame": 4826
+        }
+      ]
+    },
+    {
+      "id": "dispersion-01",
+      "text": "Here are the first two bands. The horizontal axis shows the Bloch phase from minus π to plus π. The free branches touch at the zone edge. With a lattice spacing of 0.50 nanometres and P equal to ten, the crossing splits.",
+      "startFrame": 4873,
+      "endFrame": 5344,
+      "words": [
+        {
+          "text": "Here",
+          "startFrame": 4876,
+          "endFrame": 4880
+        },
+        {
+          "text": "are",
+          "startFrame": 4881,
+          "endFrame": 4884
+        },
+        {
+          "text": "the",
+          "startFrame": 4885,
+          "endFrame": 4887
+        },
+        {
+          "text": "first",
+          "startFrame": 4889,
+          "endFrame": 4895
+        },
+        {
+          "text": "two",
+          "startFrame": 4897,
+          "endFrame": 4901
+        },
+        {
+          "text": "bands.",
+          "startFrame": 4903,
+          "endFrame": 4913
+        },
+        {
+          "text": "The",
+          "startFrame": 4927,
+          "endFrame": 4929
+        },
+        {
+          "text": "horizontal",
+          "startFrame": 4932,
+          "endFrame": 4949
+        },
+        {
+          "text": "axis",
+          "startFrame": 4955,
+          "endFrame": 4964
+        },
+        {
+          "text": "shows",
+          "startFrame": 4966,
+          "endFrame": 4973
+        },
+        {
+          "text": "the",
+          "startFrame": 4975,
+          "endFrame": 4977
+        },
+        {
+          "text": "Block",
+          "startFrame": 4979,
+          "endFrame": 4988
+        },
+        {
+          "text": "phase",
+          "startFrame": 4991,
+          "endFrame": 4998
+        },
+        {
+          "text": "from",
+          "startFrame": 5001,
+          "endFrame": 5006
+        },
+        {
+          "text": "minus",
+          "startFrame": 5007,
+          "endFrame": 5016
+        },
+        {
+          "text": "pie",
+          "startFrame": 5018,
+          "endFrame": 5027
+        },
+        {
+          "text": "to",
+          "startFrame": 5034,
+          "endFrame": 5037
+        },
+        {
+          "text": "plus",
+          "startFrame": 5039,
+          "endFrame": 5046
+        },
+        {
+          "text": "pie.",
+          "startFrame": 5049,
+          "endFrame": 5058
+        },
+        {
+          "text": "The",
+          "startFrame": 5072,
+          "endFrame": 5075
+        },
+        {
+          "text": "free",
+          "startFrame": 5077,
+          "endFrame": 5083
+        },
+        {
+          "text": "branches",
+          "startFrame": 5085,
+          "endFrame": 5097
+        },
+        {
+          "text": "touch",
+          "startFrame": 5100,
+          "endFrame": 5107
+        },
+        {
+          "text": "at",
+          "startFrame": 5111,
+          "endFrame": 5112
+        },
+        {
+          "text": "the",
+          "startFrame": 5114,
+          "endFrame": 5117
+        },
+        {
+          "text": "zone",
+          "startFrame": 5118,
+          "endFrame": 5126
+        },
+        {
+          "text": "edge.",
+          "startFrame": 5130,
+          "endFrame": 5135
+        },
+        {
+          "text": "With",
+          "startFrame": 5148,
+          "endFrame": 5152
+        },
+        {
+          "text": "a",
+          "startFrame": 5154,
+          "endFrame": 5155
+        },
+        {
+          "text": "lattice",
+          "startFrame": 5157,
+          "endFrame": 5167
+        },
+        {
+          "text": "spacing",
+          "startFrame": 5169,
+          "endFrame": 5182
+        },
+        {
+          "text": "of",
+          "startFrame": 5186,
+          "endFrame": 5187
+        },
+        {
+          "text": "zero",
+          "startFrame": 5190,
+          "endFrame": 5198
+        },
+        {
+          "text": "point",
+          "startFrame": 5202,
+          "endFrame": 5208
+        },
+        {
+          "text": "five",
+          "startFrame": 5211,
+          "endFrame": 5219
+        },
+        {
+          "text": "zero",
+          "startFrame": 5222,
+          "endFrame": 5229
+        },
+        {
+          "text": "nanometres",
+          "startFrame": 5231,
+          "endFrame": 5249
+        },
+        {
+          "text": "and",
+          "startFrame": 5259,
+          "endFrame": 5261
+        },
+        {
+          "text": "pee",
+          "startFrame": 5265,
+          "endFrame": 5268
+        },
+        {
+          "text": "equal",
+          "startFrame": 5274,
+          "endFrame": 5280
+        },
+        {
+          "text": "to",
+          "startFrame": 5282,
+          "endFrame": 5285
+        },
+        {
+          "text": "ten,",
+          "startFrame": 5286,
+          "endFrame": 5292
+        },
+        {
+          "text": "the",
+          "startFrame": 5306,
+          "endFrame": 5309
+        },
+        {
+          "text": "crossing",
+          "startFrame": 5310,
+          "endFrame": 5323
+        },
+        {
+          "text": "splits.",
+          "startFrame": 5327,
+          "endFrame": 5339
+        }
+      ]
+    },
+    {
+      "id": "dispersion-02",
+      "text": "At the zone edge, the first band tops out at 1.504 electron volts. The second band begins at 4.293 electron volts. Their difference is 2.789 electron volts for this model.",
+      "startFrame": 5354,
+      "endFrame": 5801,
+      "words": [
+        {
+          "text": "At",
+          "startFrame": 5358,
+          "endFrame": 5359
+        },
+        {
+          "text": "the",
+          "startFrame": 5361,
+          "endFrame": 5363
+        },
+        {
+          "text": "zone",
+          "startFrame": 5365,
+          "endFrame": 5372
+        },
+        {
+          "text": "edge,",
+          "startFrame": 5375,
+          "endFrame": 5379
+        },
+        {
+          "text": "the",
+          "startFrame": 5391,
+          "endFrame": 5394
+        },
+        {
+          "text": "first",
+          "startFrame": 5395,
+          "endFrame": 5402
+        },
+        {
+          "text": "band",
+          "startFrame": 5404,
+          "endFrame": 5412
+        },
+        {
+          "text": "tops",
+          "startFrame": 5414,
+          "endFrame": 5422
+        },
+        {
+          "text": "out",
+          "startFrame": 5425,
+          "endFrame": 5428
+        },
+        {
+          "text": "at",
+          "startFrame": 5430,
+          "endFrame": 5431
+        },
+        {
+          "text": "one",
+          "startFrame": 5436,
+          "endFrame": 5438
+        },
+        {
+          "text": "point",
+          "startFrame": 5440,
+          "endFrame": 5446
+        },
+        {
+          "text": "five",
+          "startFrame": 5451,
+          "endFrame": 5458
+        },
+        {
+          "text": "zero",
+          "startFrame": 5461,
+          "endFrame": 5469
+        },
+        {
+          "text": "four",
+          "startFrame": 5473,
+          "endFrame": 5479
+        },
+        {
+          "text": "electron",
+          "startFrame": 5482,
+          "endFrame": 5496
+        },
+        {
+          "text": "volts.",
+          "startFrame": 5497,
+          "endFrame": 5506
+        },
+        {
+          "text": "The",
+          "startFrame": 5520,
+          "endFrame": 5522
+        },
+        {
+          "text": "second",
+          "startFrame": 5524,
+          "endFrame": 5532
+        },
+        {
+          "text": "band",
+          "startFrame": 5534,
+          "endFrame": 5541
+        },
+        {
+          "text": "begins",
+          "startFrame": 5544,
+          "endFrame": 5553
+        },
+        {
+          "text": "at",
+          "startFrame": 5556,
+          "endFrame": 5557
+        },
+        {
+          "text": "four",
+          "startFrame": 5560,
+          "endFrame": 5565
+        },
+        {
+          "text": "point",
+          "startFrame": 5568,
+          "endFrame": 5574
+        },
+        {
+          "text": "two",
+          "startFrame": 5577,
+          "endFrame": 5583
+        },
+        {
+          "text": "nine",
+          "startFrame": 5599,
+          "endFrame": 5606
+        },
+        {
+          "text": "three",
+          "startFrame": 5610,
+          "endFrame": 5617
+        },
+        {
+          "text": "electron",
+          "startFrame": 5621,
+          "endFrame": 5635
+        },
+        {
+          "text": "volts.",
+          "startFrame": 5637,
+          "endFrame": 5645
+        },
+        {
+          "text": "Their",
+          "startFrame": 5658,
+          "endFrame": 5662
+        },
+        {
+          "text": "difference",
+          "startFrame": 5665,
+          "endFrame": 5676
+        },
+        {
+          "text": "is",
+          "startFrame": 5683,
+          "endFrame": 5686
+        },
+        {
+          "text": "two",
+          "startFrame": 5697,
+          "endFrame": 5701
+        },
+        {
+          "text": "point",
+          "startFrame": 5706,
+          "endFrame": 5714
+        },
+        {
+          "text": "seven",
+          "startFrame": 5721,
+          "endFrame": 5728
+        },
+        {
+          "text": "eight",
+          "startFrame": 5734,
+          "endFrame": 5739
+        },
+        {
+          "text": "nine",
+          "startFrame": 5742,
+          "endFrame": 5749
+        },
+        {
+          "text": "electron",
+          "startFrame": 5752,
+          "endFrame": 5766
+        },
+        {
+          "text": "volts",
+          "startFrame": 5767,
+          "endFrame": 5775
+        },
+        {
+          "text": "for",
+          "startFrame": 5777,
+          "endFrame": 5780
+        },
+        {
+          "text": "this",
+          "startFrame": 5781,
+          "endFrame": 5785
+        },
+        {
+          "text": "model.",
+          "startFrame": 5788,
+          "endFrame": 5796
+        }
+      ]
+    },
+    {
+      "id": "predict-01",
+      "text": "Now keep the spacing fixed and raise P from two to ten. Which moves at the first gap: the lower edge, the upper edge, or both? Think about a wave with nodes at the barriers.",
+      "startFrame": 5845,
+      "endFrame": 6184,
+      "words": [
+        {
+          "text": "Now",
+          "startFrame": 5848,
+          "endFrame": 5851
+        },
+        {
+          "text": "keep",
+          "startFrame": 5853,
+          "endFrame": 5858
+        },
+        {
+          "text": "the",
+          "startFrame": 5860,
+          "endFrame": 5862
+        },
+        {
+          "text": "spacing",
+          "startFrame": 5864,
+          "endFrame": 5875
+        },
+        {
+          "text": "fixed",
+          "startFrame": 5878,
+          "endFrame": 5885
+        },
+        {
+          "text": "and",
+          "startFrame": 5889,
+          "endFrame": 5891
+        },
+        {
+          "text": "raise",
+          "startFrame": 5893,
+          "endFrame": 5899
+        },
+        {
+          "text": "pee",
+          "startFrame": 5902,
+          "endFrame": 5906
+        },
+        {
+          "text": "from",
+          "startFrame": 5909,
+          "endFrame": 5912
+        },
+        {
+          "text": "two",
+          "startFrame": 5916,
+          "endFrame": 5920
+        },
+        {
+          "text": "to",
+          "startFrame": 5922,
+          "endFrame": 5924
+        },
+        {
+          "text": "ten.",
+          "startFrame": 5926,
+          "endFrame": 5932
+        },
+        {
+          "text": "Which",
+          "startFrame": 5951,
+          "endFrame": 5956
+        },
+        {
+          "text": "moves",
+          "startFrame": 5959,
+          "endFrame": 5967
+        },
+        {
+          "text": "at",
+          "startFrame": 5970,
+          "endFrame": 5972
+        },
+        {
+          "text": "the",
+          "startFrame": 5973,
+          "endFrame": 5975
+        },
+        {
+          "text": "first",
+          "startFrame": 5978,
+          "endFrame": 5985
+        },
+        {
+          "text": "gap:",
+          "startFrame": 5987,
+          "endFrame": 5995
+        },
+        {
+          "text": "the",
+          "startFrame": 6008,
+          "endFrame": 6010
+        },
+        {
+          "text": "lower",
+          "startFrame": 6012,
+          "endFrame": 6020
+        },
+        {
+          "text": "edge,",
+          "startFrame": 6025,
+          "endFrame": 6030
+        },
+        {
+          "text": "the",
+          "startFrame": 6042,
+          "endFrame": 6045
+        },
+        {
+          "text": "upper",
+          "startFrame": 6049,
+          "endFrame": 6055
+        },
+        {
+          "text": "edge,",
+          "startFrame": 6060,
+          "endFrame": 6065
+        },
+        {
+          "text": "or",
+          "startFrame": 6076,
+          "endFrame": 6078
+        },
+        {
+          "text": "both?",
+          "startFrame": 6081,
+          "endFrame": 6089
+        },
+        {
+          "text": "Think",
+          "startFrame": 6107,
+          "endFrame": 6112
+        },
+        {
+          "text": "about",
+          "startFrame": 6114,
+          "endFrame": 6119
+        },
+        {
+          "text": "a",
+          "startFrame": 6121,
+          "endFrame": 6122
+        },
+        {
+          "text": "wave",
+          "startFrame": 6124,
+          "endFrame": 6133
+        },
+        {
+          "text": "with",
+          "startFrame": 6137,
+          "endFrame": 6140
+        },
+        {
+          "text": "nodes",
+          "startFrame": 6145,
+          "endFrame": 6154
+        },
+        {
+          "text": "at",
+          "startFrame": 6157,
+          "endFrame": 6159
+        },
+        {
+          "text": "the",
+          "startFrame": 6160,
+          "endFrame": 6163
+        },
+        {
+          "text": "barriers.",
+          "startFrame": 6164,
+          "endFrame": 6178
+        }
+      ]
+    },
+    {
+      "id": "transfer-01",
+      "text": "Only the upper edge rises. At x equal to π, the sine term vanishes, so F stays at minus one. The corresponding standing wave has a node at every spike, so the slope jump vanishes there.",
+      "startFrame": 6454,
+      "endFrame": 6854,
+      "words": [
+        {
+          "text": "Only",
+          "startFrame": 6458,
+          "endFrame": 6464
+        },
+        {
+          "text": "the",
+          "startFrame": 6467,
+          "endFrame": 6469
+        },
+        {
+          "text": "upper",
+          "startFrame": 6474,
+          "endFrame": 6480
+        },
+        {
+          "text": "edge",
+          "startFrame": 6487,
+          "endFrame": 6492
+        },
+        {
+          "text": "rises.",
+          "startFrame": 6496,
+          "endFrame": 6509
+        },
+        {
+          "text": "At",
+          "startFrame": 6523,
+          "endFrame": 6524
+        },
+        {
+          "text": "ex",
+          "startFrame": 6530,
+          "endFrame": 6533
+        },
+        {
+          "text": "equal",
+          "startFrame": 6542,
+          "endFrame": 6548
+        },
+        {
+          "text": "to",
+          "startFrame": 6551,
+          "endFrame": 6554
+        },
+        {
+          "text": "pie,",
+          "startFrame": 6556,
+          "endFrame": 6565
+        },
+        {
+          "text": "the",
+          "startFrame": 6572,
+          "endFrame": 6575
+        },
+        {
+          "text": "sine",
+          "startFrame": 6578,
+          "endFrame": 6586
+        },
+        {
+          "text": "term",
+          "startFrame": 6588,
+          "endFrame": 6594
+        },
+        {
+          "text": "vanishes,",
+          "startFrame": 6598,
+          "endFrame": 6611
+        },
+        {
+          "text": "so",
+          "startFrame": 6625,
+          "endFrame": 6629
+        },
+        {
+          "text": "eff",
+          "startFrame": 6637,
+          "endFrame": 6641
+        },
+        {
+          "text": "stays",
+          "startFrame": 6643,
+          "endFrame": 6652
+        },
+        {
+          "text": "at",
+          "startFrame": 6658,
+          "endFrame": 6659
+        },
+        {
+          "text": "minus",
+          "startFrame": 6663,
+          "endFrame": 6673
+        },
+        {
+          "text": "one.",
+          "startFrame": 6679,
+          "endFrame": 6682
+        },
+        {
+          "text": "The",
+          "startFrame": 6696,
+          "endFrame": 6698
+        },
+        {
+          "text": "corresponding",
+          "startFrame": 6700,
+          "endFrame": 6720
+        },
+        {
+          "text": "standing",
+          "startFrame": 6722,
+          "endFrame": 6734
+        },
+        {
+          "text": "wave",
+          "startFrame": 6736,
+          "endFrame": 6742
+        },
+        {
+          "text": "has",
+          "startFrame": 6743,
+          "endFrame": 6747
+        },
+        {
+          "text": "a",
+          "startFrame": 6749,
+          "endFrame": 6750
+        },
+        {
+          "text": "node",
+          "startFrame": 6752,
+          "endFrame": 6757
+        },
+        {
+          "text": "at",
+          "startFrame": 6759,
+          "endFrame": 6760
+        },
+        {
+          "text": "every",
+          "startFrame": 6766,
+          "endFrame": 6772
+        },
+        {
+          "text": "spike,",
+          "startFrame": 6775,
+          "endFrame": 6784
+        },
+        {
+          "text": "so",
+          "startFrame": 6796,
+          "endFrame": 6799
+        },
+        {
+          "text": "the",
+          "startFrame": 6801,
+          "endFrame": 6803
+        },
+        {
+          "text": "slope",
+          "startFrame": 6806,
+          "endFrame": 6814
+        },
+        {
+          "text": "jump",
+          "startFrame": 6817,
+          "endFrame": 6823
+        },
+        {
+          "text": "vanishes",
+          "startFrame": 6828,
+          "endFrame": 6842
+        },
+        {
+          "text": "there.",
+          "startFrame": 6844,
+          "endFrame": 6850
+        }
+      ]
+    },
+    {
+      "id": "transfer-02",
+      "text": "The other edge moves up. The gap grows from about 1.005 to 2.789 electron volts. These numbers describe an infinite, one-dimensional array of repulsive delta barriers and a single electron. For real materials, band filling and the actual band structure matter too.",
+      "startFrame": 6864,
+      "endFrame": 7463,
+      "words": [
+        {
+          "text": "The",
+          "startFrame": 6867,
+          "endFrame": 6870
+        },
+        {
+          "text": "other",
+          "startFrame": 6876,
+          "endFrame": 6882
+        },
+        {
+          "text": "edge",
+          "startFrame": 6886,
+          "endFrame": 6891
+        },
+        {
+          "text": "moves",
+          "startFrame": 6894,
+          "endFrame": 6900
+        },
+        {
+          "text": "up.",
+          "startFrame": 6904,
+          "endFrame": 6906
+        },
+        {
+          "text": "The",
+          "startFrame": 6921,
+          "endFrame": 6924
+        },
+        {
+          "text": "gap",
+          "startFrame": 6926,
+          "endFrame": 6933
+        },
+        {
+          "text": "grows",
+          "startFrame": 6936,
+          "endFrame": 6945
+        },
+        {
+          "text": "from",
+          "startFrame": 6947,
+          "endFrame": 6951
+        },
+        {
+          "text": "about",
+          "startFrame": 6953,
+          "endFrame": 6959
+        },
+        {
+          "text": "one",
+          "startFrame": 6965,
+          "endFrame": 6968
+        },
+        {
+          "text": "point",
+          "startFrame": 6971,
+          "endFrame": 6978
+        },
+        {
+          "text": "zero",
+          "startFrame": 6982,
+          "endFrame": 6990
+        },
+        {
+          "text": "zero",
+          "startFrame": 6994,
+          "endFrame": 7002
+        },
+        {
+          "text": "five",
+          "startFrame": 7005,
+          "endFrame": 7014
+        },
+        {
+          "text": "to",
+          "startFrame": 7025,
+          "endFrame": 7028
+        },
+        {
+          "text": "two",
+          "startFrame": 7030,
+          "endFrame": 7035
+        },
+        {
+          "text": "point",
+          "startFrame": 7038,
+          "endFrame": 7045
+        },
+        {
+          "text": "seven",
+          "startFrame": 7049,
+          "endFrame": 7057
+        },
+        {
+          "text": "eight",
+          "startFrame": 7062,
+          "endFrame": 7067
+        },
+        {
+          "text": "nine",
+          "startFrame": 7072,
+          "endFrame": 7079
+        },
+        {
+          "text": "electron",
+          "startFrame": 7083,
+          "endFrame": 7099
+        },
+        {
+          "text": "volts.",
+          "startFrame": 7101,
+          "endFrame": 7110
+        },
+        {
+          "text": "These",
+          "startFrame": 7126,
+          "endFrame": 7132
+        },
+        {
+          "text": "numbers",
+          "startFrame": 7137,
+          "endFrame": 7146
+        },
+        {
+          "text": "describe",
+          "startFrame": 7149,
+          "endFrame": 7162
+        },
+        {
+          "text": "an",
+          "startFrame": 7164,
+          "endFrame": 7165
+        },
+        {
+          "text": "infinite,",
+          "startFrame": 7170,
+          "endFrame": 7182
+        },
+        {
+          "text": "one",
+          "startFrame": 7193,
+          "endFrame": 7196
+        },
+        {
+          "text": "dimensional",
+          "startFrame": 7198,
+          "endFrame": 7212
+        },
+        {
+          "text": "array",
+          "startFrame": 7215,
+          "endFrame": 7223
+        },
+        {
+          "text": "of",
+          "startFrame": 7227,
+          "endFrame": 7228
+        },
+        {
+          "text": "repulsive",
+          "startFrame": 7231,
+          "endFrame": 7248
+        },
+        {
+          "text": "delta",
+          "startFrame": 7249,
+          "endFrame": 7258
+        },
+        {
+          "text": "barriers",
+          "startFrame": 7260,
+          "endFrame": 7272
+        },
+        {
+          "text": "and",
+          "startFrame": 7281,
+          "endFrame": 7283
+        },
+        {
+          "text": "a",
+          "startFrame": 7285,
+          "endFrame": 7285
+        },
+        {
+          "text": "single",
+          "startFrame": 7288,
+          "endFrame": 7297
+        },
+        {
+          "text": "electron.",
+          "startFrame": 7299,
+          "endFrame": 7314
+        },
+        {
+          "text": "For",
+          "startFrame": 7327,
+          "endFrame": 7330
+        },
+        {
+          "text": "real",
+          "startFrame": 7333,
+          "endFrame": 7339
+        },
+        {
+          "text": "materials,",
+          "startFrame": 7341,
+          "endFrame": 7359
+        },
+        {
+          "text": "band",
+          "startFrame": 7370,
+          "endFrame": 7378
+        },
+        {
+          "text": "filling",
+          "startFrame": 7381,
+          "endFrame": 7390
+        },
+        {
+          "text": "and",
+          "startFrame": 7395,
+          "endFrame": 7397
+        },
+        {
+          "text": "the",
+          "startFrame": 7399,
+          "endFrame": 7401
+        },
+        {
+          "text": "actual",
+          "startFrame": 7406,
+          "endFrame": 7416
+        },
+        {
+          "text": "band",
+          "startFrame": 7419,
+          "endFrame": 7426
+        },
+        {
+          "text": "structure",
+          "startFrame": 7429,
+          "endFrame": 7442
+        },
+        {
+          "text": "matter",
+          "startFrame": 7444,
+          "endFrame": 7451
+        },
+        {
+          "text": "too.",
+          "startFrame": 7454,
+          "endFrame": 7458
+        }
+      ]
+    },
+    {
+      "id": "recap-01",
+      "text": "Try this in Python. Find the first two band edges at the zone boundary for P equal to two, then double the spacing while holding P fixed. The values of x at the edges are unchanged. Can you predict the change in the gap, before converting x squared back to energy?",
+      "startFrame": 7507,
+      "endFrame": 7977,
+      "words": [
+        {
+          "text": "Try",
+          "startFrame": 7510,
+          "endFrame": 7514
+        },
+        {
+          "text": "this",
+          "startFrame": 7516,
+          "endFrame": 7520
+        },
+        {
+          "text": "in",
+          "startFrame": 7522,
+          "endFrame": 7523
+        },
+        {
+          "text": "Python.",
+          "startFrame": 7525,
+          "endFrame": 7537
+        },
+        {
+          "text": "Find",
+          "startFrame": 7550,
+          "endFrame": 7555
+        },
+        {
+          "text": "the",
+          "startFrame": 7557,
+          "endFrame": 7559
+        },
+        {
+          "text": "first",
+          "startFrame": 7560,
+          "endFrame": 7567
+        },
+        {
+          "text": "two",
+          "startFrame": 7570,
+          "endFrame": 7574
+        },
+        {
+          "text": "band",
+          "startFrame": 7577,
+          "endFrame": 7583
+        },
+        {
+          "text": "edges",
+          "startFrame": 7586,
+          "endFrame": 7592
+        },
+        {
+          "text": "at",
+          "startFrame": 7597,
+          "endFrame": 7599
+        },
+        {
+          "text": "the",
+          "startFrame": 7600,
+          "endFrame": 7602
+        },
+        {
+          "text": "zone",
+          "startFrame": 7604,
+          "endFrame": 7611
+        },
+        {
+          "text": "boundary",
+          "startFrame": 7613,
+          "endFrame": 7625
+        },
+        {
+          "text": "for",
+          "startFrame": 7627,
+          "endFrame": 7631
+        },
+        {
+          "text": "pee",
+          "startFrame": 7633,
+          "endFrame": 7637
+        },
+        {
+          "text": "equal",
+          "startFrame": 7642,
+          "endFrame": 7649
+        },
+        {
+          "text": "to",
+          "startFrame": 7651,
+          "endFrame": 7653
+        },
+        {
+          "text": "two,",
+          "startFrame": 7655,
+          "endFrame": 7660
+        },
+        {
+          "text": "then",
+          "startFrame": 7677,
+          "endFrame": 7681
+        },
+        {
+          "text": "double",
+          "startFrame": 7685,
+          "endFrame": 7692
+        },
+        {
+          "text": "the",
+          "startFrame": 7693,
+          "endFrame": 7695
+        },
+        {
+          "text": "spacing",
+          "startFrame": 7697,
+          "endFrame": 7710
+        },
+        {
+          "text": "while",
+          "startFrame": 7712,
+          "endFrame": 7716
+        },
+        {
+          "text": "holding",
+          "startFrame": 7719,
+          "endFrame": 7727
+        },
+        {
+          "text": "pee",
+          "startFrame": 7730,
+          "endFrame": 7733
+        },
+        {
+          "text": "fixed.",
+          "startFrame": 7738,
+          "endFrame": 7747
+        },
+        {
+          "text": "The",
+          "startFrame": 7764,
+          "endFrame": 7767
+        },
+        {
+          "text": "values",
+          "startFrame": 7769,
+          "endFrame": 7779
+        },
+        {
+          "text": "of",
+          "startFrame": 7781,
+          "endFrame": 7782
+        },
+        {
+          "text": "ex",
+          "startFrame": 7787,
+          "endFrame": 7788
+        },
+        {
+          "text": "at",
+          "startFrame": 7793,
+          "endFrame": 7794
+        },
+        {
+          "text": "the",
+          "startFrame": 7795,
+          "endFrame": 7798
+        },
+        {
+          "text": "edges",
+          "startFrame": 7802,
+          "endFrame": 7808
+        },
+        {
+          "text": "are",
+          "startFrame": 7812,
+          "endFrame": 7815
+        },
+        {
+          "text": "unchanged.",
+          "startFrame": 7818,
+          "endFrame": 7835
+        },
+        {
+          "text": "Can",
+          "startFrame": 7850,
+          "endFrame": 7853
+        },
+        {
+          "text": "you",
+          "startFrame": 7855,
+          "endFrame": 7857
+        },
+        {
+          "text": "predict",
+          "startFrame": 7860,
+          "endFrame": 7869
+        },
+        {
+          "text": "the",
+          "startFrame": 7871,
+          "endFrame": 7873
+        },
+        {
+          "text": "change",
+          "startFrame": 7875,
+          "endFrame": 7883
+        },
+        {
+          "text": "in",
+          "startFrame": 7885,
+          "endFrame": 7886
+        },
+        {
+          "text": "the",
+          "startFrame": 7888,
+          "endFrame": 7890
+        },
+        {
+          "text": "gap,",
+          "startFrame": 7891,
+          "endFrame": 7898
+        },
+        {
+          "text": "before",
+          "startFrame": 7909,
+          "endFrame": 7917
+        },
+        {
+          "text": "converting",
+          "startFrame": 7919,
+          "endFrame": 7932
+        },
+        {
+          "text": "ex",
+          "startFrame": 7936,
+          "endFrame": 7938
+        },
+        {
+          "text": "squared",
+          "startFrame": 7941,
+          "endFrame": 7950
+        },
+        {
+          "text": "back",
+          "startFrame": 7952,
+          "endFrame": 7956
+        },
+        {
+          "text": "to",
+          "startFrame": 7959,
+          "endFrame": 7961
+        },
+        {
+          "text": "energy?",
+          "startFrame": 7964,
+          "endFrame": 7973
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "utteranceId": "intro-01",
+      "startFrame": 22,
+      "endFrame": 101,
+      "text": "A free electron can have any positive\nenergy."
+    },
+    {
+      "utteranceId": "intro-01",
+      "startFrame": 107,
+      "endFrame": 224,
+      "text": "In a repeating array of barriers, entire\nenergy intervals become"
+    },
+    {
+      "utteranceId": "intro-01",
+      "startFrame": 224,
+      "endFrame": 248,
+      "text": "inaccessible."
+    },
+    {
+      "utteranceId": "intro-01",
+      "startFrame": 257,
+      "endFrame": 371,
+      "text": "We’ll use the Kronig–Penney model to\ncalculate the first gap."
+    },
+    {
+      "utteranceId": "intro-02",
+      "startFrame": 385,
+      "endFrame": 501,
+      "text": "Before we add any barriers, suppose we\njust fold the free electron parabola"
+    },
+    {
+      "utteranceId": "intro-02",
+      "startFrame": 501,
+      "endFrame": 546,
+      "text": "into the first Brillouin zone."
+    },
+    {
+      "utteranceId": "intro-02",
+      "startFrame": 556,
+      "endFrame": 610,
+      "text": "Does folding alone open a gap?"
+    },
+    {
+      "utteranceId": "limit-01",
+      "startFrame": 881,
+      "endFrame": 947,
+      "text": "Folding only relabels wavevectors."
+    },
+    {
+      "utteranceId": "limit-01",
+      "startFrame": 958,
+      "endFrame": 1000,
+      "text": "The branches still touch."
+    },
+    {
+      "utteranceId": "limit-01",
+      "startFrame": 1014,
+      "endFrame": 1111,
+      "text": "To change their energies, we now change\nthe potential."
+    },
+    {
+      "utteranceId": "limit-02",
+      "startFrame": 1124,
+      "endFrame": 1244,
+      "text": "Start with identical rectangular barriers\nseparated by a period a."
+    },
+    {
+      "utteranceId": "limit-02",
+      "startFrame": 1261,
+      "endFrame": 1396,
+      "text": "Shrink their width while increasing their\nheight, keeping the area U fixed."
+    },
+    {
+      "utteranceId": "limit-02",
+      "startFrame": 1405,
+      "endFrame": 1472,
+      "text": "The limit is a comb of delta barriers."
+    },
+    {
+      "utteranceId": "limit-02",
+      "startFrame": 1492,
+      "endFrame": 1551,
+      "text": "U has units of energy times length."
+    },
+    {
+      "utteranceId": "limit-03",
+      "startFrame": 1564,
+      "endFrame": 1741,
+      "text": "We describe their strength with the\ndimensionless number P, equal to m U a"
+    },
+    {
+      "utteranceId": "limit-03",
+      "startFrame": 1746,
+      "endFrame": 1803,
+      "text": "divided by ℏ squared."
+    },
+    {
+      "utteranceId": "limit-03",
+      "startFrame": 1811,
+      "endFrame": 1917,
+      "text": "Between barriers, the electron moves as a\nfree particle."
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 1964,
+      "endFrame": 2029,
+      "text": "Start just to the right of one spike."
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 2045,
+      "endFrame": 2180,
+      "text": "Propagate the wavefunction freely across\nthe cell, then apply the jump at the"
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 2180,
+      "endFrame": 2203,
+      "text": "next spike."
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 2214,
+      "endFrame": 2276,
+      "text": "The wavefunction stays continuous."
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 2288,
+      "endFrame": 2444,
+      "text": "Its slope changes by two m U over ℏ\nsquared times the wavefunction at the"
+    },
+    {
+      "utteranceId": "bloch-01",
+      "startFrame": 2444,
+      "endFrame": 2458,
+      "text": "spike."
+    },
+    {
+      "utteranceId": "bloch-02",
+      "startFrame": 2473,
+      "endFrame": 2583,
+      "text": "Track the wavefunction and its slope\nmultiplied by the lattice period."
+    },
+    {
+      "utteranceId": "bloch-02",
+      "startFrame": 2595,
+      "endFrame": 2731,
+      "text": "The scaled slope jumps by twice the\ndimensionless barrier strength times the"
+    },
+    {
+      "utteranceId": "bloch-02",
+      "startFrame": 2731,
+      "endFrame": 2874,
+      "text": "wavefunction. Bloch's theorem says both\ncomponents acquire the same phase"
+    },
+    {
+      "utteranceId": "bloch-02",
+      "startFrame": 2874,
+      "endFrame": 2950,
+      "text": "between equivalent points in adjacent\ncells."
+    },
+    {
+      "utteranceId": "bloch-03",
+      "startFrame": 2964,
+      "endFrame": 3092,
+      "text": "The cell matrix has determinant one, so\nits two eigenvalues are reciprocal."
+    },
+    {
+      "utteranceId": "bloch-03",
+      "startFrame": 3102,
+      "endFrame": 3179,
+      "text": "Add the two Bloch factors and divide by\ntwo."
+    },
+    {
+      "utteranceId": "bloch-03",
+      "startFrame": 3196,
+      "endFrame": 3311,
+      "text": "That sets the cosine of the Bloch phase\nequal to half the trace of the cell"
+    },
+    {
+      "utteranceId": "bloch-03",
+      "startFrame": 3311,
+      "endFrame": 3326,
+      "text": "matrix."
+    },
+    {
+      "utteranceId": "bloch-03",
+      "startFrame": 3337,
+      "endFrame": 3433,
+      "text": "The phase angle is the wavevector times\nthe lattice period."
+    },
+    {
+      "utteranceId": "criterion-01",
+      "startFrame": 3478,
+      "endFrame": 3542,
+      "text": "Call half the trace the discriminant."
+    },
+    {
+      "utteranceId": "criterion-01",
+      "startFrame": 3555,
+      "endFrame": 3673,
+      "text": "Set x equal to the free wave number times\nthe lattice period."
+    },
+    {
+      "utteranceId": "criterion-01",
+      "startFrame": 3685,
+      "endFrame": 3837,
+      "text": "The discriminant is cosine x plus the\nbarrier strength times sine x over x."
+    },
+    {
+      "utteranceId": "criterion-01",
+      "startFrame": 3857,
+      "endFrame": 3943,
+      "text": "At zero, the sine ratio tends to one."
+    },
+    {
+      "utteranceId": "criterion-02",
+      "startFrame": 3957,
+      "endFrame": 4121,
+      "text": "A real Bloch wavevector exists wherever F\nlies between minus one and plus"
+    },
+    {
+      "utteranceId": "criterion-02",
+      "startFrame": 4122,
+      "endFrame": 4135,
+      "text": "one."
+    },
+    {
+      "utteranceId": "criterion-02",
+      "startFrame": 4137,
+      "endFrame": 4265,
+      "text": "Project these intervals onto the energy\naxis to read off the bands."
+    },
+    {
+      "utteranceId": "criterion-02",
+      "startFrame": 4278,
+      "endFrame": 4410,
+      "text": "Where the curve lies outside those bounds,\nthere is no propagating Bloch"
+    },
+    {
+      "utteranceId": "criterion-02",
+      "startFrame": 4410,
+      "endFrame": 4423,
+      "text": "state."
+    },
+    {
+      "utteranceId": "criterion-03",
+      "startFrame": 4436,
+      "endFrame": 4569,
+      "text": "For one specific wavevector, draw the\nhorizontal line at the cosine of its"
+    },
+    {
+      "utteranceId": "criterion-03",
+      "startFrame": 4569,
+      "endFrame": 4592,
+      "text": "Bloch phase."
+    },
+    {
+      "utteranceId": "criterion-03",
+      "startFrame": 4604,
+      "endFrame": 4712,
+      "text": "Solve for each intersection by finding a\nzero of the residual."
+    },
+    {
+      "utteranceId": "criterion-03",
+      "startFrame": 4721,
+      "endFrame": 4828,
+      "text": "For the band edges, use the lines at plus\nand minus one."
+    },
+    {
+      "utteranceId": "dispersion-01",
+      "startFrame": 4875,
+      "endFrame": 4916,
+      "text": "Here are the first two bands."
+    },
+    {
+      "utteranceId": "dispersion-01",
+      "startFrame": 4926,
+      "endFrame": 5062,
+      "text": "The horizontal axis shows the Bloch phase\nfrom minus π to plus π."
+    },
+    {
+      "utteranceId": "dispersion-01",
+      "startFrame": 5071,
+      "endFrame": 5138,
+      "text": "The free branches touch at the zone edge."
+    },
+    {
+      "utteranceId": "dispersion-01",
+      "startFrame": 5147,
+      "endFrame": 5325,
+      "text": "With a lattice spacing of 0.50 nanometres\nand P equal to ten, the crossing"
+    },
+    {
+      "utteranceId": "dispersion-01",
+      "startFrame": 5325,
+      "endFrame": 5342,
+      "text": "splits."
+    },
+    {
+      "utteranceId": "dispersion-02",
+      "startFrame": 5356,
+      "endFrame": 5509,
+      "text": "At the zone edge, the first band tops out\nat 1.504 electron volts."
+    },
+    {
+      "utteranceId": "dispersion-02",
+      "startFrame": 5518,
+      "endFrame": 5648,
+      "text": "The second band begins at 4.293 electron\nvolts."
+    },
+    {
+      "utteranceId": "dispersion-02",
+      "startFrame": 5656,
+      "endFrame": 5799,
+      "text": "Their difference is 2.789 electron volts\nfor this model."
+    },
+    {
+      "utteranceId": "predict-01",
+      "startFrame": 5846,
+      "endFrame": 5936,
+      "text": "Now keep the spacing fixed and raise P\nfrom two to ten."
+    },
+    {
+      "utteranceId": "predict-01",
+      "startFrame": 5950,
+      "endFrame": 6092,
+      "text": "Which moves at the first gap: the lower\nedge, the upper edge, or both?"
+    },
+    {
+      "utteranceId": "predict-01",
+      "startFrame": 6106,
+      "endFrame": 6181,
+      "text": "Think about a wave with nodes at the\nbarriers."
+    },
+    {
+      "utteranceId": "transfer-01",
+      "startFrame": 6457,
+      "endFrame": 6512,
+      "text": "Only the upper edge rises."
+    },
+    {
+      "utteranceId": "transfer-01",
+      "startFrame": 6522,
+      "endFrame": 6685,
+      "text": "At x equal to π, the sine term vanishes,\nso F stays at minus one."
+    },
+    {
+      "utteranceId": "transfer-01",
+      "startFrame": 6695,
+      "endFrame": 6827,
+      "text": "The corresponding standing wave has a node\nat every spike, so the slope jump"
+    },
+    {
+      "utteranceId": "transfer-01",
+      "startFrame": 6827,
+      "endFrame": 6853,
+      "text": "vanishes there."
+    },
+    {
+      "utteranceId": "transfer-02",
+      "startFrame": 6865,
+      "endFrame": 6909,
+      "text": "The other edge moves up."
+    },
+    {
+      "utteranceId": "transfer-02",
+      "startFrame": 6920,
+      "endFrame": 7113,
+      "text": "The gap grows from about 1.005 to 2.789\nelectron volts."
+    },
+    {
+      "utteranceId": "transfer-02",
+      "startFrame": 7125,
+      "endFrame": 7258,
+      "text": "These numbers describe an infinite,\none-dimensional array of repulsive delta"
+    },
+    {
+      "utteranceId": "transfer-02",
+      "startFrame": 7258,
+      "endFrame": 7318,
+      "text": "barriers and a single electron."
+    },
+    {
+      "utteranceId": "transfer-02",
+      "startFrame": 7325,
+      "endFrame": 7462,
+      "text": "For real materials, band filling and the\nactual band structure matter too."
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7509,
+      "endFrame": 7540,
+      "text": "Try this in Python."
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7548,
+      "endFrame": 7683,
+      "text": "Find the first two band edges at the zone\nboundary for P equal to two, then"
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7683,
+      "endFrame": 7750,
+      "text": "double the spacing while holding P fixed."
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7763,
+      "endFrame": 7838,
+      "text": "The values of x at the edges are\nunchanged."
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7848,
+      "endFrame": 7962,
+      "text": "Can you predict the change in the gap,\nbefore converting x squared back to"
+    },
+    {
+      "utteranceId": "recap-01",
+      "startFrame": 7962,
+      "endFrame": 7976,
+      "text": "energy?"
+    }
+  ],
+  "voice": {
+    "engine": "Zyphra Zonos",
+    "model": "ZONOS3-Mini",
+    "label": "ZONOS3-Mini Jett",
+    "language": "en",
+    "voiceId": "Jett_en-energetic_M_1",
+    "webVoiceId": "default_c95cf57259ed7313",
+    "speakerMode": "Keep as is",
+    "pace": "default",
+    "liveliness": 3,
+    "backend": "WebGPU",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "sampleRate": 44100,
+    "sourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+    "runtimeSourceUrl": "https://zyphra.com/zonos3-mini/localplayground",
+    "modelCard": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+    "modelLicense": "Apache-2.0",
+    "browserBundle": "web-engine-CMGMlAI6.js",
+    "weightRevision": "ab25a556ef61a9ce6a4ea8d102e649b4dc06e507"
+  },
+  "captionAlignment": "Local Wav2Vec2 CTC, independently screened with local Whisper"
+}

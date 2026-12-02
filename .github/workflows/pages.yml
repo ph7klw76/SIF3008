@@ -33,6 +33,7 @@ jobs:
       - run: python scripts/build_tight_binding_lab.py --output-dir _pages/docs/electronic-structure/tight-binding-interactive/python
       - run: python scripts/build_exchange_interaction_lab.py --output-dir _pages/docs/magnetism/exchange-interaction-interactive/python
       - run: python scripts/build_magnetic_free_energy_lab.py --output-dir _pages/docs/magnetism/magnetic-free-energy-interactive/python
+      - run: python scripts/build_kronig_penney_lab.py --output-dir _pages/docs/electronic-structure/kronig-penney-interactive/python
       - run: python scripts/check_tight_binding_model.py
       - run: python scripts/check_drude_pages.py --build _pages
       - run: python scripts/check_band_folding_pages.py --build _pages
@@ -41,6 +42,8 @@ jobs:
       - run: python -B docs/magnetism/magnetic-free-energy-interactive/lab/generate_parity.py --check
       - run: node scripts/check_magnetic_free_energy_model.cjs
       - run: python scripts/check_magnetic_free_energy_pages.py --build _pages
+      - run: python scripts/check_kronig_penney_model.py
+      - run: python scripts/check_kronig_penney_pages.py --build _pages
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
@@ -85,3 +88,4 @@ jobs:
           python scripts/check_tight_binding_pages.py --site-url "$COURSE_URL"
           python scripts/check_exchange_interaction_pages.py --site-url "$COURSE_URL"
           python scripts/check_magnetic_free_energy_pages.py --site-url "$COURSE_URL"
+          python scripts/check_kronig_penney_pages.py --site-url "$COURSE_URL"

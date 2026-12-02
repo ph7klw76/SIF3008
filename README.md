@@ -19,6 +19,14 @@ The tight-binding lecture has English narration synthesized locally with ZONOS3-
 - Compare the analytic dispersion with the spectrum of a finite periodic Hamiltonian.
 - Add second-neighbor hopping and find where the curvature at the zone center reverses.
 
+## Explore the Kronig–Penney model
+
+Why does a periodic array of barriers leave some electron energies forbidden? Derive the allowed-energy condition and predict which edge of the first gap moves as the barriers get stronger.
+
+[Open the interactive lesson](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/) · [Watch & Question](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/#watch) · [Model explorer](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/#explore) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/python/lab/index.html?path=kronig-penney-interactive.ipynb)
+
+[Lesson source](docs/electronic-structure/kronig-penney-interactive/index.html) · [Download the notebook](docs/electronic-structure/kronig-penney-interactive/lab/kronig-penney-interactive.ipynb)
+
 ## Also explore band folding and the density of states
 
 If you double a crystal’s unit cell, does an energy gap open? Use a tight-binding chain and square lattice to connect the real-space period to the Brillouin zone and the way electronic states are counted.

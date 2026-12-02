@@ -1,0 +1,5 @@
+# Preserve the verified bytes used by the activity, captions and browser lab.
+assets/lecture.json -text whitespace=cr-at-eol
+assets/timeline.json -text whitespace=cr-at-eol
+assets/kronig-penney-captions.* -text whitespace=cr-at-eol
+lab/kronig-penney-interactive.ipynb -text whitespace=cr-at-eol

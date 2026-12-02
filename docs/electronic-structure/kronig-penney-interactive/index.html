@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Predict how an electronic band gap opens, test the repulsive Kronig–Penney model, and calculate its band edges in Python.">
+  <title>Kronig–Penney model · SIF3008</title>
+  <link rel="stylesheet" href="assets/lesson.css">
+  <script type="module" src="assets/lesson.js"></script>
+  <script type="module" src="lab/explorer.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="../../../">SIF3008 <span>Condensed Matter Physics</span></a>
+      <nav aria-label="Lesson sections">
+        <a href="#watch">Watch</a>
+        <a href="#notes">Notes</a>
+        <a href="#explore">Explore</a>
+        <a href="#python-lab">Python lab</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="hero">
+      <div class="shell hero-inner">
+        <div>
+          <p class="discipline">Electronic structure and transport</p>
+          <h1>Kronig–Penney model</h1>
+          <p class="lead">Why does a periodic array of barriers leave some electron energies forbidden?</p>
+          <nav class="actions" aria-label="Start this lesson">
+            <a class="button primary" href="#watch">Watch &amp; Question</a>
+            <a class="button" href="#explore">Model explorer</a>
+            <a class="button" href="#python-lab">Python lab</a>
+          </nav>
+        </div>
+        <figure class="cover">
+          <a href="#watch" aria-label="Watch the Kronig–Penney lecture">
+            <img src="assets/thumbnail.png" width="1280" height="720" alt="Two electron bands separated by a gap at the edge of the Brillouin zone">
+          </a>
+          <figcaption>4 min 27 sec · English narration and captions</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <div class="shell">
+      <section id="watch" class="section" aria-labelledby="watch-title">
+        <h2 id="watch-title">Watch &amp; Question</h2>
+        <p class="section-lead">Predict what creates a gap and which edge moves when you strengthen a barrier. The video pauses for both questions.</p>
+        <div class="watch-grid">
+          <div>
+            <div class="player-shell">
+              <iframe id="lecture-player" title="Kronig–Penney interactive lecture and questions" allow="fullscreen" allowfullscreen></iframe>
+            </div>
+            <p id="player-status" class="status" role="status"></p>
+            <p class="watch-links">
+              <a id="direct-video" href="media/kronig-penney.mp4">Open video file</a>
+              <a href="assets/kronig-penney-captions.vtt" download>English captions</a>
+              <a href="h5p/kronig-penney-interactive-video.h5p" download>Download H5P</a>
+            </p>
+            <noscript><p>JavaScript enables the timed questions and chapter controls. Use the video file and captions above to watch.</p></noscript>
+          </div>
+          <nav class="chapters" aria-labelledby="chapter-title">
+            <h3 id="chapter-title">Chapters</h3>
+            <ol id="lecture-chapters"></ol>
+          </nav>
+        </div>
+      </section>
+
+      <section id="notes" class="section" aria-labelledby="notes-title">
+        <h2 id="notes-title">How the gap opens</h2>
+        <div class="notes-grid">
+          <article>
+            <h3>Match the state across a barrier</h3>
+            <p>The one-dimensional model places repulsive delta barriers at intervals <var>a</var>. The wavefunction stays continuous at each barrier. Its derivative jumps by 2<var>mU</var>ψ/ℏ², where <var>U</var> is the integrated strength of one barrier in energy times length.</p>
+          </article>
+          <article>
+            <h3>Find the allowed energies</h3>
+            <p>Free propagation followed by the barrier jump gives the one-cell transfer matrix. Its half trace is <var>F</var>(<var>x</var>) = cos <var>x</var> + <var>P</var> sin <var>x</var>/<var>x</var>, with <var>x</var> = <var>a</var>√(2<var>mE</var>)/ℏ and <var>P</var> = <var>maU</var>/ℏ². Allowed energies have |<var>F</var>| ≤ 1. For a given wavevector, solve <var>F</var> = cos(<var>ka</var>).</p>
+          </article>
+          <article>
+            <h3>Read the two zone-edge energies</h3>
+            <p>For <var>a</var> = 0.50 nm and <var>P</var> = 10, the first band ends at 1.504 eV and the second begins at 4.293 eV. The 2.789 eV gap belongs to this infinite periodic model. The lower edge stays fixed as <var>P</var> varies at a fixed period because its wavefunction has nodes at the barriers.</p>
+          </article>
+        </div>
+        <p class="watch-links"><a href="../../../Kronig-Penney_Model.html">Course notes</a><a href="../../../CP_derivation.html">Delta-comb derivation</a></p>
+      </section>
+
+      <section id="explore" class="section" aria-labelledby="explore-title">
+        <h2 id="explore-title">Model explorer</h2>
+        <p class="section-lead">Start at <var>P</var> = 0 and find where the folded branches touch. Then set <var>P</var> to 2 and 10 while keeping <var>a</var> at 0.50 nm. Which of the two edge energies changes?</p>
+        <div class="explorer" id="kp-explorer">
+          <div class="controls">
+            <label for="strength">Barrier strength <var>P</var> <output id="strength-output" for="strength">10</output></label>
+            <input id="strength" type="range" min="0" max="20" step="0.25" value="10">
+            <div class="presets" role="group" aria-label="Barrier strength presets">
+              <button type="button" data-strength="0" aria-pressed="false">P = 0</button>
+              <button type="button" data-strength="2" aria-pressed="false">P = 2</button>
+              <button type="button" data-strength="10" aria-pressed="true">P = 10</button>
+            </div>
+            <label for="spacing">Lattice period <var>a</var> <output id="spacing-output" for="spacing">0.50 nm</output></label>
+            <input id="spacing" type="range" min="0.30" max="1.00" step="0.01" value="0.50" aria-describedby="spacing-hint">
+            <p id="spacing-hint" class="hint">Moving this slider holds <var>P</var> fixed. The integrated strength <var>U</var> then changes with <var>a</var>.</p>
+          </div>
+          <figure class="plot">
+            <canvas id="bands" role="img" aria-label="Energy dispersion of the first two bands over the first Brillouin zone" aria-describedby="plot-caption"></canvas>
+            <figcaption id="plot-caption"><span class="key first">First band</span><span class="key second">Second band</span><span class="key gap">First gap</span></figcaption>
+          </figure>
+          <dl class="band-values" aria-live="polite" aria-atomic="true">
+            <div><dt>First-band top</dt><dd id="first-edge">1.504 eV</dd></div>
+            <div><dt>Second-band bottom</dt><dd id="second-edge">4.293 eV</dd></div>
+            <div><dt>First gap</dt><dd id="gap-value">2.789 eV</dd></div>
+          </dl>
+        </div>
+        <noscript><p>The explorer controls need JavaScript. Download the notebook below to run the model in Python.</p></noscript>
+      </section>
+
+      <section id="python-lab" class="section" aria-labelledby="lab-title">
+        <h2 id="lab-title">Python lab</h2>
+        <p class="section-lead">Calculate the first two bands, check the no-barrier limit, and compare doubling the lattice period at fixed <var>P</var> with doubling it at fixed <var>U</var>.</p>
+        <div class="actions">
+          <a class="button primary" href="python/lab/index.html?path=kronig-penney-interactive.ipynb">Launch JupyterLite</a>
+          <a class="button" href="lab/kronig-penney-interactive.ipynb" download>Download the notebook</a>
+        </div>
+        <p class="hint">First use downloads the browser Python runtime. Choose Python (Pyodide) if prompted. Download your notebook to keep your work.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="shell">
+      <p>Adapted from Kai Lin Woon’s SIF3008 notes. The model uses one electron in an infinite, one-dimensional array of identical repulsive barriers.</p>
+      <p><a href="https://github.com/ph7klw76/SIF3008">SIF3008 on GitHub</a> · <a href="https://doi.org/10.1098/rspa.1931.0019">Kronig and Penney, 1931</a> · <a href="https://huggingface.co/Zyphra/ZONOS3-Mini">Locally synthesized Jett narration</a></p>
+    </div>
+  </footer>
+</body>
+</html>

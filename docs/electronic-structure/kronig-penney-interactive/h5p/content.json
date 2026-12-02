@@ -1,0 +1,317 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {
+          "path": "https://ph7klw76.github.io/SIF3008/docs/electronic-structure/kronig-penney-interactive/media/kronig-penney.mp4",
+          "mime": "video/mp4"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "Kronig–Penney Model",
+        "hideStartTitle": false,
+        "shortStartDescription": "Watch the lecture and test two predictions."
+      },
+      "textTracks": {
+        "defaultTrackLabel": "Off",
+        "videoTrack": [
+          {
+            "label": "English",
+            "kind": "captions",
+            "srcLang": "en",
+            "track": {
+              "path": "files/kronig-penney-captions.vtt",
+              "mime": "text/vtt"
+            }
+          }
+        ]
+      }
+    },
+    "assets": {
+      "interactions": [
+        {
+          "duration": {
+            "from": 20.666667,
+            "to": 28.666667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Fold the free parabola</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Does folding a free-electron parabola open a gap?</p>",
+              "answers": [
+                {
+                  "text": "<p>Yes. A gap opens at the zone edge.</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The zone boundary changes the wavevector labels. Both free-electron branches still meet at the same energy at ka = ±π.</p>"
+                  }
+                },
+                {
+                  "text": "<p>No. The folded branches still touch.</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. Folding relabels wavevectors. The free branches retain the same energy at the zone edge.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "99debf9c-a2b2-54bf-a309-28418cafb99e",
+            "metadata": {
+              "title": "Fold the free parabola",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 28.666667,
+              "allowOptOut": true,
+              "message": "Continue to the explanation of why the crossing remains.",
+              "seekLabel": "See the folded branches"
+            },
+            "wrong": {
+              "seekTo": 0.0,
+              "allowOptOut": true,
+              "message": "Replay the comparison with a free electron and think again about what folding changes.",
+              "seekLabel": "Revisit the opening question"
+            },
+            "requireCompletion": false
+          }
+        },
+        {
+          "duration": {
+            "from": 206.466667,
+            "to": 214.466667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": true,
+          "label": "<p>Raise the barrier strength</p>",
+          "x": 16,
+          "y": 6,
+          "width": 68,
+          "height": 68,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which edge moves as P rises from 2 to 10?</p>",
+              "answers": [
+                {
+                  "text": "<p>The lower edge</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>At x = π, the standing wave vanishes at every spike. The lower edge stays at its free-electron energy.</p>"
+                  }
+                },
+                {
+                  "text": "<p>The upper edge</p>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>Correct. The upper edge rises. A state with nodes at the spikes leaves the lower edge at x = π.</p>"
+                  }
+                },
+                {
+                  "text": "<p>Both edges</p>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "chosenFeedback": "<p>The lower-edge standing wave has nodes at the spikes. A larger barrier can shift the other edge while this nodal state keeps its energy.</p>"
+                  }
+                }
+              ],
+              "overallFeedback": [],
+              "behaviour": {
+                "type": "single",
+                "randomAnswers": false,
+                "enableCheckButton": true,
+                "enableRetry": true,
+                "enableSolutionsButton": false,
+                "singlePoint": true,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Select this answer",
+                "shouldNotCheck": "Do not select this answer",
+                "noInput": "Select an answer first.",
+                "a11yCheck": "Check your selection and read the feedback.",
+                "a11yShowSolution": "Reveal the correct answer.",
+                "a11yRetry": "Clear your selection and try again."
+              }
+            },
+            "subContentId": "da75d115-2282-54a4-a69a-587e5d47c61c",
+            "metadata": {
+              "title": "Raise the barrier strength",
+              "license": "U"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "adaptivity": {
+            "correct": {
+              "seekTo": 214.466667,
+              "allowOptOut": true,
+              "message": "Continue to compare the two gaps at the same lattice spacing.",
+              "seekLabel": "See which edge moves"
+            },
+            "wrong": {
+              "seekTo": 64.733333,
+              "allowOptOut": true,
+              "message": "Check how the change in slope depends on the wavefunction at a spike.",
+              "seekLabel": "Review the derivative jump"
+            },
+            "requireCompletion": false
+          }
+        }
+      ],
+      "bookmarks": [
+        {
+          "time": 0.0,
+          "label": "What opens a gap?"
+        },
+        {
+          "time": 28.666667,
+          "label": "The delta-comb limit"
+        },
+        {
+          "time": 64.733333,
+          "label": "Matching and Bloch phase"
+        },
+        {
+          "time": 115.233333,
+          "label": "The discriminant test"
+        },
+        {
+          "time": 161.766667,
+          "label": "A worked band-gap calculation"
+        },
+        {
+          "time": 214.466667,
+          "label": "Predicting what changes"
+        },
+        {
+          "time": 249.566667,
+          "label": "Python transfer problem"
+        }
+      ],
+      "endscreens": []
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "<p>Select the correct statement in each group. Then continue to the lab invitation.</p>",
+          "summaries": [
+            {
+              "summary": [
+                "<p>Folding a free-electron parabola preserves its crossing at the zone boundary.</p>",
+                "<p>Folding alone separates the two free branches in energy at the zone boundary.</p>",
+                "<p>The free branches meet only at the center of the reduced zone.</p>"
+              ],
+              "tip": "Think about whether the period enters the potential or only the wavevector labels."
+            },
+            {
+              "summary": [
+                "<p>A real Bloch wavevector exists at energies for which |F(E)| ≤ 1.</p>",
+                "<p>At each fixed k, every energy satisfying |F(E)| ≤ 1 solves the dispersion equation.</p>",
+                "<p>Real Bloch wavevectors require |F(E)| &gt; 1.</p>"
+              ],
+              "tip": "The range of cos(ka) is [−1, 1]. A particular k fixes one value in that range."
+            },
+            {
+              "summary": [
+                "<p>At fixed lattice spacing, the lower edge stays fixed because the wave has a node at each spike.</p>",
+                "<p>At fixed lattice spacing, both first-gap edges move together as the strength increases.</p>",
+                "<p>The lower-edge wave has a maximum at every spike.</p>"
+              ],
+              "tip": "The derivative jump is proportional to the value of the wavefunction at the spike."
+            }
+          ],
+          "overallFeedback": [],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Try another statement.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "7c9f3128-f92e-5a63-8efb-06bd912354b6",
+        "metadata": {
+          "title": "Kronig–Penney summary",
+          "license": "U"
+        }
+      },
+      "displayAt": 17.133333
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "hasNoAutoPause": false,
+    "showSolutionButton": "off",
+    "retryButton": "on",
+    "showRewind10": true,
+    "showBookmarksmenuOnLoad": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  }
+}

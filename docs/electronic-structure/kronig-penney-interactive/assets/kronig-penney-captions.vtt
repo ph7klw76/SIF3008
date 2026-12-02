@@ -1,0 +1,329 @@
+WEBVTT
+
+
+1
+00:00:00.733 --> 00:00:03.367
+A free electron can have any positive
+energy.
+
+2
+00:00:03.567 --> 00:00:07.467
+In a repeating array of barriers, entire
+energy intervals become
+
+3
+00:00:07.467 --> 00:00:08.267
+inaccessible.
+
+4
+00:00:08.567 --> 00:00:12.367
+We’ll use the Kronig–Penney model to
+calculate the first gap.
+
+5
+00:00:12.833 --> 00:00:16.700
+Before we add any barriers, suppose we
+just fold the free electron parabola
+
+6
+00:00:16.700 --> 00:00:18.200
+into the first Brillouin zone.
+
+7
+00:00:18.533 --> 00:00:20.333
+Does folding alone open a gap?
+
+8
+00:00:29.367 --> 00:00:31.567
+Folding only relabels wavevectors.
+
+9
+00:00:31.933 --> 00:00:33.333
+The branches still touch.
+
+10
+00:00:33.800 --> 00:00:37.033
+To change their energies, we now change
+the potential.
+
+11
+00:00:37.467 --> 00:00:41.467
+Start with identical rectangular barriers
+separated by a period a.
+
+12
+00:00:42.033 --> 00:00:46.533
+Shrink their width while increasing their
+height, keeping the area U fixed.
+
+13
+00:00:46.833 --> 00:00:49.067
+The limit is a comb of delta barriers.
+
+14
+00:00:49.733 --> 00:00:51.700
+U has units of energy times length.
+
+15
+00:00:52.133 --> 00:00:58.033
+We describe their strength with the
+dimensionless number P, equal to m U a
+
+16
+00:00:58.200 --> 00:01:00.100
+divided by ℏ squared.
+
+17
+00:01:00.367 --> 00:01:03.900
+Between barriers, the electron moves as a
+free particle.
+
+18
+00:01:05.467 --> 00:01:07.633
+Start just to the right of one spike.
+
+19
+00:01:08.167 --> 00:01:12.667
+Propagate the wavefunction freely across
+the cell, then apply the jump at the
+
+20
+00:01:12.667 --> 00:01:13.433
+next spike.
+
+21
+00:01:13.800 --> 00:01:15.867
+The wavefunction stays continuous.
+
+22
+00:01:16.267 --> 00:01:21.467
+Its slope changes by two m U over ℏ
+squared times the wavefunction at the
+
+23
+00:01:21.467 --> 00:01:21.933
+spike.
+
+24
+00:01:22.433 --> 00:01:26.100
+Track the wavefunction and its slope
+multiplied by the lattice period.
+
+25
+00:01:26.500 --> 00:01:31.033
+The scaled slope jumps by twice the
+dimensionless barrier strength times the
+
+26
+00:01:31.033 --> 00:01:35.800
+wavefunction. Bloch's theorem says both
+components acquire the same phase
+
+27
+00:01:35.800 --> 00:01:38.333
+between equivalent points in adjacent
+cells.
+
+28
+00:01:38.800 --> 00:01:43.067
+The cell matrix has determinant one, so
+its two eigenvalues are reciprocal.
+
+29
+00:01:43.400 --> 00:01:45.967
+Add the two Bloch factors and divide by
+two.
+
+30
+00:01:46.533 --> 00:01:50.367
+That sets the cosine of the Bloch phase
+equal to half the trace of the cell
+
+31
+00:01:50.367 --> 00:01:50.867
+matrix.
+
+32
+00:01:51.233 --> 00:01:54.433
+The phase angle is the wavevector times
+the lattice period.
+
+33
+00:01:55.933 --> 00:01:58.067
+Call half the trace the discriminant.
+
+34
+00:01:58.500 --> 00:02:02.433
+Set x equal to the free wave number times
+the lattice period.
+
+35
+00:02:02.833 --> 00:02:07.900
+The discriminant is cosine x plus the
+barrier strength times sine x over x.
+
+36
+00:02:08.567 --> 00:02:11.433
+At zero, the sine ratio tends to one.
+
+37
+00:02:11.900 --> 00:02:17.367
+A real Bloch wavevector exists wherever F
+lies between minus one and plus
+
+38
+00:02:17.400 --> 00:02:17.833
+one.
+
+39
+00:02:17.900 --> 00:02:22.167
+Project these intervals onto the energy
+axis to read off the bands.
+
+40
+00:02:22.600 --> 00:02:27.000
+Where the curve lies outside those bounds,
+there is no propagating Bloch
+
+41
+00:02:27.000 --> 00:02:27.433
+state.
+
+42
+00:02:27.867 --> 00:02:32.300
+For one specific wavevector, draw the
+horizontal line at the cosine of its
+
+43
+00:02:32.300 --> 00:02:33.067
+Bloch phase.
+
+44
+00:02:33.467 --> 00:02:37.067
+Solve for each intersection by finding a
+zero of the residual.
+
+45
+00:02:37.367 --> 00:02:40.933
+For the band edges, use the lines at plus
+and minus one.
+
+46
+00:02:42.500 --> 00:02:43.867
+Here are the first two bands.
+
+47
+00:02:44.200 --> 00:02:48.733
+The horizontal axis shows the Bloch phase
+from minus π to plus π.
+
+48
+00:02:49.033 --> 00:02:51.267
+The free branches touch at the zone edge.
+
+49
+00:02:51.567 --> 00:02:57.500
+With a lattice spacing of 0.50 nanometres
+and P equal to ten, the crossing
+
+50
+00:02:57.500 --> 00:02:58.067
+splits.
+
+51
+00:02:58.533 --> 00:03:03.633
+At the zone edge, the first band tops out
+at 1.504 electron volts.
+
+52
+00:03:03.933 --> 00:03:08.267
+The second band begins at 4.293 electron
+volts.
+
+53
+00:03:08.533 --> 00:03:13.300
+Their difference is 2.789 electron volts
+for this model.
+
+54
+00:03:14.867 --> 00:03:17.867
+Now keep the spacing fixed and raise P
+from two to ten.
+
+55
+00:03:18.333 --> 00:03:23.067
+Which moves at the first gap: the lower
+edge, the upper edge, or both?
+
+56
+00:03:23.533 --> 00:03:26.033
+Think about a wave with nodes at the
+barriers.
+
+57
+00:03:35.233 --> 00:03:37.067
+Only the upper edge rises.
+
+58
+00:03:37.400 --> 00:03:42.833
+At x equal to π, the sine term vanishes,
+so F stays at minus one.
+
+59
+00:03:43.167 --> 00:03:47.567
+The corresponding standing wave has a node
+at every spike, so the slope jump
+
+60
+00:03:47.567 --> 00:03:48.433
+vanishes there.
+
+61
+00:03:48.833 --> 00:03:50.300
+The other edge moves up.
+
+62
+00:03:50.667 --> 00:03:57.100
+The gap grows from about 1.005 to 2.789
+electron volts.
+
+63
+00:03:57.500 --> 00:04:01.933
+These numbers describe an infinite,
+one-dimensional array of repulsive delta
+
+64
+00:04:01.933 --> 00:04:03.933
+barriers and a single electron.
+
+65
+00:04:04.167 --> 00:04:08.733
+For real materials, band filling and the
+actual band structure matter too.
+
+66
+00:04:10.300 --> 00:04:11.333
+Try this in Python.
+
+67
+00:04:11.600 --> 00:04:16.100
+Find the first two band edges at the zone
+boundary for P equal to two, then
+
+68
+00:04:16.100 --> 00:04:18.333
+double the spacing while holding P fixed.
+
+69
+00:04:18.767 --> 00:04:21.267
+The values of x at the edges are
+unchanged.
+
+70
+00:04:21.600 --> 00:04:25.400
+Can you predict the change in the gap,
+before converting x squared back to
+
+71
+00:04:25.400 --> 00:04:25.867
+energy?
