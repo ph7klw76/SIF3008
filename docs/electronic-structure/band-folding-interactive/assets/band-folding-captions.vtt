@@ -1,0 +1,299 @@
+WEBVTT
+
+00:00:00.067 --> 00:00:03.700
+Imagine redrawing the unit cell of a
+perfectly uniform crystal.
+
+00:00:04.100 --> 00:00:06.767
+The new band plot has twice as many
+branches.
+
+00:00:07.067 --> 00:00:09.667
+Have we created any new electronic states?
+
+00:00:10.200 --> 00:00:15.333
+We will follow one state as it folds, change
+the hopping to open a real gap,
+
+00:00:15.633 --> 00:00:18.933
+then count states across a two-dimensional
+Brillouin zone.
+
+00:00:19.433 --> 00:00:22.200
+Here is a uniform chain with site spacing a.
+
+00:00:22.600 --> 00:00:26.600
+Start with one site per cell, then group the
+same sites in pairs.
+
+00:00:26.967 --> 00:00:29.300
+Every bond in the chain is still identical.
+
+00:00:29.833 --> 00:00:34.633
+The smallest positive reciprocal vector times
+the cell length must equal two pi.
+
+00:00:34.933 --> 00:00:39.233
+The first Brillouin zone runs halfway to the
+reciprocal points on either side.
+
+00:00:39.567 --> 00:00:42.267
+Doubling the cell length cuts the zone width
+in half.
+
+00:00:42.800 --> 00:00:46.800
+For our doubled cell, the new reciprocal
+spacing is pi over a.
+
+00:00:47.133 --> 00:00:51.633
+Subtract an integer multiple of that spacing
+until the wavevector lands in
+
+00:00:51.633 --> 00:00:52.600
+the reduced zone.
+
+00:00:53.100 --> 00:00:55.267
+The reduced wavevector is a label.
+
+00:00:55.533 --> 00:01:00.367
+Two original wavevectors can land at the
+same q and still represent different
+
+00:01:00.367 --> 00:01:02.300
+states, on different branches.
+
+00:01:02.900 --> 00:01:03.767
+Your turn.
+
+00:01:04.000 --> 00:01:06.933
+The original wavevector is three pi over
+four a.
+
+00:01:07.333 --> 00:01:09.300
+Where should it appear in the doubled cell?
+
+00:01:09.633 --> 00:01:11.433
+Work it out before the reveal.
+
+00:01:19.533 --> 00:01:21.933
+The state starts to the right of the new
+boundary.
+
+00:01:22.267 --> 00:01:27.767
+Subtract pi over a, and it lands at minus pi
+over four a, with its original energy.
+
+00:01:28.333 --> 00:01:34.933
+In a nearest-neighbor chain, the energy is minus
+two t times the cosine of k a.
+
+00:01:35.033 --> 00:01:40.400
+At the same reduced label, the two original
+wavevectors are separated by pi over a.
+
+00:01:40.967 --> 00:01:44.000
+Shifting the cosine argument by pi flips its
+sign.
+
+00:01:44.433 --> 00:01:47.600
+The branches meet at zero energy at the new
+zone edges.
+
+00:01:47.933 --> 00:01:53.400
+The old band maximum at pi over a appears at the
+zone center, on the upper branch.
+
+00:01:54.067 --> 00:01:57.700
+Now strengthen every other bond and weaken
+the bonds between them.
+
+00:01:58.200 --> 00:02:01.500
+The two-site period is now a property of the
+Hamiltonian.
+
+00:02:01.967 --> 00:02:04.100
+States that met at the boundary can mix.
+
+00:02:04.867 --> 00:02:09.600
+At the edge, the two hopping amplitudes
+enter with opposite signs, so the
+
+00:02:09.600 --> 00:02:12.733
+energy separation is twice their absolute
+difference.
+
+00:02:13.167 --> 00:02:15.800
+With these hoppings the gap is one point two
+t.
+
+00:02:16.367 --> 00:02:20.400
+This distinction also matters when
+interpreting folded bands in a
+
+00:02:20.400 --> 00:02:22.767
+superlattice or a reconstructed surface.
+
+00:02:23.433 --> 00:02:27.433
+On a square lattice, nearest-neighbor
+hopping acts along both axes.
+
+00:02:27.800 --> 00:02:29.933
+Each direction contributes a cosine.
+
+00:02:30.233 --> 00:02:34.433
+Measure energy in units of the hopping, and
+set zero at the band bottom.
+
+00:02:34.633 --> 00:02:37.033
+The dispersion then runs from zero to eight.
+
+00:02:37.633 --> 00:02:42.900
+A path through Gamma, X, and M shows how the
+energy changes along selected
+
+00:02:42.900 --> 00:02:43.767
+directions.
+
+00:02:44.167 --> 00:02:48.667
+In a two by two supercell, folding gives
+four values at each reduced
+
+00:02:48.667 --> 00:02:49.533
+wavevector.
+
+00:02:49.567 --> 00:02:52.000
+To count states, we need the whole zone.
+
+00:02:52.567 --> 00:02:56.433
+At zero temperature, fill the states below
+the Fermi energy.
+
+00:02:56.667 --> 00:03:00.833
+Raising that energy grows the occupied
+region in momentum space.
+
+00:03:01.100 --> 00:03:03.333
+Its boundary is the Fermi contour.
+
+00:03:03.900 --> 00:03:08.533
+At four t, exactly half the states are
+occupied in the continuum.
+
+00:03:08.800 --> 00:03:13.200
+The contour reaches the saddle points, where
+energy rises in one direction
+
+00:03:13.233 --> 00:03:15.300
+and falls in the perpendicular direction.
+
+00:03:15.900 --> 00:03:18.333
+Sample a uniform two-dimensional grid.
+
+00:03:18.667 --> 00:03:23.533
+For each energy bin, divide its count by the
+total number of wavevectors and
+
+00:03:23.533 --> 00:03:24.467
+by the bin width.
+
+00:03:24.767 --> 00:03:29.200
+The area under the resulting density of
+states curve is one state per
+
+00:03:29.200 --> 00:03:30.100
+primitive cell.
+
+00:03:30.633 --> 00:03:35.267
+Near each saddle point, many nearby
+wavevectors have nearly the same energy.
+
+00:03:35.567 --> 00:03:39.167
+This creates a van Hove singularity at four
+t.
+
+00:03:39.733 --> 00:03:43.733
+The plotted peak has finite height because
+the energy bins are finite.
+
+00:03:44.267 --> 00:03:47.833
+The dashed histogram uses points along the
+symmetry path alone.
+
+00:03:48.200 --> 00:03:52.167
+It weights energies differently because that
+path has no area in the
+
+00:03:52.167 --> 00:03:53.267
+two-dimensional zone.
+
+00:03:53.700 --> 00:03:57.767
+For a physical density of states, use area
+weights over the whole zone.
+
+00:03:58.267 --> 00:04:02.733
+When we describe the same square lattice
+with a two by two supercell, four
+
+00:04:02.733 --> 00:04:05.733
+branches fill a zone one quarter the
+original area.
+
+00:04:06.000 --> 00:04:08.867
+Each original state is counted exactly once.
+
+00:04:09.500 --> 00:04:14.700
+Add every folded branch, normalize per
+primitive cell, and the two histograms
+
+00:04:14.700 --> 00:04:16.033
+lie on top of each other.
+
+00:04:16.400 --> 00:04:20.433
+If the hopping changes, we are counting a
+different spectrum and the density
+
+00:04:20.433 --> 00:04:21.733
+of states can change.
+
+00:04:22.300 --> 00:04:23.567
+Try one more prediction.
+
+00:04:23.933 --> 00:04:29.067
+Regroup the same square lattice into three by
+three cells, with the hopping unchanged.
+
+00:04:29.500 --> 00:04:33.533
+How many branches should you plot, and what
+happens to the density of states
+
+00:04:33.700 --> 00:04:34.767
+per primitive cell?
+
+00:04:42.833 --> 00:04:46.367
+Three shifts along each axis give nine
+branches.
+
+00:04:46.700 --> 00:04:51.100
+The reduced zone has one ninth the area, and
+the energy count per primitive
+
+00:04:51.100 --> 00:04:52.533
+cell is unchanged.
+
+00:04:53.100 --> 00:04:57.367
+For a quick check, compare the energy
+histograms for one, two, and three
+
+00:04:57.367 --> 00:04:58.367
+sites per side.
+
+00:04:58.633 --> 00:05:02.533
+Then alternate the bonds in the chain and
+check when the gap appears.
+
+00:05:02.833 --> 00:05:07.100
+Those are two different operations:
+relabeling states and changing the
+
+00:05:07.100 --> 00:05:07.900
+Hamiltonian.

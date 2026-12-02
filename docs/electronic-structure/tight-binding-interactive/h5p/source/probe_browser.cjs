@@ -138,7 +138,7 @@ async function overlay(frame, title, prompt) {
 
 async function answer(frame, option) {
   await frame.getByText(option, {exact: true}).last().click();
-  await frame.getByRole('button', {name: 'Check', exact: true}).click();
+  await frame.getByRole('button', {name: /^Check\b/}).click();
 }
 
 async function checkQuestion(frame, question, index, mobile) {
@@ -176,7 +176,7 @@ async function checkSummary(frame) {
   evidence.phase = 'summary';
   const cue = provenance.summaryFrame / provenance.fps;
   await seekLead(frame, cue - 3);
-  await frame.getByRole('button', {name: 'Summary', exact: true}).first().click();
+  await frame.getByRole('button', {name: /open summary dialog/i}).first().click();
   const before = await now(frame);
   const groups = authored.interactiveVideo.summary.task.params.summaries;
   for (const [index, group] of groups.entries()) {
@@ -192,10 +192,33 @@ async function checkSummary(frame) {
   return {groups: groups.length, attemptedWrongAnswer: true, continuedFrom: before, continuedTo: await now(frame)};
 }
 
+async function checkDesktopControls(frame) {
+  evidence.phase = 'desktop-controls';
+  const fullscreen = frame.locator('.h5p-control.h5p-fullscreen');
+  await fullscreen.click();
+  await frame.waitForFunction(() => Boolean(document.fullscreenElement), null, poll);
+  await fullscreen.click();
+  await frame.waitForFunction(() => !document.fullscreenElement, null, poll);
+  const captions = frame.locator('.h5p-control.h5p-captions');
+  await captions.click();
+  await frame.getByRole('menuitemradio', {name: 'English', exact: true}).click();
+  await frame.waitForFunction(() => {
+    const track = document.querySelector('video track[srclang="en"]');
+    return track?.track?.mode === 'showing' && track.readyState === 2 && track.track.cues?.length > 0;
+  }, null, poll);
+  const cueCount = await frame.locator('video track[srclang="en"]').evaluate((track) => track.track.cues.length);
+  assert.equal(cueCount, configuration.captions.length);
+  await captions.click();
+  await frame.getByRole('menuitemradio', {name: 'Off', exact: true}).click();
+  await frame.waitForFunction(() => document.querySelector('video track').track.mode === 'disabled', null, poll);
+  return {fullscreenAndReturn: true, selectableEnglishCues: cueCount};
+}
+
 async function checkIntegrated(browser, url, mobile) {
   const label = mobile ? 'phone' : 'desktop';
   const page = await browser.newPage({viewport: mobile ? {width: 390, height: 844} : {width: 1280, height: 880},
                                      hasTouch: mobile, isMobile: mobile});
+  page.setDefaultTimeout(8500);
   try {
     evidence.phase = label + '-start';
     await begin(page, url);
@@ -205,12 +228,15 @@ async function checkIntegrated(browser, url, mobile) {
     const frame = await frameElement.contentFrame();
     const source = await startPlayback(frame, url);
     await page.screenshot({path: join(evidencePath, label + '.png')});
+    const controls = mobile ? null : await checkDesktopControls(frame);
     evidence.phase = label + '-chapter';
     const chapter = configuration.chapters[1];
     await layout.getByRole('link', {name: chapter.title, exact: false}).click();
     await waitNear(frame, chapter.startFrame / provenance.fps);
     const chapterSeek = await now(frame);
     const questions = [];
+    const result = {label, source, chapterSeek, questions, controls};
+    evidence.checks.push(result);
     for (const [index, question] of configuration.questions.entries()) {
       questions.push(await checkQuestion(frame, question, index, mobile));
     }
@@ -220,7 +246,7 @@ async function checkIntegrated(browser, url, mobile) {
       pageWidth: document.documentElement.scrollWidth, viewport: document.documentElement.clientWidth,
     }));
     assert(geometry.pageWidth <= geometry.viewport + 1 && geometry.frameHeight > 100);
-    evidence.checks.push({label, source, chapterSeek, questions, summary, geometry});
+    Object.assign(result, {summary, geometry});
   } catch (error) {
     await page.screenshot({path: join(evidencePath, label + '-failure.png')}).catch(() => {});
     const current = page.frames().find((child) => child.url().endsWith('/h5p/player.html'));

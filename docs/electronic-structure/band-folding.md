@@ -3,6 +3,8 @@ permalink: "/band-folding.html"
 ---
 # 1. The Essence of Band Folding
 
+[Open the interactive band-folding lecture](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/) for Watch & Question, the model explorer, and the browser Python lab.
+
 ## 1.1. Bloch’s Theorem and the Brillouin Zone
 
 By Bloch’s theorem, the electronic wavefunctions in a crystal can be written as

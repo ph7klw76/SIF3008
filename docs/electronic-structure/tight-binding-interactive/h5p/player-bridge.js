@@ -42,6 +42,11 @@
     player = window.H5P?.instances?.find((instance) => instance.video && typeof instance.seek === 'function');
     if (!player) return;
     clearInterval(discover);
+    if (holder.dataset.captionsStartOff === 'true') {
+      // The adapter marks its first track default. Keep the on-screen captions visible by themselves.
+      player.video.setCaptionsTrack(null);
+      player.video.once('captions', () => player.video.setCaptionsTrack(null));
+    }
     player.video.on('loaded', seekWhenReady);
     player.video.on('error', () => send('error', {message: 'The embedded lecture could not play.'}));
     send('ready');

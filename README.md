@@ -19,6 +19,21 @@ The tight-binding video has on-screen captions and plays without audio.
 - Compare the analytic dispersion with the spectrum of a finite periodic Hamiltonian.
 - Add second-neighbor hopping and find where the curvature at the zone center reverses.
 
+## Also explore band folding and the density of states
+
+If you double a crystal’s unit cell, does an energy gap open? Use a tight-binding chain and square lattice to connect the real-space period to the Brillouin zone and the way electronic states are counted.
+
+[Open the course site](https://ph7klw76.github.io/SIF3008/) · [Watch the lecture](https://youtu.be/LQZxZXpzkoc) · [Launch the Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
+
+[Watch & Question](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/#watch) · [Model explorer](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/#explore) · [Download the notebook](docs/electronic-structure/band-folding-interactive/lab/band-folding-lab.ipynb)
+
+### Learn and investigate
+
+- Fold a wavevector into a smaller Brillouin zone and identify its new branch.
+- Vary alternating hopping amplitudes and calculate the band gap at the zone edge.
+- Compare full-zone and symmetry-path histograms and explain why their state weights differ.
+- Check whether a change of unit-cell convention changes the density of states per primitive cell.
+
 ## Also explore the Drude and free-electron models
 
 How does a metal respond when an electric field switches on, and why do only electrons near the Fermi surface contribute appreciably to its heat capacity?
@@ -58,6 +73,19 @@ The [course index](docs/README.md) includes all notes, [questions and answers](d
 | [Video verification](docs/electronic-structure/tight-binding-interactive/assets/video-verification.json) | Frame count, chapter and caption checks, and video hashes |
 | [Pages workflow](.github/workflows/pages.yml) and [deployment runs](https://github.com/ph7klw76/SIF3008/actions/workflows/pages.yml) | Site builds, browser-lab packaging and live asset checks |
 
+## Band-folding lesson source map
+
+| Location | Purpose |
+| --- | --- |
+| [Band folding](docs/electronic-structure/band-folding.md) and [reciprocal-space notes](docs/electronic-structure/reciprocal-space-and-density-of-states.md) | Derivations and companion notes |
+| [Interactive lesson](docs/electronic-structure/band-folding-interactive/index.html) | Watch & Question, model explorer, and practice |
+| [Video and timing data](docs/electronic-structure/band-folding-interactive/assets/lecture.json) | Video edition, chapters, captions, and prediction cues |
+| [Native H5P activity](docs/electronic-structure/band-folding-interactive/h5p/band-folding-interactive-video.h5p) and [rebuild source](docs/electronic-structure/band-folding-interactive/h5p/source/) | Interactive Video with timed questions and a Summary |
+| [Browser model](docs/electronic-structure/band-folding-interactive/lab/band-folding-explorer.js) and [canonical Python model](docs/electronic-structure/band-folding-interactive/lab/band_folding_model.py) | Band dispersion, energy gaps, filling, and state counting |
+| [Python lab](docs/electronic-structure/band-folding-interactive/lab/band-folding-lab.ipynb) | Numerical checks, plots, and a transfer exercise |
+| [Lesson verification](docs/electronic-structure/band-folding-interactive/verification.json) | Uploaded edition, interactive playback, model parity, and notebook execution |
+| [Pages workflow](.github/workflows/pages.yml) and [build guide](docs/pages-build.md) | Checks, browser-lab builds, and GitHub Pages deployment |
+
 ## Drude lesson source map
 
 | Location | Purpose |
@@ -72,7 +100,7 @@ The [course index](docs/README.md) includes all notes, [questions and answers](d
 
 ## Build and run
 
-Pages builds the existing Jekyll notes, then adds the browser Python lab. The [Pages build guide](docs/pages-build.md) gives local preview commands and deployment checks. The first browser Python session downloads its kernel. Choose **Python (Pyodide)** if prompted and download any work you want to retain.
+Pages builds the existing Jekyll notes, then adds the browser Python labs. The [Pages build guide](docs/pages-build.md) gives local preview commands and deployment checks. The first browser Python session downloads its kernel. Choose **Python (Pyodide)** if prompted and download any work you want to retain.
 
 To run the original two-dimensional Laplace equation example from the repository root:
 
@@ -85,4 +113,4 @@ The [examples guide](examples/README.md) lists the other Python scripts, the Kro
 
 ## License
 
-This repository is available under the [MIT license](LICENSE). Bundled H5P and Lumi components retain their upstream licenses. [Tight-binding notices](docs/electronic-structure/tight-binding-interactive/h5p/NOTICE.md) · [Drude notices](docs/electronic-structure/drude-interactive/h5p/NOTICE.md) · [Earlier repository layout](https://github.com/ph7klw76/SIF3008/tree/eb24ce8f30d58a4c4fb6e3e89a4a21db4a7a3b5e)
+This repository is available under the [MIT license](LICENSE). Bundled H5P and Lumi components retain their upstream licenses. [Tight-binding notices](docs/electronic-structure/tight-binding-interactive/h5p/NOTICE.md) · [Band-folding notices](docs/electronic-structure/band-folding-interactive/h5p/NOTICE.md) · [Drude notices](docs/electronic-structure/drude-interactive/h5p/NOTICE.md) · [Earlier repository layout](https://github.com/ph7klw76/SIF3008/tree/eb24ce8f30d58a4c4fb6e3e89a4a21db4a7a3b5e)

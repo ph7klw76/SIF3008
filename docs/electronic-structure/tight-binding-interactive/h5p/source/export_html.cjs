@@ -36,6 +36,7 @@ async function main() {
     params.interactiveVideo.video.startScreenOptions.poster = {path: '../assets/cover.webp', mime: 'image/webp'};
     params.interactiveVideo.video.startScreenOptions.hideStartTitle = true;
     params.interactiveVideo.video.startScreenOptions.shortStartDescription = '';
+    const captionsStartOff = params.interactiveVideo.video.textTracks.defaultTrackLabel === 'Off';
     content.jsonContent = JSON.stringify(params);
     browserAssets = {
       script: 'window.H5PIntegration = ' + JSON.stringify({
@@ -63,7 +64,7 @@ async function main() {
       '  <script src="player-bridge.js" defer></script>\n' +
       '</head>\n' +
       '<body>\n' +
-      '  <div class="h5p-content" data-content-id="' + contentId + '"></div>\n' +
+      '  <div class="h5p-content" data-content-id="' + contentId + '" data-captions-start-off="' + captionsStartOff + '"></div>\n' +
       '</body>\n' +
       '</html>\n';
   };

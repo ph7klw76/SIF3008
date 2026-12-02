@@ -23,6 +23,7 @@ Begin with the Drude and Sommerfeld electron gases, then study transport, electr
 
 ### Bands and periodic potentials
 
+- [Interactive band folding and density of states](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/) · [Python lab](https://ph7klw76.github.io/SIF3008/docs/electronic-structure/band-folding-interactive/python/lab/index.html?path=band-folding-lab.ipynb)
 - [Nearly free-electron model](electronic-structure/nearly-free-electron-model.md)
 - [Kronig–Penney model](electronic-structure/kronig-penney-model.md)
 - [Deriving the Kronig–Penney delta-comb model](electronic-structure/kronig-penney-delta-comb-derivation.md)

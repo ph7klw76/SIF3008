@@ -7,9 +7,9 @@ import json
 from pathlib import Path
 from time import sleep
 from urllib.error import URLError
-from urllib.parse import urljoin
-from urllib.request import Request, urlopen
 from zipfile import ZipFile
+
+from check_drude_pages import fetch
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,23 +25,16 @@ EXACT_ASSETS = (
         "assets/cover.webp", "assets/lecture.json", "assets/timeline.json",
         "assets/watch.js", "assets/watch.css", "assets/tight-binding-captions.vtt", "assets/video-verification.json",
         "h5p/player.html", "h5p/player-runtime.js", "h5p/player-runtime.css",
-        "h5p/player-bridge.js", PLAYER, "lab/" + NOTEBOOK,
+        "h5p/player-bridge.js", "h5p/content.json", PLAYER, "lab/" + NOTEBOOK,
     )),
     VIDEO,
 )
 
 
-def fetch(site_url, path):
-    request = Request(
-        urljoin(site_url, path), headers={"User-Agent": "SIF3008-Pages-verification"}
-    )
-    with urlopen(request, timeout=30) as response:
-        return response.read()
-
-
 def check(read):
     verified_video_hash = json.loads(read(LESSON + "assets/video-verification.json"))["web"]["sha256"]
-    video_config = json.loads(read(LESSON + "assets/lecture.json"))["video"]
+    config = json.loads(read(LESSON + "assets/lecture.json"))
+    video_config = config["video"]
     if video_config["sha256"] != verified_video_hash or video_config["publicUrl"] != PUBLIC_URL + VIDEO:
         raise ValueError("The player configuration does not identify the verified public MP4")
     for path in EXACT_ASSETS:
@@ -57,12 +50,31 @@ def check(read):
             raise ValueError(f"The course index or notes lack a direct lesson link: {path}")
 
     with ZipFile(BytesIO(read(LESSON + PLAYER))) as activity:
+        if activity.testzip() is not None:
+            raise ValueError("A native H5P ZIP entry failed its CRC check")
         metadata = json.loads(activity.read("h5p.json"))
-        content = activity.read("content/content.json")
+        content = json.loads(activity.read("content/content.json"))
         if metadata["mainLibrary"] != "H5P.InteractiveVideo":
             raise ValueError("The activity is missing its native Interactive Video library")
-        if (PUBLIC_URL + VIDEO).encode() not in content:
-            raise ValueError("The native activity does not use the public lesson video")
+    if content != json.loads(read(LESSON + "h5p/content.json")):
+        raise ValueError("The H5P download and browser activity use different parameters")
+    interactive_video = content["interactiveVideo"]
+    if interactive_video["video"]["files"] != [{"path": PUBLIC_URL + VIDEO, "mime": "video/mp4"}]:
+        raise ValueError("The native activity does not use the public lesson video")
+    interactions = [
+        entry for entry in interactive_video["assets"]["interactions"]
+        if entry["action"]["library"].startswith("H5P.MultiChoice ")
+    ]
+    fps = video_config["fps"]
+    for item, question in zip(interactions, config["questions"], strict=True):
+        start, stop = question["holdStartFrame"], question["revealFrame"]
+        duration = item["duration"]
+        if (
+            not item["pause"] or stop != question["holdEndFrame"]
+            or abs(duration["from"] - start / fps) > 1e-6
+            or abs(duration["to"] - stop / fps) > 1e-6
+        ):
+            raise ValueError(f"The native question timing differs from the video for {question['id']}")
 
     lab = LESSON + "python/"
     if b"jupyter" not in read(lab + "lab/index.html").lower():
