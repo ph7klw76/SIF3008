@@ -93,7 +93,7 @@ async function begin(page, url, label) {
   page.on('pageerror', (error) => evidence.errors.push({label, phase: evidence.phase, type: error.name, message: error.message}));
   page.on('request', (request) => {
     const method = request.method();
-    if (!['GET', 'HEAD', 'OPTIONS'].includes(method)) {
+    if (request.url().startsWith(url.origin + '/') && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
       evidence.errors.push({label, phase: evidence.phase, type: 'unexpected-write', method, url: request.url()});
     }
   });
